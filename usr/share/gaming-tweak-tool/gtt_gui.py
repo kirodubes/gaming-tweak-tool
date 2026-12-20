@@ -117,6 +117,38 @@ def _rows(status):
         yield _("Known issue"), False, note
 
 
+PREMIUM_URL = "https://ko-fi.com/erikdubois"
+
+
+def _premium_preview():
+    """A greyed list of the pages in Gaming Tweak Tool Premium, with a button to Ko-fi; layout only."""
+    box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+    box.set_margin_top(12)
+    box.set_sensitive(False)
+    box.add_css_class("dim-label")
+    box.append(Gtk.Separator(orientation=Gtk.Orientation.HORIZONTAL))
+    head = Gtk.Label(xalign=0)
+    head.set_markup("<b>" + GLib.markup_escape_text(_("Premium")) + "</b>")
+    head.set_margin_top(8)
+    box.append(head)
+    for title, text in (
+        (_("Launchers & tools"), _("Lutris, Heroic, Bottles, Proton builds, MangoHud and game controller drivers.")),
+        (_("Launch options"), _("Build the Launch options line for each Steam game.")),
+        (_("MangoHud"), _("Three presets for the on-screen display, with Revert.")),
+        (_("Tweaks & performance mode"), _("Split-lock, shader cache and the power profile.")),
+        (_("Benchmarks"), _("Run a benchmark game and keep your scores.")),
+    ):
+        line = Gtk.Label(xalign=0, wrap=True)
+        line.set_markup(f"<b>{GLib.markup_escape_text(title)}</b>: {GLib.markup_escape_text(text)}")
+        box.append(line)
+    wrapper = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+    wrapper.append(box)
+    button = Gtk.Button(label=_("Get Premium on Ko-fi"), halign=Gtk.Align.START)
+    button.connect("clicked", lambda widget: gtt_header._open_url(widget, PREMIUM_URL))
+    wrapper.append(button)
+    return wrapper
+
+
 class StatusPage(Gtk.Box):
     """Ready / not ready summary plus one row per check."""
 
@@ -192,6 +224,7 @@ class StatusPage(Gtk.Box):
         details.set_visible(False)
         self._out_scroll = details
         self.append(details)
+        self.append(_premium_preview())
         self._status = None
         self.refresh()
 

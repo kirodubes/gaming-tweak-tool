@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 17:04+0100\n"
+"POT-Creation-Date: 2026-12-20 19:18+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -202,63 +202,115 @@ msgstr "Steam"
 msgid "Known issue"
 msgstr "Ismert probléma"
 
+#: usr/share/gaming-tweak-tool/gtt_gui.py:131
+msgid "Premium"
+msgstr "Premium"
+
 #: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid "Launchers & tools"
+msgstr "Indítók és eszközök"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid ""
+"Lutris, Heroic, Bottles, Proton builds, MangoHud and game controller drivers."
+msgstr ""
+"Lutris, Heroic, Bottles, Proton-buildek, MangoHud és kontroller-"
+"illesztőprogramok."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+msgid "Build the Launch options line for each Steam game."
+msgstr "Állítsd össze az indítási beállítások sorát minden Steam-játékhoz."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+msgid "Launch options"
+msgstr "Indítási beállítások"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+msgid "MangoHud"
+msgstr "MangoHud"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+msgid "Three presets for the on-screen display, with Revert."
+msgstr ""
+"Három előbeállítás a képernyőn megjelenő kijelzéshez, Visszaállítással."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Split-lock, shader cache and the power profile."
+msgstr "Split-lock, shader-gyorsítótár és az energiaprofil."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Tweaks & performance mode"
+msgstr "Finomhangolások és teljesítmény mód"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+msgid "Benchmarks"
+msgstr "Teljesítménytesztek"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+msgid "Run a benchmark game and keep your scores."
+msgstr "Indíts egy tesztjátékot, és tartsd meg az eredményeidet."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:146
+msgid "Get Premium on Ko-fi"
+msgstr "Premium megszerzése a Ko-fin"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:167
 msgid "Set up Steam"
 msgstr "Steam beállítása"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+#: usr/share/gaming-tweak-tool/gtt_gui.py:170
 msgid "Remove Steam"
 msgstr "Steam eltávolítása"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:140
+#: usr/share/gaming-tweak-tool/gtt_gui.py:172
 msgid "Launch Steam"
 msgstr "Steam indítása"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:142
+#: usr/share/gaming-tweak-tool/gtt_gui.py:174
 msgid "Check again"
 msgstr "Újraellenőrzés"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:148
+#: usr/share/gaming-tweak-tool/gtt_gui.py:180
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "A „Steam beállítása” előbb a teljes rendszert frissíti, ahogy az Arch Linux "
 "megköveteli."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:162
+#: usr/share/gaming-tweak-tool/gtt_gui.py:194
 msgid "Set up GameMode"
 msgstr "GameMode beállítása"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:166
+#: usr/share/gaming-tweak-tool/gtt_gui.py:198
 msgid "Remove GameMode"
 msgstr "GameMode eltávolítása"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:183
+#: usr/share/gaming-tweak-tool/gtt_gui.py:215
 msgid "Details"
 msgstr "Részletek"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:184
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:216
+#: usr/share/gaming-tweak-tool/gtt_gui.py:320
 msgid "Hide"
 msgstr "Elrejtés"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:200
+#: usr/share/gaming-tweak-tool/gtt_gui.py:233
 msgid "Checking…"
 msgstr "Ellenőrzés…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:222
+#: usr/share/gaming-tweak-tool/gtt_gui.py:255
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
 msgid "Not ready for Steam yet"
 msgstr "Még nem kész a Steamhez"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
 msgid "Ready for Steam"
 msgstr "Kész a Steamhez"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:243
+#: usr/share/gaming-tweak-tool/gtt_gui.py:276
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
@@ -266,15 +318,15 @@ msgstr ""
 "A Steam indul. Légy türelmes: az első indításkor a Steam letölti a saját "
 "frissítését, ez néhány percig tarthat."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:254
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
 msgid "Steam is running."
 msgstr "A Steam fut."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+#: usr/share/gaming-tweak-tool/gtt_gui.py:291
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "A Steam frissíti magát és felkészül. Légy türelmes…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:261
+#: usr/share/gaming-tweak-tool/gtt_gui.py:294
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -283,7 +335,7 @@ msgstr ""
 "internetkapcsolatot, vagy indítsd a Steamet terminálból, hogy lásd, mit ír "
 "ki."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:277
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -292,28 +344,28 @@ msgstr ""
 "Arch saját tárolóiban. Előbb add hozzá a chaotic-aur tárolót (vagy a cachyos-"
 "t), majd ellenőrizd újra."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:320
 msgid "Show"
 msgstr "Megjelenítés"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:301
+#: usr/share/gaming-tweak-tool/gtt_gui.py:334
 msgid "This runs, in order:"
 msgstr "Ez fut le, sorrendben:"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:311
+#: usr/share/gaming-tweak-tool/gtt_gui.py:344
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "{n}/{total}. lépés: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:325
+#: usr/share/gaming-tweak-tool/gtt_gui.py:358
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Leállítva: ez a lépés sikertelen volt, vagy megszakították."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+#: usr/share/gaming-tweak-tool/gtt_gui.py:361
 msgid "Done."
 msgstr "Kész."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+#: usr/share/gaming-tweak-tool/gtt_gui.py:361
 msgid "Stopped: see the details below."
 msgstr "Leállítva: lásd a részleteket lent."
 

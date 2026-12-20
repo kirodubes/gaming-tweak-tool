@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 17:04+0100\n"
+"POT-Creation-Date: 2026-12-20 19:18+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -200,63 +200,113 @@ msgstr "Steam"
 msgid "Known issue"
 msgstr "Bilinen sorun"
 
+#: usr/share/gaming-tweak-tool/gtt_gui.py:131
+msgid "Premium"
+msgstr "Premium"
+
 #: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid "Launchers & tools"
+msgstr "Başlatıcılar ve araçlar"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid ""
+"Lutris, Heroic, Bottles, Proton builds, MangoHud and game controller drivers."
+msgstr ""
+"Lutris, Heroic, Bottles, Proton sürümleri, MangoHud ve kontrolcü sürücüleri."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+msgid "Build the Launch options line for each Steam game."
+msgstr "Her Steam oyunu için başlatma seçenekleri satırını oluşturun."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+msgid "Launch options"
+msgstr "Başlatma seçenekleri"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+msgid "MangoHud"
+msgstr "MangoHud"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+msgid "Three presets for the on-screen display, with Revert."
+msgstr "Ekrandaki gösterge için üç hazır ayar, Geri al ile."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Split-lock, shader cache and the power profile."
+msgstr "Split-lock, gölgelendirici önbelleği ve güç profili."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Tweaks & performance mode"
+msgstr "Ayarlar ve performans modu"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+msgid "Benchmarks"
+msgstr "Karşılaştırma testleri"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+msgid "Run a benchmark game and keep your scores."
+msgstr "Bir karşılaştırma oyunu çalıştırın ve puanlarınızı saklayın."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:146
+msgid "Get Premium on Ko-fi"
+msgstr "Premium'u Ko-fi'den alın"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:167
 msgid "Set up Steam"
 msgstr "Steam'i kur"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+#: usr/share/gaming-tweak-tool/gtt_gui.py:170
 msgid "Remove Steam"
 msgstr "Steam'i kaldır"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:140
+#: usr/share/gaming-tweak-tool/gtt_gui.py:172
 msgid "Launch Steam"
 msgstr "Steam'i başlat"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:142
+#: usr/share/gaming-tweak-tool/gtt_gui.py:174
 msgid "Check again"
 msgstr "Yeniden denetle"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:148
+#: usr/share/gaming-tweak-tool/gtt_gui.py:180
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "\"Steam'i kur\", Arch Linux'un gerektirdiği gibi önce tüm sistemini "
 "günceller."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:162
+#: usr/share/gaming-tweak-tool/gtt_gui.py:194
 msgid "Set up GameMode"
 msgstr "GameMode'u kur"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:166
+#: usr/share/gaming-tweak-tool/gtt_gui.py:198
 msgid "Remove GameMode"
 msgstr "GameMode'u kaldır"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:183
+#: usr/share/gaming-tweak-tool/gtt_gui.py:215
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:184
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:216
+#: usr/share/gaming-tweak-tool/gtt_gui.py:320
 msgid "Hide"
 msgstr "Gizle"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:200
+#: usr/share/gaming-tweak-tool/gtt_gui.py:233
 msgid "Checking…"
 msgstr "Denetleniyor…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:222
+#: usr/share/gaming-tweak-tool/gtt_gui.py:255
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
 msgid "Not ready for Steam yet"
 msgstr "Henüz Steam için hazır değil"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
 msgid "Ready for Steam"
 msgstr "Steam için hazır"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:243
+#: usr/share/gaming-tweak-tool/gtt_gui.py:276
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
@@ -264,15 +314,15 @@ msgstr ""
 "Steam başlatılıyor. Lütfen sabırlı ol: ilk başlatmada Steam kendi "
 "güncellemesini indirir, bu birkaç dakika sürebilir."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:254
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
 msgid "Steam is running."
 msgstr "Steam çalışıyor."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+#: usr/share/gaming-tweak-tool/gtt_gui.py:291
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "Steam kendini güncelliyor ve hazırlanıyor. Lütfen sabırlı ol…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:261
+#: usr/share/gaming-tweak-tool/gtt_gui.py:294
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -280,7 +330,7 @@ msgstr ""
 "Steam 10 dakika sonra hâlâ penceresini göstermedi. İnternet bağlantını "
 "denetle ya da ne dediğini görmek için Steam'i bir uçbirimden başlat."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:277
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -289,28 +339,28 @@ msgstr ""
 "kullanıyor. Önce chaotic-aur deposunu (ya da cachyos'u) ekle, sonra yeniden "
 "denetle."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:320
 msgid "Show"
 msgstr "Göster"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:301
+#: usr/share/gaming-tweak-tool/gtt_gui.py:334
 msgid "This runs, in order:"
 msgstr "Sırasıyla şunlar çalışır:"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:311
+#: usr/share/gaming-tweak-tool/gtt_gui.py:344
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "Adım {n}/{total}: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:325
+#: usr/share/gaming-tweak-tool/gtt_gui.py:358
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Durduruldu: bu adım başarısız oldu ya da iptal edildi."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+#: usr/share/gaming-tweak-tool/gtt_gui.py:361
 msgid "Done."
 msgstr "Tamamlandı."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+#: usr/share/gaming-tweak-tool/gtt_gui.py:361
 msgid "Stopped: see the details below."
 msgstr "Durduruldu: aşağıdaki ayrıntılara bak."
 

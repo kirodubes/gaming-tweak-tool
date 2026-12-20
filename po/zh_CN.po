@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 17:04+0100\n"
+"POT-Creation-Date: 2026-12-20 19:18+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -196,76 +196,125 @@ msgstr "Steam"
 msgid "Known issue"
 msgstr "已知问题"
 
+#: usr/share/gaming-tweak-tool/gtt_gui.py:131
+msgid "Premium"
+msgstr "Premium"
+
 #: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid "Launchers & tools"
+msgstr "启动器和工具"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid ""
+"Lutris, Heroic, Bottles, Proton builds, MangoHud and game controller drivers."
+msgstr "Lutris、Heroic、Bottles、各版本Proton、MangoHud和手柄驱动。"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+msgid "Build the Launch options line for each Steam game."
+msgstr "为每个Steam游戏生成启动选项。"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+msgid "Launch options"
+msgstr "启动选项"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+msgid "MangoHud"
+msgstr "MangoHud"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+msgid "Three presets for the on-screen display, with Revert."
+msgstr "屏幕显示的三个预设,可还原。"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Split-lock, shader cache and the power profile."
+msgstr "Split-lock、着色器缓存和电源配置。"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Tweaks & performance mode"
+msgstr "调整与性能模式"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+msgid "Benchmarks"
+msgstr "基准测试"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+msgid "Run a benchmark game and keep your scores."
+msgstr "运行基准测试游戏并保存你的成绩。"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:146
+msgid "Get Premium on Ko-fi"
+msgstr "在Ko-fi获取Premium"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:167
 msgid "Set up Steam"
 msgstr "设置 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+#: usr/share/gaming-tweak-tool/gtt_gui.py:170
 msgid "Remove Steam"
 msgstr "移除 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:140
+#: usr/share/gaming-tweak-tool/gtt_gui.py:172
 msgid "Launch Steam"
 msgstr "启动 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:142
+#: usr/share/gaming-tweak-tool/gtt_gui.py:174
 msgid "Check again"
 msgstr "重新检查"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:148
+#: usr/share/gaming-tweak-tool/gtt_gui.py:180
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr "按照 Arch Linux 的要求，“设置 Steam”会先更新整个系统。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:162
+#: usr/share/gaming-tweak-tool/gtt_gui.py:194
 msgid "Set up GameMode"
 msgstr "设置 GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:166
+#: usr/share/gaming-tweak-tool/gtt_gui.py:198
 msgid "Remove GameMode"
 msgstr "移除 GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:183
+#: usr/share/gaming-tweak-tool/gtt_gui.py:215
 msgid "Details"
 msgstr "详情"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:184
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:216
+#: usr/share/gaming-tweak-tool/gtt_gui.py:320
 msgid "Hide"
 msgstr "隐藏"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:200
+#: usr/share/gaming-tweak-tool/gtt_gui.py:233
 msgid "Checking…"
 msgstr "正在检查…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:222
+#: usr/share/gaming-tweak-tool/gtt_gui.py:255
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
 msgid "Not ready for Steam yet"
 msgstr "尚未准备好运行 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
 msgid "Ready for Steam"
 msgstr "已准备好运行 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:243
+#: usr/share/gaming-tweak-tool/gtt_gui.py:276
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
 msgstr ""
 "Steam 正在启动。请耐心等待：首次启动会下载 Steam 自身的更新，可能需要几分钟。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:254
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
 msgid "Steam is running."
 msgstr "Steam 正在运行。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+#: usr/share/gaming-tweak-tool/gtt_gui.py:291
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "Steam 正在更新自身并做准备。请耐心等待…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:261
+#: usr/share/gaming-tweak-tool/gtt_gui.py:294
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -273,7 +322,7 @@ msgstr ""
 "10 分钟后 Steam 仍未显示窗口。请检查网络连接，或在终端中启动 Steam 查看它的输"
 "出。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:277
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -281,28 +330,28 @@ msgstr ""
 "你的 NVIDIA 显卡使用 580xx 驱动，它不在 Arch 官方软件源中。请先添加 chaotic-"
 "aur 软件源（或 cachyos），然后重新检查。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:320
 msgid "Show"
 msgstr "显示"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:301
+#: usr/share/gaming-tweak-tool/gtt_gui.py:334
 msgid "This runs, in order:"
 msgstr "将按顺序执行："
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:311
+#: usr/share/gaming-tweak-tool/gtt_gui.py:344
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "第 {n}/{total} 步：{text}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:325
+#: usr/share/gaming-tweak-tool/gtt_gui.py:358
 msgid "Stopped: this step failed or was cancelled."
 msgstr "已停止：此步骤失败或已取消。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+#: usr/share/gaming-tweak-tool/gtt_gui.py:361
 msgid "Done."
 msgstr "完成。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+#: usr/share/gaming-tweak-tool/gtt_gui.py:361
 msgid "Stopped: see the details below."
 msgstr "已停止：请查看下方详情。"
 

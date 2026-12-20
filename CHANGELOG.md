@@ -3,6 +3,7 @@
 ## 2026.12.20
 
 ### What Changed
+- **Premium preview**: at the bottom of the page a greyed Premium section lists the pages of Gaming Tweak Tool Premium (Launchers & tools, Launch options, MangoHud, Tweaks & performance mode, Benchmarks) in one line each, with a Get Premium on Ko-fi button. Layout only, no premium logic.
 - **Translations**: GTT speaks the same 13 languages as fish-tweak-tool and ATT (nl, de, es, fr, pt_BR, it, ru, hu, tr, pl, ja, zh_CN, ro). Every visible text is translated, including the step list and the live activity line; the menu entry has its translated GenericName, Comment and Keywords. Pick a language in the top row.
 - **Set up Steam / Remove Steam.** A click starts at once: the password prompt is the confirmation, the step list opens the Details log, and a fixed line under the buttons says Set up Steam also updates the whole system. The same for GameMode. All action buttons are greyed out while a run is going. Setup turns on multilib in place, updates the whole system and installs Steam, the matching 32-bit drivers, `ttf-liberation` and `ntsync-autoload` in one pacman run, and generates en_US.UTF-8 when it is missing. Remove takes away Steam and only what GTT added, and turns multilib off only when GTT turned it on and no 32-bit package is left.
 - **GameMode**: Set up / Remove, with its own row. Setup turns ananicy-cpp off when it runs (both change process priorities and fight each other), installs `gamemode` (+ `lib32-gamemode` when multilib is on), adds you to the `gamemode` group and turns on your `gamemoded` service. Remove undoes it and turns ananicy-cpp back on only when GTT turned it off.
@@ -16,6 +17,7 @@
 - Initial package. Gaming Tweak Tool gets Steam working on Arch Linux and on Kiro. The first version has the status page: multilib, graphics cards, driver packages, the matching 32-bit drivers, Steam, and one "ready / not ready" line.
 
 ### Technical Details
+- The preview is `_premium_preview()` in `gtt_gui.py`: an insensitive, dimmed box plus a normal button that opens https://ko-fi.com/erikdubois through `gtt_header._open_url`. 12 new strings in all 13 catalogs (98 entries, 0 fuzzy, 0 untranslated).
 - Translations follow fish-tweak-tool: `po/make-mo.sh` extracts `_()`/`N_()` strings from `usr/share/gaming-tweak-tool/*.py` and the menu entry (`po/gaming-tweak-tool.desktop.in`) into `po/gaming-tweak-tool.pot`, merges each `po/<lang>.po` and compiles `usr/share/locale/<lang>/LC_MESSAGES/gaming-tweak-tool.mo`, which the package ships as is. 86 entries, 0 fuzzy, 0 untranslated in all 13 catalogs. Shared top-row texts and ATT's wording (32-bit repository, Remove, Launch) were reused through `msgmerge --compendium`.
 - The step texts in `gtt_steam.py` / `gtt_gamemode.py` are now `_()` with a `{pkgs}` placeholder instead of string concatenation; the pacman activity texts in `gtt_gui.py` are marked `N_()` and translated where shown. The GameMode line carries `# xgettext:no-python-format`, otherwise `%command%` reads as a Python format and `msgfmt --check` demands `%c`/`% i` in every translation.
 - Root steps go through `/usr/lib/gaming-tweak-tool/gtt-helper`, started by pkexec (polkit action `be.kiroproject.gaming-tweak-tool.helper`, `auth_admin_keep`). It has named subcommands only, and install/remove accept only the packages in `usr/lib/gaming-tweak-tool/allowlist`. What GTT added is kept in `/var/lib/gaming-tweak-tool/state`.
@@ -38,6 +40,7 @@
 - The status marks are text (a check mark and "!"), not icons: several icon themes have no "ok" icon.
 
 ### Files Modified
+- Premium preview: `usr/share/gaming-tweak-tool/gtt_gui.py`, `po/*`, `usr/share/locale/*`
 - `usr/bin/gaming-tweak-tool`, `usr/share/applications/gaming-tweak-tool.desktop`
 - `usr/share/gaming-tweak-tool/` (`gaming-tweak-tool.py`, `gtt_gui.py`, `gtt_status.py`, `gtt_config.py`, `gtt_i18n.py`, `log.py`, `gtt.css`)
 - `usr/share/gaming-tweak-tool/gtt_header.py`, `usr/share/gaming-tweak-tool/gtt_gamemode.py`
