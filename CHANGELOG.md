@@ -5,6 +5,7 @@
 ### What Changed
 - **Hands over to Gaming Tweak Tool Premium**: with Premium installed, the menu entry and the `gaming-tweak-tool` command open Premium; both apps install side by side. `gaming-tweak-tool --free` still opens the free app.
 - In the **Kiro Apps** menu (category `X-Kiro-Apps`), and the README names the Super + Ctrl + Shift + G key.
+- **Get Premium on Ko-fi** opens the Gaming Tweak Tool Premium page on Ko-fi, not the general Ko-fi page.
 - **Panel icon**: the window now shows the gamepad icon from the menu in the panel and window list. It said "python3" to the desktop, so Cinnamon (and others that match windows to menu entries) showed a generic gear (seen on riker).
 - **Premium preview**: at the bottom of the page a greyed Premium section lists the pages of Gaming Tweak Tool Premium (Launchers & tools, Launch options, MangoHud, Tweaks & performance mode, Benchmarks) in one line each, with a Get Premium on Ko-fi button. Layout only, no premium logic.
 - **Translations**: GTT speaks the same 13 languages as fish-tweak-tool and ATT (nl, de, es, fr, pt_BR, it, ru, hu, tr, pl, ja, zh_CN, ro). Every visible text is translated, including the step list and the live activity line; the menu entry has its translated GenericName, Comment and Keywords. Pick a language in the top row.

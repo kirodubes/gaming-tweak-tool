@@ -117,7 +117,7 @@ def _rows(status):
         yield _("Known issue"), False, note
 
 
-PREMIUM_URL = "https://ko-fi.com/erikdubois"
+PREMIUM_URL = "https://ko-fi.com/s/e7acaa7bfb"
 
 
 def _premium_preview():
