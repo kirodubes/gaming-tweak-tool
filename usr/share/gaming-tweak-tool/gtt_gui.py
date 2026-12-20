@@ -8,6 +8,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk
 
+import gtt_header
 import gtt_status
 import gtt_steam
 from gtt_i18n import _
@@ -183,7 +184,10 @@ class StatusPage(Gtk.Box):
 
 
 def build(window):
-    """Put the pages into the main window."""
-    scroller = Gtk.ScrolledWindow()
+    """Put the top row and the pages into the main window."""
+    root = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
+    root.append(gtt_header.build_header(window))
+    scroller = Gtk.ScrolledWindow(vexpand=True)
     scroller.set_child(StatusPage())
-    window.set_child(scroller)
+    root.append(scroller)
+    window.set_child(root)

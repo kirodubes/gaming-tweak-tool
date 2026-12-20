@@ -4,6 +4,7 @@
 
 ### What Changed
 - **Set up Steam / Remove Steam.** GTT shows the plan first, then runs it with live output. Setup turns on multilib in place, updates the whole system and installs Steam, the matching 32-bit drivers, `ttf-liberation` and `ntsync-autoload` in one pacman run, and generates en_US.UTF-8 when it is missing. Remove takes away Steam and only what GTT added, and turns multilib off only when GTT turned it on and no 32-bit package is left.
+- The shared tweak-tool top row: title, Steam version, language dropdown, ♥ Support and Quit, the same as fish-tweak-tool.
 - **Launch Steam** button: active once Steam is installed, and the highlighted button once everything is ready. Steam starts in its own session, so closing GTT leaves it running.
 - More checks on the status page: NVIDIA 32-bit and 64-bit drivers at different versions, a missing en_US.UTF-8 locale, and known issues (NVIDIA driver 620 crashing the Steam window).
 - Initial package. Gaming Tweak Tool gets Steam working on Arch Linux and on Kiro. The first version has the status page: multilib, graphics cards, driver packages, the matching 32-bit drivers, Steam, and one "ready / not ready" line.
@@ -30,5 +31,6 @@
 ### Files Modified
 - `usr/bin/gaming-tweak-tool`, `usr/share/applications/gaming-tweak-tool.desktop`
 - `usr/share/gaming-tweak-tool/` (`gaming-tweak-tool.py`, `gtt_gui.py`, `gtt_status.py`, `gtt_config.py`, `gtt_i18n.py`, `log.py`, `gtt.css`)
+- `usr/share/gaming-tweak-tool/gtt_header.py`
 - `usr/lib/gaming-tweak-tool/gtt-helper`, `usr/lib/gaming-tweak-tool/allowlist`, `usr/share/polkit-1/actions/be.kiroproject.gaming-tweak-tool.policy`, `usr/share/gaming-tweak-tool/gtt_steam.py`, `usr/share/gaming-tweak-tool/known-issues.json`, `tests/test_gtt.py`
 - `README.md`, `CHANGELOG.md`, `CLAUDE.md`, `LICENSE`, `up.sh`, `setup.sh`, `ruff.toml`, `.codespellrc`, `.gitignore`, `kiro.jpg`
