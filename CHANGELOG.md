@@ -9,6 +9,7 @@
 - `gtt_status.py` has no GTK import, so it can be tested on its own. It reads `/etc/pacman.conf`, `pacman -Qq` and `lspci -nn`, and kiro-hwd's `/var/lib/kiro-hwd/state` when that file exists.
 - A 32-bit driver is only suggested when its driver package is installed **and** a matching graphics card is present. A leftover `nvidia-utils` on an Intel-only machine no longer asks for `lib32-nvidia-utils`.
 - The app runs as the normal user. Root steps will go through a pkexec helper, not a root GTK window.
+- The nouveau Vulkan driver is covered too: `vulkan-nouveau` asks for `lib32-vulkan-nouveau` (found by the Steam install study).
 - The status marks are text (a check mark and "!"), not icons: several icon themes have no "ok" icon.
 
 ### Files Modified

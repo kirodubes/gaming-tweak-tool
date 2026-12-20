@@ -16,6 +16,7 @@ LIB32_FOR = {
     "mesa": "lib32-mesa",
     "vulkan-radeon": "lib32-vulkan-radeon",
     "vulkan-intel": "lib32-vulkan-intel",
+    "vulkan-nouveau": "lib32-vulkan-nouveau",
     "nvidia-utils": "lib32-nvidia-utils",
     "nvidia-580xx-utils": "lib32-nvidia-580xx-utils",
     "opencl-nvidia": "lib32-opencl-nvidia",
@@ -26,6 +27,7 @@ LIB32_FOR = {
 NEEDS_VENDOR = {
     "vulkan-radeon": "amd",
     "vulkan-intel": "intel",
+    "vulkan-nouveau": "nvidia",
     "nvidia-utils": "nvidia",
     "nvidia-580xx-utils": "nvidia",
     "opencl-nvidia": "nvidia",
