@@ -1,0 +1,15 @@
+# CLAUDE.md
+
+Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arch Linux and on Kiro. It ships in nemesis_repo.
+
+- **Entry point:** `usr/share/gaming-tweak-tool/gaming-tweak-tool.py`, started by `usr/bin/gaming-tweak-tool`
+- **Design and decisions:** the HQ study `STUDIES/GAMING-APP-STUDY.md`, plus `STUDIES/STEAM-INSTALL-STUDY.md` once it exists (both in Kiro-HQ, offline)
+
+## Rules that hold
+
+- **Must work on plain Arch.** No hard dependency on kiro-hwd, nemesis_repo, chaotic-aur, cachyos or ananicy-cpp: detect them and use them when present. Never enable a third-party repo without asking.
+- **Free = Steam working.** Status, multilib on/off, matching 32-bit drivers, Steam install/remove, GameMode, remove-all. Everything else (Lutris, Heroic, Proton tools, MangoHud, gamescope, launch options, focus mode, controller extras) belongs to the separate private premium app. Never put premium code in this public repo.
+- **Runs as the normal user.** Root actions go through a pkexec helper with named subcommands and a package allowlist, never a root GTK window.
+- `gtt_status.py` stays toolkit-free (no GTK import) so it is testable.
+- A 32-bit driver is suggested only when its x86_64 driver is installed **and** a matching GPU vendor is present (`NEEDS_VENDOR`).
+- Modules are prefixed `gtt_`.

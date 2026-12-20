@@ -1,0 +1,21 @@
+#!/bin/bash
+set -euo pipefail
+##################################################################################################################
+# Author : Erik Dubois
+# Website : https://kiroproject.be
+##################################################################################################################
+#
+#   DO NOT JUST RUN THIS. EXAMINE AND JUDGE. RUN AT YOUR OWN RISK.
+#
+##################################################################################################################
+# Purpose:
+#   Start Gaming Tweak Tool as the normal user.
+# Why: the app asks for root per action through pkexec, so the window itself never runs as root.
+##################################################################################################################
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "python3 not found: install it with sudo pacman -S python" >&2
+    exit 1
+fi
+
+exec python3 /usr/share/gaming-tweak-tool/gaming-tweak-tool.py "$@"

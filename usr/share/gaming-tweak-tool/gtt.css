@@ -1,0 +1,5 @@
+.gtt-summary { font-size: 1.4em; font-weight: bold; }
+.gtt-ok { color: #2ec27e; }
+.gtt-missing { color: #e5a50a; }
+.gtt-row { padding: 6px 0; }
+.gtt-mark { font-weight: bold; font-size: 1.2em; min-width: 1.2em; }
