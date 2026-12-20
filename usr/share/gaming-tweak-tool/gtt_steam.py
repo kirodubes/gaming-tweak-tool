@@ -33,7 +33,7 @@ def _helper(*args):
 def _lib32_set(status):
     pkgs = []
     for pkg in status.lib32_missing:
-        if pkg == "lib32-nvidia-580xx-utils":
+        if pkg in ("lib32-nvidia-580xx-utils", "lib32-opencl-nvidia-580xx"):
             # The 32-bit 580xx build must come from the repo of the installed 64-bit one (pkgrels differ)
             pkg = f"{status.nvidia_580xx_repo}/{pkg}"
         pkgs.append(pkg)
@@ -47,7 +47,7 @@ def _lib32_set(status):
 
 def install_plan(status):
     """Everything Steam needs, in order: multilib, one -Syu transaction, the locale."""
-    if "lib32-nvidia-580xx-utils" in status.lib32_missing and not status.nvidia_580xx_repo:
+    if any("580xx" in p for p in status.lib32_missing) and not status.nvidia_580xx_repo:
         return Plan([], blocked="580xx")
     steps = []
     if not status.multilib:

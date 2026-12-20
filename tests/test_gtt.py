@@ -65,6 +65,17 @@ class Lib32Rules(unittest.TestCase):
         sl = "chaotic-aur nvidia-580xx-utils 580.1-2\ncachyos nvidia-580xx-utils 580.1-1 [installed]\n"
         self.assertEqual(st.repo_of("nvidia-580xx-utils", "580.1-1", sl), "cachyos")
 
+    def test_repo_of_same_driver_other_pkgrel(self):
+        sl = "chaotic-aur nvidia-580xx-utils 580.196.11-2\n"
+        self.assertEqual(st.repo_of("nvidia-580xx-utils", "580.196.11-1", sl), "chaotic-aur")
+        self.assertIsNone(st.repo_of("nvidia-580xx-utils", "570.1-1", sl))
+
+    def test_580xx_hybrid_laptop(self):
+        got = st.lib32_missing({"mesa", "vulkan-intel", "nvidia-580xx-utils", "opencl-nvidia-580xx"}, {"intel", "nvidia"})
+        self.assertEqual(
+            got, ["lib32-mesa", "lib32-nvidia-580xx-utils", "lib32-opencl-nvidia-580xx", "lib32-vulkan-intel"]
+        )
+
     def test_locale(self):
         self.assertTrue(st.locale_ok("C\nen_US.utf8\n"))
         self.assertFalse(st.locale_ok("C\nnl_BE.utf8\n"))

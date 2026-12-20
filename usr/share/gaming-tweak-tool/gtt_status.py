@@ -22,6 +22,7 @@ LIB32_FOR = {
     "nvidia-utils": "lib32-nvidia-utils",
     "nvidia-580xx-utils": "lib32-nvidia-580xx-utils",
     "opencl-nvidia": "lib32-opencl-nvidia",
+    "opencl-nvidia-580xx": "lib32-opencl-nvidia-580xx",
     "vulkan-icd-loader": "lib32-vulkan-icd-loader",
 }
 
@@ -33,6 +34,7 @@ NEEDS_VENDOR = {
     "nvidia-utils": "nvidia",
     "nvidia-580xx-utils": "nvidia",
     "opencl-nvidia": "nvidia",
+    "opencl-nvidia-580xx": "nvidia",
 }
 
 
@@ -120,12 +122,18 @@ def locale_ok(locale_a_text):
 
 
 def repo_of(pkg, version, sl_text):
-    """The sync repo that has pkg at exactly this version, from `pacman -Sl` output."""
+    """The sync repo that has pkg at this version, from `pacman -Sl` output; an exact match wins over a pkgrel one."""
+    # A repo may have rebuilt it since (chaotic-aur -2 over an installed -1): the -Syu brings both halves along
+    same_driver = None
     for line in sl_text.splitlines():
         parts = line.split()
-        if len(parts) >= 3 and parts[1] == pkg and parts[2] == version:
+        if len(parts) < 3 or parts[1] != pkg:
+            continue
+        if parts[2] == version:
             return parts[0]
-    return None
+        if same_driver is None and parts[2].rsplit("-", 1)[0] == version.rsplit("-", 1)[0]:
+            same_driver = parts[0]
+    return same_driver
 
 
 def known_issues(installed, vendors, path=KNOWN_ISSUES):

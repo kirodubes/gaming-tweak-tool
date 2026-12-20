@@ -30,6 +30,7 @@
 - `gtt_status.py` has no GTK import, so it can be tested on its own. It reads `/etc/pacman.conf`, `pacman -Qq` and `lspci -nn`, and kiro-hwd's `/var/lib/kiro-hwd/state` when that file exists.
 - A 32-bit driver is only suggested when its driver package is installed **and** a matching graphics card is present. A leftover `nvidia-utils` on an Intel-only machine no longer asks for `lib32-nvidia-utils`.
 - The app runs as the normal user. Root steps will go through a pkexec helper, not a root GTK window.
+- NVIDIA 580xx: `opencl-nvidia-580xx` now brings `lib32-opencl-nvidia-580xx`, taken from the same repo as the driver. The repo lookup matches the driver version even when the repo has rebuilt it since (chaotic-aur `-2` over an installed `-1`); before, that machine got "not in your repos" (found on msi, GTX 1050 Ti).
 - The nouveau Vulkan driver is covered too: `vulkan-nouveau` asks for `lib32-vulkan-nouveau` (found by the Steam install study).
 - The status marks are text (a check mark and "!"), not icons: several icon themes have no "ok" icon.
 
