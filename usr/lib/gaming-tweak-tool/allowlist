@@ -11,3 +11,5 @@ lib32-nvidia-580xx-utils
 lib32-opencl-nvidia
 lib32-vulkan-icd-loader
 ntsync-autoload
+gamemode
+lib32-gamemode

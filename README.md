@@ -18,7 +18,7 @@ It is built for Kiro, where the 32-bit repository (multilib) is off by default a
 - **Launch Steam:** starts Steam once it is installed.
 - **Remove Steam:** takes away Steam and only what GTT added. Multilib goes off again only when GTT turned it on and no other 32-bit package needs it.
 
-Coming next: GameMode.
+- **GameMode:** installs GameMode for you and turns its service on. If ananicy-cpp runs (it does on Kiro), GTT turns it off while GameMode is installed, because the two fight over process priorities, and turns it back on when you remove GameMode.
 
 The app runs as your normal user. It asks for your password only for the steps that change the system.
 

@@ -10,7 +10,8 @@ set -euo pipefail
 #   Purpose:
 #   - Root helper for Gaming Tweak Tool, started through pkexec.
 #   - Named subcommands only: enable-multilib, disable-multilib,
-#     install, remove, gen-locale.
+#     install, remove, gen-locale, ananicy-off, ananicy-on,
+#     gamemode-group.
 #   - install/remove accept only packages on the allowlist below and
 #     record what GTT added in /var/lib/gaming-tweak-tool/state.
 #
@@ -195,6 +196,36 @@ gen_locale() {
     log_success "en_US.UTF-8 generated"
 }
 
+ananicy_off() {
+    if ! systemctl is-active --quiet ananicy-cpp; then
+        log_info "ananicy-cpp is not running"; return 0
+    fi
+    # Both change process priorities; the CachyOS wiki says not to run them together
+    systemctl disable --now ananicy-cpp
+    state_add "ananicy"
+    log_success "ananicy-cpp turned off while GameMode is used"
+}
+
+ananicy_on() {
+    if ! grep -qxF "ananicy" "${STATE_FILE}" 2>/dev/null; then
+        log_info "GTT did not turn ananicy-cpp off: leaving it as it is"; return 0
+    fi
+    systemctl enable --now ananicy-cpp
+    state_del "ananicy"
+    log_success "ananicy-cpp turned back on"
+}
+
+gamemode_group() {
+    local uid="${PKEXEC_UID:-${SUDO_UID:-}}" user
+    [[ -n "${uid}" ]] || { log_error "No calling user found"; exit 2; }
+    user="$(id -nu "${uid}")"
+    if id -nG "${user}" | tr ' ' '\n' | grep -qx gamemode; then
+        log_info "${user} is already in the gamemode group"; return 0
+    fi
+    usermod -aG gamemode "${user}"
+    log_success "${user} added to the gamemode group (takes effect at the next login)"
+}
+
 main() {
     local cmd="${1:-}"
     shift || true
@@ -204,6 +235,9 @@ main() {
         install)          install_pkgs "$@" ;;
         remove)           remove_pkgs "$@" ;;
         gen-locale)       gen_locale ;;
+        ananicy-off)      ananicy_off ;;
+        ananicy-on)       ananicy_on ;;
+        gamemode-group)   gamemode_group ;;
         *) log_error "Unknown command: ${cmd:-none}"; exit 2 ;;
     esac
     log_success "$(basename "$0") done"

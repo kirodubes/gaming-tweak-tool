@@ -7,6 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "usr/share/gaming-tweak-tool"))
 
 import gtt_status as st  # noqa: E402
+import gtt_gamemode as gm  # noqa: E402
 import gtt_steam as sp  # noqa: E402
 
 
@@ -114,6 +115,29 @@ class RemovePlan(unittest.TestCase):
     def test_multilib_untouched_when_gtt_did_not_enable_it(self):
         plan = sp.remove_plan(_status({"steam"}, ["intel"], multilib=True, state={"pkg:steam"}))
         self.assertNotIn("disable-multilib", [a for s in plan.steps for a in s.argv])
+
+
+class GameModePlans(unittest.TestCase):
+    def _cmds(self, plan):
+        return [" ".join(step.argv[1:]) if step.argv[0] == "pkexec" else " ".join(step.argv) for step in plan.steps]
+
+    def test_kiro_with_ananicy_and_multilib(self):
+        s = st.Status(multilib=True, ananicy_active=True)
+        cmds = self._cmds(gm.install_plan(s))
+        self.assertTrue(cmds[0].endswith("ananicy-off"))
+        self.assertIn("install gamemode lib32-gamemode", cmds[1])
+        self.assertTrue(cmds[-1].startswith("systemctl --user enable"))
+
+    def test_plain_arch_without_multilib(self):
+        cmds = self._cmds(gm.install_plan(st.Status()))
+        self.assertFalse(any("ananicy" in c for c in cmds))
+        self.assertTrue(cmds[0].endswith("install gamemode"))
+
+    def test_remove_turns_ananicy_back_on_only_when_gtt_stopped_it(self):
+        on = self._cmds(gm.remove_plan(st.Status(gamemode=True, gtt_state={"ananicy"})))
+        self.assertTrue(on[-1].endswith("ananicy-on"))
+        off = self._cmds(gm.remove_plan(st.Status(gamemode=True)))
+        self.assertFalse(any("ananicy" in c for c in off))
 
 
 if __name__ == "__main__":

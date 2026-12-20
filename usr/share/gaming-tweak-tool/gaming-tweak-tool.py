@@ -57,7 +57,7 @@ class Main(Gtk.ApplicationWindow):
         super().__init__(application=app, title="Gaming Tweak Tool")
         self._prefs = gtt_config.load_prefs()
         w = self._prefs.get("window_width", 760)
-        h = self._prefs.get("window_height", 600)
+        h = self._prefs.get("window_height", 760)
         self.set_default_size(w, h)
         self.connect("close-request", self._on_close)
         self._load_css()

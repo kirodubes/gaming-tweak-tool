@@ -10,6 +10,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk
 
+import gtt_gamemode
 import gtt_header
 import gtt_status
 import gtt_steam
@@ -57,6 +58,17 @@ def _running_commands():
             except OSError:
                 continue
     return names
+
+
+def _gamemode_detail(status):
+    if not status.gamemode:
+        return _("Not installed. GameMode gives a game more CPU while it runs (gamemoderun %command% in Steam).")
+    parts = [_("Installed"), _("service on") if status.gamemode_service else _("service off")]
+    if status.ananicy_active:
+        parts.append(_("ananicy-cpp is still running: set up GameMode again to turn it off"))
+    elif "ananicy" in status.gtt_state:
+        parts.append(_("ananicy-cpp turned off by GTT"))
+    return ", ".join(parts)
 
 
 def _row(title, ok, detail):
@@ -139,6 +151,21 @@ class StatusPage(Gtk.Box):
         activity.set_visible(False)
         self._activity_box = activity
         self.append(activity)
+        self._gm_row = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
+        gm_buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        self._gm_install = Gtk.Button(label=_("Set up GameMode"))
+        self._gm_install.connect(
+            "clicked", lambda _widget: self._show_plan(gtt_gamemode.install_plan(self._status))
+        )
+        self._gm_remove = Gtk.Button(label=_("Remove GameMode"))
+        self._gm_remove.connect("clicked", lambda _widget: self._show_plan(gtt_gamemode.remove_plan(self._status)))
+        gm_buttons.append(self._gm_install)
+        gm_buttons.append(self._gm_remove)
+        self._gm_section = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+        self._gm_section.append(Gtk.Separator(orientation=Gtk.Orientation.HORIZONTAL))
+        self._gm_section.append(self._gm_row)
+        self._gm_section.append(gm_buttons)
+        self.insert_child_after(self._gm_section, buttons)
         self._plan_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         self.append(self._plan_box)
         self._output = Gtk.TextView(editable=False, monospace=True, cursor_visible=False)
@@ -172,6 +199,12 @@ class StatusPage(Gtk.Box):
         else:
             self._launch.remove_css_class("suggested-action")
             self._install.add_css_class("suggested-action")
+        while child := self._gm_row.get_first_child():
+            self._gm_row.remove(child)
+        gm_ok = status.gamemode and status.gamemode_service and not status.ananicy_active
+        self._gm_row.append(_row(_("GameMode"), gm_ok, _gamemode_detail(status)))
+        self._gm_install.set_sensitive(not gm_ok)
+        self._gm_remove.set_sensitive(status.gamemode)
         self._summary.set_text(_("Ready for Steam") if status.ready else _("Not ready for Steam yet"))
         self._summary.remove_css_class("gtt-ok" if not status.ready else "gtt-missing")
         self._summary.add_css_class("gtt-ok" if status.ready else "gtt-missing")

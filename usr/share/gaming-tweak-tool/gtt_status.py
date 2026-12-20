@@ -53,6 +53,10 @@ class Status:
     vulkan_driver: bool = True
     lib32_vulkan_driver: bool = False
     gtt_state: set = field(default_factory=set)
+    gamemode: bool = False
+    lib32_gamemode: bool = False
+    gamemode_service: bool = False
+    ananicy_active: bool = False
 
     @property
     def ready(self):
@@ -211,4 +215,8 @@ def check():
         vulkan_driver=any(p in pkgs for p in VULKAN_DRIVERS),
         lib32_vulkan_driver=any(p in pkgs for p in LIB32_VULKAN),
         gtt_state=read_gtt_state(),
+        gamemode="gamemode" in pkgs,
+        lib32_gamemode="lib32-gamemode" in pkgs,
+        gamemode_service=_run(["systemctl", "--user", "is-enabled", "gamemoded"]).strip() == "enabled",
+        ananicy_active=_run(["systemctl", "is-active", "ananicy-cpp"]).strip() == "active",
     )
