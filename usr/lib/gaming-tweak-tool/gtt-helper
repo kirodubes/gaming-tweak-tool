@@ -1,0 +1,180 @@
+#!/bin/bash
+set -euo pipefail
+#####################################################################
+# Author    : Erik Dubois
+# Website   : https://kiroproject.be
+#####################################################################
+#
+#   DO NOT JUST RUN THIS. EXAMINE AND JUDGE. RUN AT YOUR OWN RISK.
+#
+#   Purpose:
+#   - Root helper for Gaming Tweak Tool, started through pkexec.
+#   - Named subcommands only: enable-multilib, disable-multilib,
+#     install, remove, gen-locale.
+#   - install/remove accept only packages on the allowlist below and
+#     record what GTT added in /var/lib/gaming-tweak-tool/state.
+#
+#   Why: the GTK window runs as the user; only these steps need root,
+#   and polkit can grant exactly this file and nothing else.
+#
+#####################################################################
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+#####################################################################
+# Colors
+#####################################################################
+if command -v tput >/dev/null 2>&1 && [[ -t 1 ]]; then
+    RED="$(tput setaf 1)"
+    GREEN="$(tput setaf 2)"
+    YELLOW="$(tput setaf 3)"
+    BLUE="$(tput setaf 4)"
+    CYAN="$(tput setaf 6)"
+    RESET="$(tput sgr0)"
+else
+    RED="" GREEN="" YELLOW="" BLUE="" CYAN="" RESET=""
+fi
+#####################################################################
+# Logging
+#####################################################################
+log_section() { echo; echo "${GREEN}############################################################################${RESET}"; echo "$1"; echo "${GREEN}############################################################################${RESET}"; echo; }
+log_info()    { echo; echo "${BLUE}############################################################################${RESET}"; echo "$1"; echo "${BLUE}############################################################################${RESET}"; echo; }
+log_warn()    { echo; echo "${YELLOW}############################################################################${RESET}"; echo "$1"; echo "${YELLOW}############################################################################${RESET}"; echo; }
+log_error()   { echo; echo "${RED}############################################################################${RESET}"; echo "$1"; echo "${RED}############################################################################${RESET}"; echo; }
+log_success() { echo; echo "${GREEN}############################################################################${RESET}"; echo "$1"; echo "${GREEN}############################################################################${RESET}"; echo; }
+#####################################################################
+# Error handling
+#####################################################################
+on_error() {
+    echo "${RED}ERROR on line $1: $2${RESET}" >&2
+    # The GUI reads this output live: only pause when a person runs it in a terminal
+    if [[ -t 1 ]]; then sleep 10; fi
+}
+trap 'on_error "$LINENO" "$BASH_COMMAND"' ERR
+#####################################################################
+# Functions
+#####################################################################
+PACMAN_CONF="/etc/pacman.conf"
+LOCALE_GEN="/etc/locale.gen"
+STATE_DIR="/var/lib/gaming-tweak-tool"
+STATE_FILE="${STATE_DIR}/state"
+ALLOWLIST_FILE="${SCRIPT_DIR}/allowlist"
+
+state_add() {
+    mkdir -p "${STATE_DIR}"
+    touch "${STATE_FILE}"
+    grep -qxF "$1" "${STATE_FILE}" || echo "$1" >> "${STATE_FILE}"
+}
+
+state_del() {
+    [[ -f "${STATE_FILE}" ]] || return 0
+    grep -vxF "$1" "${STATE_FILE}" > "${STATE_FILE}.new" || true
+    mv "${STATE_FILE}.new" "${STATE_FILE}"
+}
+
+check_allowed() {
+    local pkg name
+    for pkg in "$@"; do
+        # A repo prefix (chaotic-aur/lib32-nvidia-580xx-utils) keeps the 580xx pair in one repo
+        name="${pkg#*/}"
+        if [[ "${pkg}" == */* ]] && ! grep -q "^\[${pkg%%/*}\]" "${PACMAN_CONF}"; then
+            log_error "Repo ${pkg%%/*} is not enabled"; exit 2
+        fi
+        if ! grep -qxF "${name}" "${ALLOWLIST_FILE}"; then
+            log_error "Not allowed: ${pkg}"; exit 2
+        fi
+    done
+}
+
+backup_conf() {
+    [[ -f "${PACMAN_CONF}.gtt-bak" ]] || cp -a "${PACMAN_CONF}" "${PACMAN_CONF}.gtt-bak"
+}
+
+enable_multilib() {
+    if grep -q '^\[multilib\]' "${PACMAN_CONF}"; then
+        log_info "multilib is already on"; return 0
+    fi
+    backup_conf
+    if grep -q '^#\[multilib\]' "${PACMAN_CONF}"; then
+        # Uncomment in place: on Kiro multilib sits above [cachyos], and moving it below would pull cachyos lib32-mesa
+        sed -i '/^#\[multilib\]/{s/^#//;n;s/^#Include/Include/}' "${PACMAN_CONF}"
+    else
+        sed -i '/^Include = \/etc\/pacman.d\/mirrorlist/{x;/^\[extra\]$/{x;a\
+\
+[multilib]\
+Include = /etc/pacman.d/mirrorlist
+;b};x}; /^\[extra\]$/h' "${PACMAN_CONF}"
+    fi
+    grep -q '^\[multilib\]' "${PACMAN_CONF}" || { log_error "Could not turn on multilib"; exit 3; }
+    state_add "multilib"
+    log_success "multilib is on"
+}
+
+disable_multilib() {
+    if pacman -Qq | grep -q '^lib32-'; then
+        log_warn "32-bit packages are still installed: multilib stays on"; return 0
+    fi
+    if ! grep -qxF "multilib" "${STATE_FILE}" 2>/dev/null; then
+        log_info "GTT did not turn multilib on: leaving it as it is"; return 0
+    fi
+    sed -i '/^\[multilib\]/{s/^/#/;n;s/^Include/#Include/}' "${PACMAN_CONF}"
+    pacman -Sy
+    state_del "multilib"
+    log_success "multilib is off"
+}
+
+install_pkgs() {
+    [[ $# -gt 0 ]] || { log_error "install: no packages"; exit 2; }
+    check_allowed "$@"
+    local before
+    before="$(pacman -Qq)"
+    pacman -Syu --needed --noconfirm "$@"
+    local pkg
+    for pkg in "$@"; do
+        grep -qxF "${pkg#*/}" <<< "${before}" || state_add "pkg:${pkg#*/}"
+    done
+    log_success "Installed: $*"
+}
+
+remove_pkgs() {
+    [[ $# -gt 0 ]] || { log_error "remove: no packages"; exit 2; }
+    check_allowed "$@"
+    local present=() pkg
+    for pkg in "$@"; do
+        if pacman -Qq "${pkg}" >/dev/null 2>&1; then present+=("${pkg}"); else state_del "pkg:${pkg}"; fi
+    done
+    # One at a time: a package another app still needs (lib32-mesa for wine) stays, the rest goes
+    for pkg in "${present[@]}"; do
+        if pacman -Rns --noconfirm "${pkg}"; then
+            state_del "pkg:${pkg}"
+        else
+            log_warn "Kept ${pkg}: something else still needs it"
+        fi
+    done
+    log_success "Remove step finished"
+}
+
+gen_locale() {
+    if locale -a | grep -qix 'en_US.utf8'; then
+        log_info "en_US.UTF-8 already exists"; return 0
+    fi
+    sed -i 's/^#\s*en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/' "${LOCALE_GEN}"
+    grep -q '^en_US.UTF-8 UTF-8' "${LOCALE_GEN}" || echo "en_US.UTF-8 UTF-8" >> "${LOCALE_GEN}"
+    locale-gen
+    state_add "locale"
+    log_success "en_US.UTF-8 generated"
+}
+
+main() {
+    local cmd="${1:-}"
+    shift || true
+    case "${cmd}" in
+        enable-multilib)  enable_multilib ;;
+        disable-multilib) disable_multilib ;;
+        install)          install_pkgs "$@" ;;
+        remove)           remove_pkgs "$@" ;;
+        gen-locale)       gen_locale ;;
+        *) log_error "Unknown command: ${cmd:-none}"; exit 2 ;;
+    esac
+    log_success "$(basename "$0") done"
+}
+
+main "$@"

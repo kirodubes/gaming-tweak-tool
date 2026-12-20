@@ -1,0 +1,108 @@
+"""Tests for the status rules and the Steam plans; no system access."""
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "usr/share/gaming-tweak-tool"))
+
+import gtt_status as st  # noqa: E402
+import gtt_steam as sp  # noqa: E402
+
+
+def _status(installed, vendors, **kw):
+    s = st.Status(
+        multilib=kw.get("multilib", False),
+        steam="steam" in installed,
+        gpus=[(v, v) for v in vendors],
+        lib32_missing=st.lib32_missing(installed, set(vendors)),
+        locale_ok=kw.get("locale_ok", True),
+        nvidia_580xx_repo=kw.get("repo"),
+        vulkan_driver=any(p in installed for p in st.VULKAN_DRIVERS),
+        gtt_state=kw.get("state", set()),
+    )
+    return s
+
+
+def _install_args(plan):
+    return [a for step in plan.steps if "install" in step.argv for a in step.argv[step.argv.index("install") + 1:]]
+
+
+class Lib32Rules(unittest.TestCase):
+    def test_intel(self):
+        self.assertEqual(st.lib32_missing({"mesa", "vulkan-intel"}, {"intel"}), ["lib32-mesa", "lib32-vulkan-intel"])
+
+    def test_amd(self):
+        self.assertEqual(st.lib32_missing({"mesa", "vulkan-radeon"}, {"amd"}), ["lib32-mesa", "lib32-vulkan-radeon"])
+
+    def test_nvidia_current(self):
+        got = st.lib32_missing({"nvidia-utils", "opencl-nvidia"}, {"nvidia"})
+        self.assertEqual(got, ["lib32-nvidia-utils", "lib32-opencl-nvidia"])
+
+    def test_hybrid(self):
+        got = st.lib32_missing({"mesa", "vulkan-intel", "nvidia-utils"}, {"intel", "nvidia"})
+        self.assertEqual(got, ["lib32-mesa", "lib32-nvidia-utils", "lib32-vulkan-intel"])
+
+    def test_leftover_nvidia_on_intel(self):
+        self.assertNotIn("lib32-nvidia-utils", st.lib32_missing({"mesa", "nvidia-utils"}, {"intel"}))
+
+    def test_nouveau(self):
+        self.assertIn("lib32-vulkan-nouveau", st.lib32_missing({"mesa", "vulkan-nouveau"}, {"nvidia"}))
+
+    def test_version_mismatch(self):
+        got = st.version_mismatch({"nvidia-utils": "620.1-1", "lib32-nvidia-utils": "615.2-1"})
+        self.assertEqual(len(got), 1)
+        self.assertEqual(st.version_mismatch({"nvidia-utils": "620.1-1", "lib32-nvidia-utils": "620.1-2"}), [])
+
+    def test_repo_of(self):
+        sl = "chaotic-aur nvidia-580xx-utils 580.1-2\ncachyos nvidia-580xx-utils 580.1-1 [installed]\n"
+        self.assertEqual(st.repo_of("nvidia-580xx-utils", "580.1-1", sl), "cachyos")
+
+    def test_locale(self):
+        self.assertTrue(st.locale_ok("C\nen_US.utf8\n"))
+        self.assertFalse(st.locale_ok("C\nnl_BE.utf8\n"))
+
+
+class InstallPlan(unittest.TestCase):
+    def test_fresh_intel(self):
+        plan = sp.install_plan(_status({"mesa", "vulkan-intel"}, ["intel"]))
+        self.assertEqual(plan.steps[0].argv[-1], "enable-multilib")
+        args = _install_args(plan)
+        self.assertIn("steam", args)
+        self.assertIn("lib32-vulkan-intel", args)
+        self.assertIn("ttf-liberation", args)
+
+    def test_multilib_on_and_steam_present(self):
+        plan = sp.install_plan(_status({"mesa", "vulkan-intel", "steam"}, ["intel"], multilib=True))
+        self.assertNotIn("enable-multilib", [a for s in plan.steps for a in s.argv])
+        self.assertNotIn("steam", _install_args(plan))
+
+    def test_580xx_follows_repo(self):
+        plan = sp.install_plan(_status({"nvidia-580xx-utils"}, ["nvidia"], repo="chaotic-aur"))
+        self.assertIn("chaotic-aur/lib32-nvidia-580xx-utils", _install_args(plan))
+
+    def test_580xx_without_repo_is_blocked(self):
+        self.assertEqual(sp.install_plan(_status({"nvidia-580xx-utils"}, ["nvidia"])).blocked, "580xx")
+
+    def test_no_vulkan_driver_names_swrast(self):
+        self.assertIn("lib32-vulkan-swrast", _install_args(sp.install_plan(_status({"mesa"}, ["other"]))))
+
+    def test_locale_step(self):
+        plan = sp.install_plan(_status({"mesa", "vulkan-intel"}, ["intel"], locale_ok=False))
+        self.assertEqual(plan.steps[-1].argv[-1], "gen-locale")
+
+
+class RemovePlan(unittest.TestCase):
+    def test_removes_what_gtt_added(self):
+        state = {"multilib", "pkg:steam", "pkg:lib32-mesa", "pkg:ttf-liberation"}
+        plan = sp.remove_plan(_status({"steam"}, ["intel"], multilib=True, state=state))
+        self.assertEqual(plan.steps[0].argv[3:], ["steam", "lib32-mesa", "ttf-liberation"])
+        self.assertEqual(plan.steps[-1].argv[-1], "disable-multilib")
+
+    def test_multilib_untouched_when_gtt_did_not_enable_it(self):
+        plan = sp.remove_plan(_status({"steam"}, ["intel"], multilib=True, state={"pkg:steam"}))
+        self.assertNotIn("disable-multilib", [a for s in plan.steps for a in s.argv])
+
+
+if __name__ == "__main__":
+    unittest.main()

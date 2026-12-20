@@ -8,6 +8,8 @@ from pathlib import Path
 
 PACMAN_CONF = Path("/etc/pacman.conf")
 KIRO_HWD_STATE = Path("/var/lib/kiro-hwd/state")
+GTT_STATE = Path("/var/lib/gaming-tweak-tool/state")
+KNOWN_ISSUES = Path(__file__).with_name("known-issues.json")
 
 VENDORS = {"8086": "intel", "1002": "amd", "10de": "nvidia"}
 
@@ -44,10 +46,18 @@ class Status:
     drivers: list = field(default_factory=list)
     lib32_missing: list = field(default_factory=list)
     kiro_hwd: dict | None = None
+    locale_ok: bool = True
+    version_mismatch: list = field(default_factory=list)
+    known_issues: list = field(default_factory=list)
+    nvidia_580xx_repo: str | None = None
+    vulkan_driver: bool = True
+    gtt_state: set = field(default_factory=set)
 
     @property
     def ready(self):
-        return self.multilib and self.steam and not self.lib32_missing
+        return (
+            self.multilib and self.steam and not self.lib32_missing and self.locale_ok and not self.version_mismatch
+        )
 
 
 def multilib_enabled(conf_text):
@@ -56,9 +66,68 @@ def multilib_enabled(conf_text):
 
 
 def installed_packages():
-    """Names of all installed packages."""
-    out = subprocess.run(["pacman", "-Qq"], capture_output=True, text=True, check=False)
-    return set(out.stdout.split())
+    """Installed packages as {name: version}."""
+    out = subprocess.run(["pacman", "-Q"], capture_output=True, text=True, check=False)
+    return dict(line.split(" ", 1) for line in out.stdout.splitlines() if " " in line)
+
+
+def _run(argv):
+    try:
+        return subprocess.run(argv, capture_output=True, text=True, check=False).stdout
+    except FileNotFoundError:
+        return ""
+
+
+VULKAN_DRIVERS = ("vulkan-intel", "vulkan-radeon", "vulkan-nouveau", "vulkan-swrast", "nvidia-utils", "nvidia-580xx-utils")
+
+# 32-bit and 64-bit NVIDIA userspace must be the same version, or Steam fails with GLXBadContext
+VERSION_PAIRS = (("nvidia-utils", "lib32-nvidia-utils"), ("nvidia-580xx-utils", "lib32-nvidia-580xx-utils"))
+
+
+def version_mismatch(installed):
+    """(package, version, lib32 package, version) for every NVIDIA pair at different versions."""
+    return [
+        (a, installed[a], b, installed[b])
+        for a, b in VERSION_PAIRS
+        if a in installed and b in installed and installed[a].split("-")[0] != installed[b].split("-")[0]
+    ]
+
+
+def locale_ok(locale_a_text):
+    """True when en_US.UTF-8 is generated; Steam needs it."""
+    return any(line.strip().lower() in ("en_us.utf8", "en_us.utf-8") for line in locale_a_text.splitlines())
+
+
+def repo_of(pkg, version, sl_text):
+    """The sync repo that has pkg at exactly this version, from `pacman -Sl` output."""
+    for line in sl_text.splitlines():
+        parts = line.split()
+        if len(parts) >= 3 and parts[1] == pkg and parts[2] == version:
+            return parts[0]
+    return None
+
+
+def known_issues(installed, vendors, path=KNOWN_ISSUES):
+    """Notes from the shipped known-issues file that match an installed package version and a present GPU."""
+    try:
+        issues = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return []
+    return [
+        i["note"]
+        for i in issues
+        if i.get("package") in installed
+        and installed[i["package"]].startswith(i.get("version_prefix", ""))
+        and ("vendor" not in i or i["vendor"] in vendors)
+    ]
+
+
+def read_gtt_state(path=GTT_STATE):
+    """What GTT itself changed: "multilib", "locale" and "pkg:<name>" lines."""
+    try:
+        return set(path.read_text().split())
+    except OSError:
+        return set()
 
 
 def parse_gpus(lspci_text):
@@ -103,11 +172,10 @@ def check():
         conf = PACMAN_CONF.read_text()
     except OSError:
         conf = ""
-    try:
-        lspci = subprocess.run(["lspci", "-nn"], capture_output=True, text=True, check=False).stdout
-    except FileNotFoundError:
-        lspci = ""
-    gpus = parse_gpus(lspci)
+    gpus = parse_gpus(_run(["lspci", "-nn"]))
+    repo_580xx = None
+    if "nvidia-580xx-utils" in pkgs:
+        repo_580xx = repo_of("nvidia-580xx-utils", pkgs["nvidia-580xx-utils"], _run(["pacman", "-Sl"]))
     vendors = {v for v, _desc in gpus}
     return Status(
         multilib=multilib_enabled(conf),
@@ -116,4 +184,10 @@ def check():
         drivers=sorted(p for p in LIB32_FOR if p in pkgs),
         lib32_missing=lib32_missing(pkgs, vendors),
         kiro_hwd=read_kiro_hwd_state(),
+        locale_ok=locale_ok(_run(["locale", "-a"])),
+        version_mismatch=version_mismatch(pkgs),
+        known_issues=known_issues(pkgs, vendors),
+        nvidia_580xx_repo=repo_580xx,
+        vulkan_driver=any(p in pkgs for p in VULKAN_DRIVERS),
+        gtt_state=read_gtt_state(),
     )

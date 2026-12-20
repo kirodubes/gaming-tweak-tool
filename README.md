@@ -13,7 +13,11 @@ It is built for Kiro, where the 32-bit repository (multilib) is off by default a
   - the 32-bit drivers that match them
   - Steam itself
 
-Coming next: turning multilib on and off, installing the matching 32-bit drivers, installing and removing Steam, GameMode, and removing everything again.
+  - known problems, such as NVIDIA 32-bit and 64-bit drivers at different versions, a missing en_US.UTF-8 locale, or a driver version known to crash Steam
+- **Set up Steam:** shows the plan first, then turns on multilib, updates the system and installs Steam with the 32-bit drivers that match your graphics card, a font and ntsync, in one go.
+- **Remove Steam:** takes away Steam and only what GTT added. Multilib goes off again only when GTT turned it on and no other 32-bit package needs it.
+
+Coming next: GameMode.
 
 The app runs as your normal user. It asks for your password only for the steps that change the system.
 
@@ -24,6 +28,8 @@ The app runs as your normal user. It asks for your password only for the steps t
 | `/usr/bin/gaming-tweak-tool`                     | Launcher              |
 | `/usr/share/gaming-tweak-tool/`                  | The app (Python, GTK4) |
 | `/usr/share/applications/gaming-tweak-tool.desktop` | Menu entry         |
+| `/usr/lib/gaming-tweak-tool/gtt-helper`          | Root helper (pkexec), fixed commands and package list |
+| `/usr/share/polkit-1/actions/be.kiroproject.gaming-tweak-tool.policy` | Password prompt for the helper |
 
 ## Install
 

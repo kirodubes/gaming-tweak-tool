@@ -1,0 +1,8 @@
+[
+  {
+    "package": "nvidia-utils",
+    "vendor": "nvidia",
+    "version_prefix": "620.",
+    "note": "NVIDIA driver 620 can crash the Steam window (error 0x3000). Not fixed yet upstream; the reported workaround is driver 615. Checked 2026-12-20."
+  }
+]
