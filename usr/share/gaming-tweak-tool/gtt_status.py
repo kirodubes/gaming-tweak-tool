@@ -51,6 +51,7 @@ class Status:
     known_issues: list = field(default_factory=list)
     nvidia_580xx_repo: str | None = None
     vulkan_driver: bool = True
+    lib32_vulkan_driver: bool = False
     gtt_state: set = field(default_factory=set)
 
     @property
@@ -79,6 +80,15 @@ def _run(argv):
 
 
 VULKAN_DRIVERS = ("vulkan-intel", "vulkan-radeon", "vulkan-nouveau", "vulkan-swrast", "nvidia-utils", "nvidia-580xx-utils")
+
+LIB32_VULKAN = (
+    "lib32-vulkan-intel",
+    "lib32-vulkan-radeon",
+    "lib32-vulkan-nouveau",
+    "lib32-vulkan-swrast",
+    "lib32-nvidia-utils",
+    "lib32-nvidia-580xx-utils",
+)
 
 # 32-bit and 64-bit NVIDIA userspace must be the same version, or Steam fails with GLXBadContext
 VERSION_PAIRS = (("nvidia-utils", "lib32-nvidia-utils"), ("nvidia-580xx-utils", "lib32-nvidia-580xx-utils"))
@@ -142,7 +152,10 @@ def parse_gpus(lspci_text):
     return gpus
 
 
-def _wanted(pkg, vendors):
+def _wanted(pkg, vendors, installed=()):
+    # Kiro ships vulkan-nouveau by default; next to the proprietary driver nouveau is never used
+    if pkg == "vulkan-nouveau" and ("nvidia-utils" in installed or "nvidia-580xx-utils" in installed):
+        return False
     if pkg in NEEDS_VENDOR:
         return NEEDS_VENDOR[pkg] in vendors
     return bool(vendors)
@@ -153,7 +166,7 @@ def lib32_missing(installed, vendors):
     return sorted(
         lib
         for pkg, lib in LIB32_FOR.items()
-        if pkg in installed and lib not in installed and _wanted(pkg, vendors)
+        if pkg in installed and lib not in installed and _wanted(pkg, vendors, installed)
     )
 
 
@@ -189,5 +202,6 @@ def check():
         known_issues=known_issues(pkgs, vendors),
         nvidia_580xx_repo=repo_580xx,
         vulkan_driver=any(p in pkgs for p in VULKAN_DRIVERS),
+        lib32_vulkan_driver=any(p in pkgs for p in LIB32_VULKAN),
         gtt_state=read_gtt_state(),
     )

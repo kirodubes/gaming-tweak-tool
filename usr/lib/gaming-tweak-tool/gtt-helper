@@ -108,8 +108,22 @@ Include = /etc/pacman.d/mirrorlist
     log_success "multilib is on"
 }
 
+cleanup_lib32_deps() {
+    # device-mapper depends on a bare libudev.so, which lib32-systemd also provides, so -Rns never takes
+    # lib32-systemd and its 8 lib32 deps away. pacman still refuses any that a real app (wine) needs.
+    local deps
+    mapfile -t deps < <(pacman -Qqd | grep '^lib32-' || true)
+    [[ ${#deps[@]} -gt 0 ]] || return 0
+    log_info "Removing 32-bit packages left over as dependencies: ${deps[*]}"
+    remove_list "${deps[@]}"
+}
+
 disable_multilib() {
-    if pacman -Qq | grep -q '^lib32-'; then
+    if grep -qxF "multilib" "${STATE_FILE}" 2>/dev/null; then
+        cleanup_lib32_deps
+    fi
+    # Count instead of grep -q: grep -q exits early, pacman gets SIGPIPE and pipefail turns "found" into "not found"
+    if [[ "$(pacman -Qq | grep -c '^lib32-' || true)" -gt 0 ]]; then
         log_warn "32-bit packages are still installed: multilib stays on"; return 0
     fi
     if ! grep -qxF "multilib" "${STATE_FILE}" 2>/dev/null; then
@@ -141,19 +155,37 @@ remove_pkgs() {
     for pkg in "$@"; do
         if pacman -Qq "${pkg}" >/dev/null 2>&1; then present+=("${pkg}"); else state_del "pkg:${pkg}"; fi
     done
-    # One at a time: a package another app still needs (lib32-mesa for wine) stays, the rest goes
-    for pkg in "${present[@]}"; do
-        if pacman -Rns --noconfirm "${pkg}"; then
-            state_del "pkg:${pkg}"
-        else
-            log_warn "Kept ${pkg}: something else still needs it"
-        fi
+    [[ ${#present[@]} -gt 0 ]] || { log_info "Nothing to remove"; return 0; }
+    remove_list "${present[@]}"
+}
+
+remove_list() {
+    local pkg
+    # One transaction first, so packages that only need each other go together
+    if pacman -Rns --noconfirm "$@"; then
+        for pkg in "$@"; do state_del "pkg:${pkg}"; done
+        log_success "Removed: $*"; return 0
+    fi
+    # Something else still needs one of them (lib32-mesa for wine): remove what can go, pass after pass
+    local left=("$@") kept progress
+    while :; do
+        kept=() progress=0
+        for pkg in "${left[@]}"; do
+            if pacman -Rns --noconfirm "${pkg}" >/dev/null 2>&1; then
+                state_del "pkg:${pkg}"; progress=1
+            else
+                kept+=("${pkg}")
+            fi
+        done
+        left=("${kept[@]}")
+        [[ ${progress} -eq 1 && ${#left[@]} -gt 0 ]] || break
     done
+    for pkg in "${left[@]}"; do log_warn "Kept ${pkg}: something else still needs it"; done
     log_success "Remove step finished"
 }
 
 gen_locale() {
-    if locale -a | grep -qix 'en_US.utf8'; then
+    if [[ "$(locale -a | grep -cix 'en_US.utf8' || true)" -gt 0 ]]; then
         log_info "en_US.UTF-8 already exists"; return 0
     fi
     sed -i 's/^#\s*en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/' "${LOCALE_GEN}"

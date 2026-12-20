@@ -14,7 +14,12 @@
 - The 32-bit 580xx driver comes from the repo of the installed 64-bit one (chaotic-aur and cachyos have different pkgrels), installed as `<repo>/lib32-nvidia-580xx-utils`. With no repo carrying 580xx, GTT stops and explains instead.
 - Removal goes one package at a time, so a package another app still needs (`lib32-mesa` for wine) stays.
 - Known issues come from `known-issues.json` in the package, matched on package version and GPU vendor.
-- 17 unit tests in `tests/test_gtt.py` cover the driver rules and both plans.
+- Tested for real on a Kiro VM (virtio GPU), picard (Intel HD 630) and riker (RTX 2060, nvidia-open 620). Fixes from those runs:
+  - A Vulkan driver that matches no GPU (Kiro ships `vulkan-nouveau`) no longer counts as the 32-bit provider: GTT names `lib32-vulkan-swrast` itself so pacman never picks `lib32-nvidia-utils` by alphabet. Next to the proprietary NVIDIA driver, `lib32-vulkan-nouveau` is no longer suggested.
+  - `pacman -Qq | grep -q` under `pipefail` read "found" as "not found" (grep exits early, pacman gets SIGPIPE), so multilib was turned off with 32-bit packages still installed. Counting with `grep -c` fixes it.
+  - Removal runs as one transaction, with pass-after-pass single removals only as a fallback: the old one-by-one order left dependencies behind.
+  - `device-mapper` depends on a bare `libudev.so`, which `lib32-systemd` also provides, so `-Rns` never removed `lib32-systemd` and 8 lib32 deps. Before turning multilib off, GTT now removes the 32-bit packages left over as dependencies; pacman still refuses any that a real app needs.
+- 19 unit tests in `tests/test_gtt.py` cover the driver rules and both plans.
 - `gtt_status.py` has no GTK import, so it can be tested on its own. It reads `/etc/pacman.conf`, `pacman -Qq` and `lspci -nn`, and kiro-hwd's `/var/lib/kiro-hwd/state` when that file exists.
 - A 32-bit driver is only suggested when its driver package is installed **and** a matching graphics card is present. A leftover `nvidia-utils` on an Intel-only machine no longer asks for `lib32-nvidia-utils`.
 - The app runs as the normal user. Root steps will go through a pkexec helper, not a root GTK window.

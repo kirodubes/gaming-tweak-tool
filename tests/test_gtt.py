@@ -19,6 +19,7 @@ def _status(installed, vendors, **kw):
         locale_ok=kw.get("locale_ok", True),
         nvidia_580xx_repo=kw.get("repo"),
         vulkan_driver=any(p in installed for p in st.VULKAN_DRIVERS),
+        lib32_vulkan_driver=any(p in installed for p in st.LIB32_VULKAN),
         gtt_state=kw.get("state", set()),
     )
     return s
@@ -48,6 +49,11 @@ class Lib32Rules(unittest.TestCase):
 
     def test_nouveau(self):
         self.assertIn("lib32-vulkan-nouveau", st.lib32_missing({"mesa", "vulkan-nouveau"}, {"nvidia"}))
+
+    def test_nouveau_skipped_next_to_proprietary(self):
+        got = st.lib32_missing({"mesa", "vulkan-nouveau", "nvidia-utils"}, {"nvidia"})
+        self.assertNotIn("lib32-vulkan-nouveau", got)
+        self.assertIn("lib32-nvidia-utils", got)
 
     def test_version_mismatch(self):
         got = st.version_mismatch({"nvidia-utils": "620.1-1", "lib32-nvidia-utils": "615.2-1"})
@@ -86,6 +92,12 @@ class InstallPlan(unittest.TestCase):
 
     def test_no_vulkan_driver_names_swrast(self):
         self.assertIn("lib32-vulkan-swrast", _install_args(sp.install_plan(_status({"mesa"}, ["other"]))))
+
+    def test_unmatched_vulkan_driver_still_names_lib32_provider(self):
+        # Virtio GPU with vulkan-nouveau installed: nothing matches, so a lib32 provider must still be named
+        args = _install_args(sp.install_plan(_status({"mesa", "vulkan-nouveau"}, ["other"])))
+        self.assertIn("lib32-vulkan-swrast", args)
+        self.assertNotIn("vulkan-swrast", args)
 
     def test_locale_step(self):
         plan = sp.install_plan(_status({"mesa", "vulkan-intel"}, ["intel"], locale_ok=False))

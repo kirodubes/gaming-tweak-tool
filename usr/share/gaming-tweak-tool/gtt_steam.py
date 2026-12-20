@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass
 
+from gtt_status import LIB32_VULKAN
+
 HELPER = "/usr/lib/gaming-tweak-tool/gtt-helper"
 
 # Packages GTT names itself so pacman never has to ask which provider to use
@@ -35,9 +37,11 @@ def _lib32_set(status):
             # The 32-bit 580xx build must come from the repo of the installed 64-bit one (pkgrels differ)
             pkg = f"{status.nvidia_580xx_repo}/{pkg}"
         pkgs.append(pkg)
+    # Steam needs a (lib32-)vulkan-driver provider; left open, pacman picks the NVIDIA one alphabetically
     if not status.vulkan_driver:
-        # Without any Vulkan driver pacman would pick lib32-nvidia-utils alphabetically: name the software one
-        pkgs += ["vulkan-swrast", "lib32-vulkan-swrast"]
+        pkgs.append("vulkan-swrast")
+    if not status.lib32_vulkan_driver and not any(p.split("/")[-1] in LIB32_VULKAN for p in pkgs):
+        pkgs.append("lib32-vulkan-swrast")
     return pkgs
 
 
