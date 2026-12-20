@@ -29,6 +29,9 @@ import gi  # noqa: E402
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk  # noqa: E402
 
+DEFAULT_WIDTH = 840
+DEFAULT_HEIGHT = 900
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE_DIR)
 
@@ -56,8 +59,9 @@ class Main(Gtk.ApplicationWindow):
     def __init__(self, app):
         super().__init__(application=app, title="Gaming Tweak Tool")
         self._prefs = gtt_config.load_prefs()
-        w = self._prefs.get("window_width", 760)
-        h = self._prefs.get("window_height", 760)
+        # A saved size smaller than the default would hide the GameMode buttons: never open below it
+        w = max(self._prefs.get("window_width", 0), DEFAULT_WIDTH)
+        h = max(self._prefs.get("window_height", 0), DEFAULT_HEIGHT)
         self.set_default_size(w, h)
         self.connect("close-request", self._on_close)
         self._load_css()
