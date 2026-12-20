@@ -3,6 +3,7 @@
 ## 2026.12.20
 
 ### What Changed
+- **Hands over to Gaming Tweak Tool Premium**: with Premium installed, the menu entry and the `gaming-tweak-tool` command open Premium; both apps install side by side. `gaming-tweak-tool --free` still opens the free app.
 - In the **Kiro Apps** menu (category `X-Kiro-Apps`), and the README names the Super + Ctrl + Shift + G key.
 - **Panel icon**: the window now shows the gamepad icon from the menu in the panel and window list. It said "python3" to the desktop, so Cinnamon (and others that match windows to menu entries) showed a generic gear (seen on riker).
 - **Premium preview**: at the bottom of the page a greyed Premium section lists the pages of Gaming Tweak Tool Premium (Launchers & tools, Launch options, MangoHud, Tweaks & performance mode, Benchmarks) in one line each, with a Get Premium on Ko-fi button. Layout only, no premium logic.
@@ -19,6 +20,7 @@
 - Initial package. Gaming Tweak Tool gets Steam working on Arch Linux and on Kiro. The first version has the status page: multilib, graphics cards, driver packages, the matching 32-bit drivers, Steam, and one "ready / not ready" line.
 
 ### Technical Details
+- `usr/bin/gaming-tweak-tool` execs `gaming-tweak-tool-premium` when it is on the PATH, unless the first argument is `--free` (shifted away). Same pattern as kiro-twm-tweak-tool; Premium no longer `conflicts` with this package.
 - `gaming-tweak-tool.py`: `GLib.set_prgname("gaming-tweak-tool")` (WM_CLASS now matches `gaming-tweak-tool.desktop`) and `Gtk.Window.set_default_icon_name("applications-games")`, the menu's `Icon=`. Same pattern as kirotux-cinnamon-premium (2026-12-14).
 - The preview is `_premium_preview()` in `gtt_gui.py`: an insensitive, dimmed box plus a normal button that opens https://ko-fi.com/erikdubois through `gtt_header._open_url`. 12 new strings in all 13 catalogs (98 entries, 0 fuzzy, 0 untranslated).
 - Translations follow fish-tweak-tool: `po/make-mo.sh` extracts `_()`/`N_()` strings from `usr/share/gaming-tweak-tool/*.py` and the menu entry (`po/gaming-tweak-tool.desktop.in`) into `po/gaming-tweak-tool.pot`, merges each `po/<lang>.po` and compiles `usr/share/locale/<lang>/LC_MESSAGES/gaming-tweak-tool.mo`, which the package ships as is. 86 entries, 0 fuzzy, 0 untranslated in all 13 catalogs. Shared top-row texts and ATT's wording (32-bit repository, Remove, Launch) were reused through `msgmerge --compendium`.

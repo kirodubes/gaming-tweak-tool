@@ -3,6 +3,7 @@
 Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arch Linux and on Kiro. It ships in nemesis_repo.
 
 - **Entry point:** `usr/share/gaming-tweak-tool/gaming-tweak-tool.py`, started by `usr/bin/gaming-tweak-tool`
+- **Hands over to Premium:** when `gaming-tweak-tool-premium` is installed, `usr/bin/gaming-tweak-tool` (and so the menu entry) execs it; `--free` opens this app anyway. Both packages install side by side, no conflict.
 - **Design and decisions:** the HQ study `STUDIES/GAMING-APP-STUDY.md`, plus `STUDIES/STEAM-INSTALL-STUDY.md` once it exists (both in Kiro-HQ, offline)
 
 ## Rules that hold
