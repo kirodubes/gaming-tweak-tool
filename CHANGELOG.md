@@ -7,6 +7,7 @@
 - **GameMode**: Set up / Remove, with its own row. Setup turns ananicy-cpp off when it runs (both change process priorities and fight each other), installs `gamemode` (+ `lib32-gamemode` when multilib is on), adds you to the `gamemode` group and turns on your `gamemoded` service. Remove undoes it and turns ananicy-cpp back on only when GTT turned it off.
 - Tested on plain Arch (the arch-pure VM, nemesis_repo added the README way, no chaotic-aur): Set up Steam and GameMode both pass.
 - The window opens at 840×900 so every row, button and plan shows without scrolling. A smaller size saved from an earlier version is ignored: that saved 760×600 kept the window small on the test VM.
+- The terminal-style **Details** panel has a Close button: it hides the panel and clears it, and the next run opens it again empty. Close is greyed out while a run is going.
 - **A live activity line** with a spinner under the buttons. During Set up / Remove it follows pacman ("Step 2 of 2: Installing lib32-mesa (12 of 41)", "Downloading steam…"). After Launch Steam it asks for patience, because the first start downloads Steam's own update, then says when Steam is updating and when its window is up (the `steamwebhelper` process), with a note after 10 minutes if nothing shows.
 - The shared tweak-tool top row: title, Steam version, language dropdown, ♥ Support and Quit, the same as fish-tweak-tool.
 - **Launch Steam** button: active once Steam is installed, and the highlighted button once everything is ready. Steam starts in its own session, so closing GTT leaves it running.

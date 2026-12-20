@@ -172,9 +172,20 @@ class StatusPage(Gtk.Box):
         self._output.set_vexpand(True)
         out_scroll = Gtk.ScrolledWindow(min_content_height=160)
         out_scroll.set_child(self._output)
-        out_scroll.set_visible(False)
-        self._out_scroll = out_scroll
-        self.append(out_scroll)
+        details_bar = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        details_label = Gtk.Label(xalign=0, hexpand=True)
+        details_label.set_markup("<b>" + GLib.markup_escape_text(_("Details")) + "</b>")
+        self._close_details = Gtk.Button(label=_("Close"))
+        self._close_details.set_tooltip_text(_("Hide the details"))
+        self._close_details.connect("clicked", self._on_close_details)
+        details_bar.append(details_label)
+        details_bar.append(self._close_details)
+        details = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+        details.append(details_bar)
+        details.append(out_scroll)
+        details.set_visible(False)
+        self._out_scroll = details
+        self.append(details)
         self._status = None
         self.refresh()
 
@@ -277,6 +288,11 @@ class StatusPage(Gtk.Box):
         row.append(cancel)
         self._plan_box.append(row)
 
+    def _on_close_details(self, _widget):
+        self._out_scroll.set_visible(False)
+        self._output.get_buffer().set_text("")
+        self._set_activity(None)
+
     def _append_output(self, text):
         buf = self._output.get_buffer()
         buf.insert(buf.get_end_iter(), text)
@@ -285,6 +301,8 @@ class StatusPage(Gtk.Box):
 
     def _run(self, steps):
         self._clear_plan()
+        self._output.get_buffer().set_text("")
+        self._close_details.set_sensitive(False)
         self._out_scroll.set_visible(True)
         self._install.set_sensitive(False)
         self._remove.set_sensitive(False)
@@ -310,6 +328,7 @@ class StatusPage(Gtk.Box):
                 failed = True
                 break
         GLib.idle_add(self._set_activity, _("Stopped: see the details below.") if failed else _("Done."), False)
+        GLib.idle_add(self._close_details.set_sensitive, True)
         GLib.idle_add(self.refresh)
 
 
