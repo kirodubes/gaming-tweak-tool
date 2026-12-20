@@ -175,11 +175,11 @@ class StatusPage(Gtk.Box):
         details_bar = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
         details_label = Gtk.Label(xalign=0, hexpand=True)
         details_label.set_markup("<b>" + GLib.markup_escape_text(_("Details")) + "</b>")
-        self._close_details = Gtk.Button(label=_("Close"))
-        self._close_details.set_tooltip_text(_("Hide the details"))
-        self._close_details.connect("clicked", self._on_close_details)
+        self._toggle_details = Gtk.Button(label=_("Hide"))
+        self._toggle_details.connect("clicked", self._on_toggle_details)
         details_bar.append(details_label)
-        details_bar.append(self._close_details)
+        details_bar.append(self._toggle_details)
+        self._log_scroll = out_scroll
         details = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
         details.append(details_bar)
         details.append(out_scroll)
@@ -288,10 +288,12 @@ class StatusPage(Gtk.Box):
         row.append(cancel)
         self._plan_box.append(row)
 
-    def _on_close_details(self, _widget):
-        self._out_scroll.set_visible(False)
-        self._output.get_buffer().set_text("")
-        self._set_activity(None)
+    def _show_log(self, shown):
+        self._log_scroll.set_visible(shown)
+        self._toggle_details.set_label(_("Hide") if shown else _("Show"))
+
+    def _on_toggle_details(self, _widget):
+        self._show_log(not self._log_scroll.get_visible())
 
     def _append_output(self, text):
         buf = self._output.get_buffer()
@@ -302,8 +304,8 @@ class StatusPage(Gtk.Box):
     def _run(self, steps):
         self._clear_plan()
         self._output.get_buffer().set_text("")
-        self._close_details.set_sensitive(False)
         self._out_scroll.set_visible(True)
+        self._show_log(True)
         self._install.set_sensitive(False)
         self._remove.set_sensitive(False)
         threading.Thread(target=self._run_steps, args=(steps,), daemon=True).start()
@@ -328,7 +330,6 @@ class StatusPage(Gtk.Box):
                 failed = True
                 break
         GLib.idle_add(self._set_activity, _("Stopped: see the details below.") if failed else _("Done."), False)
-        GLib.idle_add(self._close_details.set_sensitive, True)
         GLib.idle_add(self.refresh)
 
 
