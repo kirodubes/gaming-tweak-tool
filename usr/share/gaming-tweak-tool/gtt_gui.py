@@ -78,9 +78,11 @@ class StatusPage(Gtk.Box):
         self._install.connect("clicked", lambda _widget: self._show_plan(gtt_steam.install_plan(self._status)))
         self._remove = Gtk.Button(label=_("Remove Steam"))
         self._remove.connect("clicked", lambda _widget: self._show_plan(gtt_steam.remove_plan(self._status)))
+        self._launch = Gtk.Button(label=_("Launch Steam"))
+        self._launch.connect("clicked", self._on_launch)
         refresh = Gtk.Button(label=_("Check again"))
         refresh.connect("clicked", lambda _widget: self.refresh())
-        for b in (self._install, self._remove, refresh):
+        for b in (self._launch, self._install, self._remove, refresh):
             buttons.append(b)
         self.append(buttons)
         self._plan_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
@@ -108,10 +110,24 @@ class StatusPage(Gtk.Box):
         self._status = status
         self._install.set_sensitive(not status.ready)
         self._remove.set_sensitive(status.steam)
+        self._launch.set_sensitive(status.steam)
+        # The main action follows the state: set up first, launch once ready
+        if status.ready:
+            self._install.remove_css_class("suggested-action")
+            self._launch.add_css_class("suggested-action")
+        else:
+            self._launch.remove_css_class("suggested-action")
+            self._install.add_css_class("suggested-action")
         self._summary.set_text(_("Ready for Steam") if status.ready else _("Not ready for Steam yet"))
         self._summary.remove_css_class("gtt-ok" if not status.ready else "gtt-missing")
         self._summary.add_css_class("gtt-ok" if status.ready else "gtt-missing")
         return False
+
+    def _on_launch(self, _widget):
+        # Own session: Steam keeps running when GTT closes
+        subprocess.Popen(
+            ["steam"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True
+        )
 
     def _clear_plan(self):
         while child := self._plan_box.get_first_child():
