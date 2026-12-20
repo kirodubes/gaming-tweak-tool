@@ -79,7 +79,14 @@ def _run(argv):
         return ""
 
 
-VULKAN_DRIVERS = ("vulkan-intel", "vulkan-radeon", "vulkan-nouveau", "vulkan-swrast", "nvidia-utils", "nvidia-580xx-utils")
+VULKAN_DRIVERS = (
+    "vulkan-intel",
+    "vulkan-radeon",
+    "vulkan-nouveau",
+    "vulkan-swrast",
+    "nvidia-utils",
+    "nvidia-580xx-utils",
+)
 
 LIB32_VULKAN = (
     "lib32-vulkan-intel",

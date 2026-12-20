@@ -4,6 +4,7 @@
 
 ### What Changed
 - **Set up Steam / Remove Steam.** GTT shows the plan first, then runs it with live output. Setup turns on multilib in place, updates the whole system and installs Steam, the matching 32-bit drivers, `ttf-liberation` and `ntsync-autoload` in one pacman run, and generates en_US.UTF-8 when it is missing. Remove takes away Steam and only what GTT added, and turns multilib off only when GTT turned it on and no 32-bit package is left.
+- **A live activity line** with a spinner under the buttons. During Set up / Remove it follows pacman ("Step 2 of 2: Installing lib32-mesa (12 of 41)", "Downloading steam…"). After Launch Steam it asks for patience, because the first start downloads Steam's own update, then says when Steam is updating and when its window is up (the `steamwebhelper` process), with a note after 10 minutes if nothing shows.
 - The shared tweak-tool top row: title, Steam version, language dropdown, ♥ Support and Quit, the same as fish-tweak-tool.
 - **Launch Steam** button: active once Steam is installed, and the highlighted button once everything is ready. Steam starts in its own session, so closing GTT leaves it running.
 - More checks on the status page: NVIDIA 32-bit and 64-bit drivers at different versions, a missing en_US.UTF-8 locale, and known issues (NVIDIA driver 620 crashing the Steam window).

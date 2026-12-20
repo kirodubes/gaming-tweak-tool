@@ -1,5 +1,7 @@
 """Status page: what Steam needs on this system and what is already there."""
 
+import os
+import re
 import subprocess
 import threading
 
@@ -12,6 +14,49 @@ import gtt_header
 import gtt_status
 import gtt_steam
 from gtt_i18n import _
+
+
+_PACMAN_ACTION = re.compile(r"^\((\d+)/(\d+)\) (installing|upgrading|reinstalling|removing|downgrading) (\S+)")
+_PACMAN_DOWNLOAD = re.compile(r"^\s*(\S+?)-[^-\s]+-[^-\s]+-(?:x86_64|any)\s+downloading")
+_ACTIONS = {
+    "installing": "Installing {pkg} ({n} of {total})",
+    "reinstalling": "Installing {pkg} ({n} of {total})",
+    "upgrading": "Updating {pkg} ({n} of {total})",
+    "downgrading": "Updating {pkg} ({n} of {total})",
+    "removing": "Removing {pkg} ({n} of {total})",
+}
+
+
+def activity_for(line):
+    """A short "what is happening now" text for one line of pacman or helper output, or None."""
+    m = _PACMAN_ACTION.match(line)
+    if m:
+        n, total, action, pkg = m.groups()
+        return _(_ACTIONS[action]).format(pkg=pkg, n=n, total=total)
+    m = _PACMAN_DOWNLOAD.match(line)
+    if m:
+        return _("Downloading {pkg}…").format(pkg=m.group(1))
+    if line.startswith(":: Synchronizing package databases"):
+        return _("Refreshing the package lists…")
+    if line.startswith(":: Starting full system upgrade"):
+        return _("Checking for system updates…")
+    if line.startswith(":: Running post-transaction hooks"):
+        return _("Finishing up…")
+    if line.startswith(("Generating locales", "  en_US.UTF-8")):
+        return _("Generating the en_US.UTF-8 locale…")
+    return None
+
+
+def _running_commands():
+    names = set()
+    for pid in os.listdir("/proc"):
+        if pid.isdigit():
+            try:
+                with open(f"/proc/{pid}/comm", encoding="utf-8") as f:
+                    names.add(f.read().strip())
+            except OSError:
+                continue
+    return names
 
 
 def _row(title, ok, detail):
@@ -86,6 +131,14 @@ class StatusPage(Gtk.Box):
         for b in (self._launch, self._install, self._remove, refresh):
             buttons.append(b)
         self.append(buttons)
+        activity = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        self._spinner = Gtk.Spinner()
+        self._activity = Gtk.Label(xalign=0, wrap=True)
+        activity.append(self._spinner)
+        activity.append(self._activity)
+        activity.set_visible(False)
+        self._activity_box = activity
+        self.append(activity)
         self._plan_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         self.append(self._plan_box)
         self._output = Gtk.TextView(editable=False, monospace=True, cursor_visible=False)
@@ -124,11 +177,44 @@ class StatusPage(Gtk.Box):
         self._summary.add_css_class("gtt-ok" if status.ready else "gtt-missing")
         return False
 
+    def _set_activity(self, text, busy=True):
+        self._activity_box.set_visible(bool(text))
+        self._activity.set_text(text or "")
+        self._spinner.set_spinning(busy)
+        return False
+
     def _on_launch(self, _widget):
         # Own session: Steam keeps running when GTT closes
         subprocess.Popen(
             ["steam"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True
         )
+        self._launch.set_sensitive(False)
+        self._set_activity(
+            _("Steam is starting. Please be patient: the first start downloads Steam's own update, "
+              "which can take a few minutes.")
+        )
+        self._launch_ticks = 0
+        GLib.timeout_add_seconds(2, self._watch_steam)
+
+    def _watch_steam(self):
+        # steam = the bootstrapper updating itself; steamwebhelper = the Steam window is up
+        self._launch_ticks += 1
+        running = _running_commands()
+        if "steamwebhelper" in running:
+            self._set_activity(_("Steam is running."), busy=False)
+            self._launch.set_sensitive(True)
+            return False
+        if "steam" in running:
+            self._set_activity(_("Steam is updating itself and getting ready. Please be patient…"))
+        if self._launch_ticks >= 300:
+            self._set_activity(
+                _("Steam has not shown its window after 10 minutes. Check your internet connection, "
+                  "or start Steam from a terminal to see what it says."),
+                busy=False,
+            )
+            self._launch.set_sensitive(True)
+            return False
+        return True
 
     def _clear_plan(self):
         while child := self._plan_box.get_first_child():
@@ -171,15 +257,26 @@ class StatusPage(Gtk.Box):
         self._remove.set_sensitive(False)
         threading.Thread(target=self._run_steps, args=(steps,), daemon=True).start()
 
+    @staticmethod
+    def _step_text(n, total, text):
+        return _("Step {n} of {total}: {text}").format(n=n, total=total, text=text)
+
     def _run_steps(self, steps):
-        for step in steps:
+        failed = False
+        for n, step in enumerate(steps, 1):
+            GLib.idle_add(self._set_activity, self._step_text(n, len(steps), step.text))
             GLib.idle_add(self._append_output, f"\n==> {step.text}\n")
             proc = subprocess.Popen(step.argv, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             for line in proc.stdout:
                 GLib.idle_add(self._append_output, line)
+                text = activity_for(line)
+                if text:
+                    GLib.idle_add(self._set_activity, self._step_text(n, len(steps), text))
             if proc.wait() != 0:
                 GLib.idle_add(self._append_output, "\n" + _("Stopped: this step failed or was cancelled.") + "\n")
+                failed = True
                 break
+        GLib.idle_add(self._set_activity, _("Stopped: see the details below.") if failed else _("Done."), False)
         GLib.idle_add(self.refresh)
 
 
