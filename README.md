@@ -42,7 +42,7 @@ sudo pacman -S gaming-tweak-tool
 
 On another Arch system, add the nemesis_repo to `/etc/pacman.conf` first, then install it the same way.
 
-Start it from your menu, or run `gaming-tweak-tool`.
+Start it from your menu (Kiro Apps), with **Super + Ctrl + Shift + G** on every Kiro desktop, or run `gaming-tweak-tool`.
 
 <!-- KIRO-FUNDING-FOOTER:START — managed by Kiro-HQ/cascade-readme-footer.sh -->
 ## Help fund Kiro

@@ -6,5 +6,5 @@ Exec=gaming-tweak-tool
 Icon=applications-games
 Terminal=false
 Type=Application
-Categories=Game;Settings;System;
+Categories=Game;Settings;System;X-Kiro-Apps;
 Keywords=steam;gaming;multilib;lib32;gamemode;
