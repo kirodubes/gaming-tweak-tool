@@ -143,6 +143,11 @@ class StatusPage(Gtk.Box):
         for b in (self._launch, self._install, self._remove, refresh):
             buttons.append(b)
         self.append(buttons)
+        update_note = Gtk.Label(
+            label=_("Set up Steam also updates your whole system first, as Arch Linux requires."), xalign=0, wrap=True
+        )
+        update_note.add_css_class("dim-label")
+        self.append(update_note)
         activity = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
         self._spinner = Gtk.Spinner()
         self._activity = Gtk.Label(xalign=0, wrap=True)
@@ -273,20 +278,8 @@ class StatusPage(Gtk.Box):
             )
             self._plan_box.append(Gtk.Label(label=msg, xalign=0, wrap=True))
             return
-        head = Gtk.Label(xalign=0)
-        head.set_markup("<b>" + GLib.markup_escape_text(_("This will run, in order:")) + "</b>")
-        self._plan_box.append(head)
-        for n, step in enumerate(plan.steps, 1):
-            self._plan_box.append(Gtk.Label(label=f"{n}. {step.text}", xalign=0, wrap=True))
-        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
-        run = Gtk.Button(label=_("Run"))
-        run.add_css_class("suggested-action")
-        run.connect("clicked", lambda _widget: self._run(plan.steps))
-        cancel = Gtk.Button(label=_("Cancel"))
-        cancel.connect("clicked", lambda _widget: self._clear_plan())
-        row.append(run)
-        row.append(cancel)
-        self._plan_box.append(row)
+        # The password prompt is the confirmation: start at once, the step list goes into Details
+        self._run(plan.steps)
 
     def _show_log(self, shown):
         self._log_scroll.set_visible(shown)
@@ -303,11 +296,13 @@ class StatusPage(Gtk.Box):
 
     def _run(self, steps):
         self._clear_plan()
-        self._output.get_buffer().set_text("")
+        listing = "\n".join(f"{n}. {step.text}" for n, step in enumerate(steps, 1))
+        self._output.get_buffer().set_text(_("This runs, in order:") + "\n" + listing + "\n")
         self._out_scroll.set_visible(True)
         self._show_log(True)
-        self._install.set_sensitive(False)
-        self._remove.set_sensitive(False)
+        # One run at a time: refresh() sets the buttons right again when it is done
+        for b in (self._install, self._remove, self._launch, self._gm_install, self._gm_remove):
+            b.set_sensitive(False)
         threading.Thread(target=self._run_steps, args=(steps,), daemon=True).start()
 
     @staticmethod
