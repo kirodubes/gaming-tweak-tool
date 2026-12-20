@@ -27,7 +27,7 @@ if "utf-8" not in _cur_locale.lower() and "utf8" not in _cur_locale.lower():
 import gi  # noqa: E402
 
 gi.require_version("Gtk", "4.0")
-from gi.repository import Gtk  # noqa: E402
+from gi.repository import GLib, Gtk  # noqa: E402
 
 DEFAULT_WIDTH = 840
 DEFAULT_HEIGHT = 900
@@ -44,6 +44,9 @@ class GamingTweakApp(Gtk.Application):
     """GTK4 application entry point for gaming-tweak-tool."""
 
     def __init__(self):
+        # the window said "python3" (WM_CLASS), so the Cinnamon panel showed a generic gear (riker, 2026-12-20)
+        GLib.set_prgname("gaming-tweak-tool")
+        Gtk.Window.set_default_icon_name("applications-games")
         super().__init__(application_id="com.kiro.gaming-tweak-tool")
         self.connect("activate", self.on_activate)
 
