@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 
+from gtt_i18n import _
 from gtt_status import LIB32_VULKAN
 
 HELPER = "/usr/lib/gaming-tweak-tool/gtt-helper"
@@ -51,16 +52,16 @@ def install_plan(status):
         return Plan([], blocked="580xx")
     steps = []
     if not status.multilib:
-        steps.append(Step("Turn on the 32-bit repository (multilib)", _helper("enable-multilib")))
+        steps.append(Step(_("Turn on the 32-bit repository (multilib)"), _helper("enable-multilib")))
     packages = [p for p in BASE_PACKAGES if not (p == "steam" and status.steam)] + _lib32_set(status)
     steps.append(
         Step(
-            "Update the whole system, then install: " + ", ".join(packages),
+            _("Update the whole system, then install: {pkgs}").format(pkgs=", ".join(packages)),
             _helper("install", *packages),
         )
     )
     if not status.locale_ok:
-        steps.append(Step("Generate the en_US.UTF-8 locale (Steam needs it)", _helper("gen-locale")))
+        steps.append(Step(_("Generate the en_US.UTF-8 locale (Steam needs it)"), _helper("gen-locale")))
     return Plan(steps)
 
 
@@ -68,9 +69,9 @@ def remove_plan(status):
     """Remove Steam and what GTT added; multilib goes off only when no 32-bit package is left."""
     added = sorted(item[4:] for item in status.gtt_state if item.startswith("pkg:"))
     packages = ["steam"] + [p for p in added if p != "steam"]
-    steps = [Step("Remove: " + ", ".join(packages), _helper("remove", *packages))]
+    steps = [Step(_("Remove: {pkgs}").format(pkgs=", ".join(packages)), _helper("remove", *packages))]
     if "multilib" in status.gtt_state:
         steps.append(
-            Step("Turn the 32-bit repository off again if no 32-bit package is left", _helper("disable-multilib"))
+            Step(_("Turn the 32-bit repository off again if no 32-bit package is left"), _helper("disable-multilib"))
         )
     return Plan(steps)

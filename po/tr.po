@@ -1,0 +1,420 @@
+# Turkish translations for gaming-tweak-tool package.
+# Copyright (C) 2026 Gaming Tweak Tool contributors.
+# This file is distributed under the same license as the gaming-tweak-tool package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gaming-tweak-tool\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 17:04+0100\n"
+"PO-Revision-Date: 2026-12-20 17:03+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:13
+msgid ""
+"Turn ananicy-cpp off: it and GameMode both change process priorities and "
+"fight each other"
+msgstr ""
+"ananicy-cpp'yi kapat: o ve GameMode süreç önceliklerini değiştirir ve "
+"birbiriyle çakışır"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
+#: usr/share/gaming-tweak-tool/gtt_steam.py:59
+#, python-brace-format
+msgid "Update the whole system, then install: {pkgs}"
+msgstr "Tüm sistemi güncelle, ardından yükle: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:27
+msgid "Add you to the gamemode group"
+msgstr "Seni gamemode grubuna ekle"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:30
+msgid "Turn on the GameMode service for you"
+msgstr "GameMode hizmetini senin için aç"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:40
+msgid "Turn off the GameMode service"
+msgstr "GameMode hizmetini kapat"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
+#: usr/share/gaming-tweak-tool/gtt_steam.py:72
+#, python-brace-format
+msgid "Remove: {pkgs}"
+msgstr "Kaldır: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:45
+msgid "Turn ananicy-cpp back on"
+msgstr "ananicy-cpp'yi yeniden aç"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:23
+#: usr/share/gaming-tweak-tool/gtt_gui.py:24
+#, python-brace-format
+msgid "Installing {pkg} ({n} of {total})"
+msgstr "{pkg} yükleniyor ({n}/{total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:25
+#: usr/share/gaming-tweak-tool/gtt_gui.py:26
+#, python-brace-format
+msgid "Updating {pkg} ({n} of {total})"
+msgstr "{pkg} güncelleniyor ({n}/{total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:27
+#, python-brace-format
+msgid "Removing {pkg} ({n} of {total})"
+msgstr "{pkg} kaldırılıyor ({n}/{total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:39
+#, python-brace-format
+msgid "Downloading {pkg}…"
+msgstr "{pkg} indiriliyor…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:41
+msgid "Refreshing the package lists…"
+msgstr "Paket listeleri yenileniyor…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:43
+msgid "Checking for system updates…"
+msgstr "Sistem güncellemeleri denetleniyor…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:45
+msgid "Finishing up…"
+msgstr "Tamamlanıyor…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:47
+msgid "Generating the en_US.UTF-8 locale…"
+msgstr "en_US.UTF-8 yerel ayarı oluşturuluyor…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:66
+#, no-python-format
+msgid ""
+"Not installed. GameMode gives a game more CPU while it runs (gamemoderun "
+"%command% in Steam)."
+msgstr ""
+"Yüklü değil. GameMode bir oyuna çalıştığı sürece daha fazla CPU verir "
+"(Steam'de gamemoderun %command%)."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Installed"
+msgstr "Yüklü"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+msgid "service off"
+msgstr "hizmet kapalı"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+msgid "service on"
+msgstr "hizmet açık"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:69
+msgid "ananicy-cpp is still running: set up GameMode again to turn it off"
+msgstr "ananicy-cpp hâlâ çalışıyor: kapatmak için GameMode'u yeniden kur"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:71
+msgid "ananicy-cpp turned off by GTT"
+msgstr "ananicy-cpp GTT tarafından kapatıldı"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:96
+#: usr/share/gaming-tweak-tool/gtt_gui.py:98
+msgid "32-bit repository (multilib)"
+msgstr "32 bit depo (multilib)"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:96
+msgid "On"
+msgstr "Açık"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:98
+msgid "Off. Steam needs it. Kiro keeps it off by default."
+msgstr "Kapalı. Steam buna ihtiyaç duyar. Kiro varsayılan olarak kapalı tutar."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:99
+msgid "No graphics card found"
+msgstr "Ekran kartı bulunamadı"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:100
+msgid "Graphics"
+msgstr "Grafik"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:101
+msgid "No driver packages found"
+msgstr "Sürücü paketi bulunamadı"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:103
+#, python-brace-format
+msgid "kiro-hwd profile: {profile}"
+msgstr "kiro-hwd profili: {profile}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:104
+msgid "Drivers"
+msgstr "Sürücüler"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#: usr/share/gaming-tweak-tool/gtt_gui.py:108
+msgid "32-bit drivers"
+msgstr "32 bit sürücüler"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#, python-brace-format
+msgid "Missing: {pkgs}"
+msgstr "Eksik: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:108
+msgid "Match the installed drivers"
+msgstr "Yüklü sürücülerle uyumlu"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:110
+msgid "Driver versions"
+msgstr "Sürücü sürümleri"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:110
+#, python-brace-format
+msgid "{a} {va} and {b} {vb} differ: update the system"
+msgstr "{a} {va} ve {b} {vb} farklı: sistemi güncelle"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+#: usr/share/gaming-tweak-tool/gtt_header.py:68
+msgid "Language"
+msgstr "Dil"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+msgid "en_US.UTF-8 is not generated. Steam needs it; your own language stays."
+msgstr ""
+"en_US.UTF-8 oluşturulmamış. Steam buna ihtiyaç duyar; kendi dilin aynı kalır."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Not installed"
+msgstr "Yüklü değil"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Steam"
+msgstr "Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:117
+msgid "Known issue"
+msgstr "Bilinen sorun"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid "Set up Steam"
+msgstr "Steam'i kur"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Remove Steam"
+msgstr "Steam'i kaldır"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:140
+msgid "Launch Steam"
+msgstr "Steam'i başlat"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:142
+msgid "Check again"
+msgstr "Yeniden denetle"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:148
+msgid ""
+"Set up Steam also updates your whole system first, as Arch Linux requires."
+msgstr ""
+"\"Steam'i kur\", Arch Linux'un gerektirdiği gibi önce tüm sistemini "
+"günceller."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:162
+msgid "Set up GameMode"
+msgstr "GameMode'u kur"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:166
+msgid "Remove GameMode"
+msgstr "GameMode'u kaldır"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:183
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:184
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+msgid "Hide"
+msgstr "Gizle"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:200
+msgid "Checking…"
+msgstr "Denetleniyor…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:222
+msgid "GameMode"
+msgstr "GameMode"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+msgid "Not ready for Steam yet"
+msgstr "Henüz Steam için hazır değil"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+msgid "Ready for Steam"
+msgstr "Steam için hazır"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:243
+msgid ""
+"Steam is starting. Please be patient: the first start downloads Steam's own "
+"update, which can take a few minutes."
+msgstr ""
+"Steam başlatılıyor. Lütfen sabırlı ol: ilk başlatmada Steam kendi "
+"güncellemesini indirir, bu birkaç dakika sürebilir."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:254
+msgid "Steam is running."
+msgstr "Steam çalışıyor."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+msgid "Steam is updating itself and getting ready. Please be patient…"
+msgstr "Steam kendini güncelliyor ve hazırlanıyor. Lütfen sabırlı ol…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:261
+msgid ""
+"Steam has not shown its window after 10 minutes. Check your internet "
+"connection, or start Steam from a terminal to see what it says."
+msgstr ""
+"Steam 10 dakika sonra hâlâ penceresini göstermedi. İnternet bağlantını "
+"denetle ya da ne dediğini görmek için Steam'i bir uçbirimden başlat."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:277
+msgid ""
+"Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
+"Add the chaotic-aur repository (or cachyos) first, then check again."
+msgstr ""
+"NVIDIA kartın, Arch'ın kendi depolarında olmayan 580xx sürücüsünü "
+"kullanıyor. Önce chaotic-aur deposunu (ya da cachyos'u) ekle, sonra yeniden "
+"denetle."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+msgid "Show"
+msgstr "Göster"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:301
+msgid "This runs, in order:"
+msgstr "Sırasıyla şunlar çalışır:"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:311
+#, python-brace-format
+msgid "Step {n} of {total}: {text}"
+msgstr "Adım {n}/{total}: {text}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:325
+msgid "Stopped: this step failed or was cancelled."
+msgstr "Durduruldu: bu adım başarısız oldu ya da iptal edildi."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+msgid "Done."
+msgstr "Tamamlandı."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+msgid "Stopped: see the details below."
+msgstr "Durduruldu: aşağıdaki ayrıntılara bak."
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:19
+msgid "best value — almost all goes to the project"
+msgstr "en avantajlı seçenek: neredeyse tamamı projeye gider"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:20
+msgid "buy a coffee — one-off tip"
+msgstr "bir kahve ısmarlayın: tek seferlik bahşiş"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:21
+msgid "membership tiers + perks"
+msgstr "üyelik seviyeleri ve ayrıcalıklar"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:22
+msgid "YouTube membership"
+msgstr "YouTube kanal üyeliği"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:22
+msgid "join on YouTube"
+msgstr "YouTube'da üye olun"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:23
+msgid "direct one-off"
+msgstr "doğrudan, tek seferlik bağış"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:65
+#, python-brace-format
+msgid "System ({language})"
+msgstr "Sistem ({language})"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:73
+msgid "Restart now"
+msgstr "Şimdi yeniden başlat"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:80
+msgid "Saved. The app shows the new language when it starts again."
+msgstr "Kaydedildi. Uygulama yeniden başladığında yeni dili gösterir."
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:95
+#, python-brace-format
+msgid "Support {product}"
+msgstr "{product} uygulamasını destekleyin"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:111
+#, python-brace-format
+msgid ""
+"Our tools are built by one person, for the community — and kept free. If "
+"{product} saves you time, a little support keeps the work going. Thank you "
+"for being here."
+msgstr ""
+"Araçlarımız tek kişi tarafından topluluk için geliştiriliyor ve ücretsiz "
+"tutuluyor. {product} size zaman kazandırıyorsa desteğiniz bu çalışmanın "
+"sürmesine yardımcı olur. Burada olduğunuz için teşekkürler."
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:130
+msgid "Close"
+msgstr "Kapat"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:141
+msgid "Steam not installed"
+msgstr "Steam yüklü değil"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:158
+msgid "♥ Support"
+msgstr "♥ Destekle"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:159
+msgid "Support Kiro's development"
+msgstr "Kiro'nun geliştirilmesini destekleyin"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:162
+msgid "Quit"
+msgstr "Çık"
+
+#: usr/share/gaming-tweak-tool/gtt_steam.py:55
+msgid "Turn on the 32-bit repository (multilib)"
+msgstr "32 bit depoyu (multilib) aç"
+
+#: usr/share/gaming-tweak-tool/gtt_steam.py:64
+msgid "Generate the en_US.UTF-8 locale (Steam needs it)"
+msgstr "en_US.UTF-8 yerel ayarını oluştur (Steam'in ihtiyacı var)"
+
+#: usr/share/gaming-tweak-tool/gtt_steam.py:75
+msgid "Turn the 32-bit repository off again if no 32-bit package is left"
+msgstr "Hiç 32 bit paket kalmadıysa 32 bit depoyu yeniden kapat"
+
+#: po/gaming-tweak-tool.desktop.in:2
+msgid "Gaming Tweak Tool"
+msgstr "Gaming Tweak Tool"
+
+#: po/gaming-tweak-tool.desktop.in:3
+msgid "Gaming setup"
+msgstr "Oyun kurulumu"
+
+#: po/gaming-tweak-tool.desktop.in:4
+msgid ""
+"Get Steam working: 32-bit repository, matching 32-bit drivers and Steam "
+"itself"
+msgstr ""
+"Steam'i çalışır hâle getir: 32 bit depo, uygun 32 bit sürücüler ve Steam'in "
+"kendisi"
+
+#: po/gaming-tweak-tool.desktop.in:10
+msgid "steam;gaming;multilib;lib32;gamemode;"
+msgstr "steam;oyun;gaming;multilib;lib32;gamemode;"

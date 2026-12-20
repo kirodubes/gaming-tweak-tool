@@ -15,3 +15,9 @@ Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arc
 - GameMode and ananicy-cpp never run together: GTT turns ananicy-cpp off with GameMode (state `ananicy`) and back on only when it turned it off.
 - Modules are prefixed `gtt_`.
 - The top row (title, Steam version, language, ♥ Support, Quit) in `gtt_header.py` is the shared tweak-tool pattern, copied from fish-tweak-tool: keep it in step with the other tools.
+
+## Translations
+
+- `gtt_i18n.py` (copy of fish-tweak-tool's `ftt_i18n.py`): domain `gaming-tweak-tool`, catalogs in `usr/share/locale`, the choice in the app's prefs, `GTT_LANGUAGE` beats it and the system language. 13 languages, as in ATT.
+- Every visible string goes through `_()` as a whole sentence with named placeholders; texts in dicts are `N_()` and translated where shown. Never translated: package names, commands (`gamemoderun %command%`), Steam, GameMode, logs.
+- After changing any visible text: `po/make-mo.sh`, then translate the new entries (0 fuzzy, 0 untranslated). Edit the menu entry in `po/gaming-tweak-tool.desktop.in`, never in `usr/share/applications/` (overwritten). Rules and tools: Kiro-HQ `TRANSLATIONS/`.

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Gaming Tweak Tool
+GenericName=Gaming setup
+Comment=Get Steam working: 32-bit repository, matching 32-bit drivers and Steam itself
+Exec=gaming-tweak-tool
+Icon=applications-games
+Terminal=false
+Type=Application
+Categories=Game;Settings;System;
+Keywords=steam;gaming;multilib;lib32;gamemode;

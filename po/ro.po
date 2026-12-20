@@ -1,0 +1,423 @@
+# Romanian translations for gaming-tweak-tool package.
+# Copyright (C) 2026 Gaming Tweak Tool contributors.
+# This file is distributed under the same license as the gaming-tweak-tool package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gaming-tweak-tool\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 17:04+0100\n"
+"PO-Revision-Date: 2026-12-20 17:03+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:13
+msgid ""
+"Turn ananicy-cpp off: it and GameMode both change process priorities and "
+"fight each other"
+msgstr ""
+"Oprește ananicy-cpp: el și GameMode schimbă amândouă prioritățile proceselor "
+"și se încurcă reciproc"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
+#: usr/share/gaming-tweak-tool/gtt_steam.py:59
+#, python-brace-format
+msgid "Update the whole system, then install: {pkgs}"
+msgstr "Actualizează tot sistemul, apoi instalează: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:27
+msgid "Add you to the gamemode group"
+msgstr "Te adaugă în grupul gamemode"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:30
+msgid "Turn on the GameMode service for you"
+msgstr "Pornește serviciul GameMode pentru tine"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:40
+msgid "Turn off the GameMode service"
+msgstr "Oprește serviciul GameMode"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
+#: usr/share/gaming-tweak-tool/gtt_steam.py:72
+#, python-brace-format
+msgid "Remove: {pkgs}"
+msgstr "Elimină: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gamemode.py:45
+msgid "Turn ananicy-cpp back on"
+msgstr "Pornește din nou ananicy-cpp"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:23
+#: usr/share/gaming-tweak-tool/gtt_gui.py:24
+#, python-brace-format
+msgid "Installing {pkg} ({n} of {total})"
+msgstr "Se instalează {pkg} ({n} din {total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:25
+#: usr/share/gaming-tweak-tool/gtt_gui.py:26
+#, python-brace-format
+msgid "Updating {pkg} ({n} of {total})"
+msgstr "Se actualizează {pkg} ({n} din {total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:27
+#, python-brace-format
+msgid "Removing {pkg} ({n} of {total})"
+msgstr "Se elimină {pkg} ({n} din {total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:39
+#, python-brace-format
+msgid "Downloading {pkg}…"
+msgstr "Se descarcă {pkg}…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:41
+msgid "Refreshing the package lists…"
+msgstr "Se reîmprospătează listele de pachete…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:43
+msgid "Checking for system updates…"
+msgstr "Se caută actualizări de sistem…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:45
+msgid "Finishing up…"
+msgstr "Se finalizează…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:47
+msgid "Generating the en_US.UTF-8 locale…"
+msgstr "Se generează localizarea en_US.UTF-8…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:66
+#, no-python-format
+msgid ""
+"Not installed. GameMode gives a game more CPU while it runs (gamemoderun "
+"%command% in Steam)."
+msgstr ""
+"Neinstalat. GameMode îi dă unui joc mai mult CPU cât rulează (gamemoderun "
+"%command% în Steam)."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Installed"
+msgstr "Instalat"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+msgid "service off"
+msgstr "serviciu oprit"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+msgid "service on"
+msgstr "serviciu pornit"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:69
+msgid "ananicy-cpp is still running: set up GameMode again to turn it off"
+msgstr ""
+"ananicy-cpp încă rulează: configurează din nou GameMode ca să-l oprești"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:71
+msgid "ananicy-cpp turned off by GTT"
+msgstr "ananicy-cpp oprit de GTT"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:96
+#: usr/share/gaming-tweak-tool/gtt_gui.py:98
+msgid "32-bit repository (multilib)"
+msgstr "Depozit pe 32 de biți (multilib)"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:96
+msgid "On"
+msgstr "Pornit"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:98
+msgid "Off. Steam needs it. Kiro keeps it off by default."
+msgstr "Oprit. Steam are nevoie de el. Kiro îl lasă oprit implicit."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:99
+msgid "No graphics card found"
+msgstr "Nu s-a găsit nicio placă video"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:100
+msgid "Graphics"
+msgstr "Grafică"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:101
+msgid "No driver packages found"
+msgstr "Nu s-au găsit pachete de drivere"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:103
+#, python-brace-format
+msgid "kiro-hwd profile: {profile}"
+msgstr "Profil kiro-hwd: {profile}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:104
+msgid "Drivers"
+msgstr "Drivere"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#: usr/share/gaming-tweak-tool/gtt_gui.py:108
+msgid "32-bit drivers"
+msgstr "Drivere pe 32 de biți"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#, python-brace-format
+msgid "Missing: {pkgs}"
+msgstr "Lipsesc: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:108
+msgid "Match the installed drivers"
+msgstr "Se potrivesc cu driverele instalate"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:110
+msgid "Driver versions"
+msgstr "Versiunile driverelor"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:110
+#, python-brace-format
+msgid "{a} {va} and {b} {vb} differ: update the system"
+msgstr "{a} {va} și {b} {vb} diferă: actualizează sistemul"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+#: usr/share/gaming-tweak-tool/gtt_header.py:68
+msgid "Language"
+msgstr "Limbă"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+msgid "en_US.UTF-8 is not generated. Steam needs it; your own language stays."
+msgstr "en_US.UTF-8 nu este generată. Steam are nevoie de ea; limba ta rămâne."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Not installed"
+msgstr "Neinstalat"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Steam"
+msgstr "Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:117
+msgid "Known issue"
+msgstr "Problemă cunoscută"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:135
+msgid "Set up Steam"
+msgstr "Configurează Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Remove Steam"
+msgstr "Elimină Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:140
+msgid "Launch Steam"
+msgstr "Lansează Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:142
+msgid "Check again"
+msgstr "Verifică din nou"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:148
+msgid ""
+"Set up Steam also updates your whole system first, as Arch Linux requires."
+msgstr ""
+"„Configurează Steam” actualizează mai întâi tot sistemul, așa cum cere Arch "
+"Linux."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:162
+msgid "Set up GameMode"
+msgstr "Configurează GameMode"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:166
+msgid "Remove GameMode"
+msgstr "Elimină GameMode"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:183
+msgid "Details"
+msgstr "Detalii"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:184
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+msgid "Hide"
+msgstr "Ascunde"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:200
+msgid "Checking…"
+msgstr "Se verifică…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:222
+msgid "GameMode"
+msgstr "GameMode"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+msgid "Not ready for Steam yet"
+msgstr "Încă nu este gata pentru Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:225
+msgid "Ready for Steam"
+msgstr "Gata pentru Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:243
+msgid ""
+"Steam is starting. Please be patient: the first start downloads Steam's own "
+"update, which can take a few minutes."
+msgstr ""
+"Steam pornește. Ai răbdare: prima pornire descarcă actualizarea proprie a "
+"Steam, ceea ce poate dura câteva minute."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:254
+msgid "Steam is running."
+msgstr "Steam rulează."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+msgid "Steam is updating itself and getting ready. Please be patient…"
+msgstr "Steam se actualizează și se pregătește. Ai răbdare…"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:261
+msgid ""
+"Steam has not shown its window after 10 minutes. Check your internet "
+"connection, or start Steam from a terminal to see what it says."
+msgstr ""
+"Steam nu și-a arătat fereastra după 10 minute. Verifică conexiunea la "
+"internet sau pornește Steam dintr-un terminal ca să vezi ce spune."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:277
+msgid ""
+"Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
+"Add the chaotic-aur repository (or cachyos) first, then check again."
+msgstr ""
+"Placa ta NVIDIA folosește driverul 580xx, care nu este în depozitele proprii "
+"ale Arch. Adaugă mai întâi depozitul chaotic-aur (sau cachyos), apoi "
+"verifică din nou."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+msgid "Show"
+msgstr "Arată"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:301
+msgid "This runs, in order:"
+msgstr "Rulează, în ordine:"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:311
+#, python-brace-format
+msgid "Step {n} of {total}: {text}"
+msgstr "Pasul {n} din {total}: {text}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:325
+msgid "Stopped: this step failed or was cancelled."
+msgstr "Oprit: acest pas a eșuat sau a fost anulat."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+msgid "Done."
+msgstr "Gata."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:328
+msgid "Stopped: see the details below."
+msgstr "Oprit: vezi detaliile de mai jos."
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:19
+msgid "best value — almost all goes to the project"
+msgstr "cea mai bună alegere: aproape totul ajunge la proiect"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:20
+msgid "buy a coffee — one-off tip"
+msgstr "lasă un bacșiș: o singură dată"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:21
+msgid "membership tiers + perks"
+msgstr "niveluri de abonament cu beneficii"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:22
+msgid "YouTube membership"
+msgstr "Abonament de membru YouTube"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:22
+msgid "join on YouTube"
+msgstr "devino membru pe YouTube"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:23
+msgid "direct one-off"
+msgstr "donație directă, o singură dată"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:65
+#, python-brace-format
+msgid "System ({language})"
+msgstr "Sistem ({language})"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:73
+msgid "Restart now"
+msgstr "Repornește acum"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:80
+msgid "Saved. The app shows the new language when it starts again."
+msgstr "Salvat. Aplicația va afișa noua limbă la următoarea pornire."
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:95
+#, python-brace-format
+msgid "Support {product}"
+msgstr "Susține {product}"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:111
+#, python-brace-format
+msgid ""
+"Our tools are built by one person, for the community — and kept free. If "
+"{product} saves you time, a little support keeps the work going. Thank you "
+"for being here."
+msgstr ""
+"Instrumentele noastre sunt dezvoltate de o singură persoană pentru "
+"comunitate și rămân gratuite. Dacă {product} îți economisește timp, un mic "
+"sprijin ajută la continuarea muncii. Îți mulțumim că ești aici."
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:130
+msgid "Close"
+msgstr "Închide"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:141
+msgid "Steam not installed"
+msgstr "Steam nu este instalat"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:158
+msgid "♥ Support"
+msgstr "♥ Susține"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:159
+msgid "Support Kiro's development"
+msgstr "Susține dezvoltarea Kiro"
+
+#: usr/share/gaming-tweak-tool/gtt_header.py:162
+msgid "Quit"
+msgstr "Ieșire"
+
+#: usr/share/gaming-tweak-tool/gtt_steam.py:55
+msgid "Turn on the 32-bit repository (multilib)"
+msgstr "Pornește depozitul pe 32 de biți (multilib)"
+
+#: usr/share/gaming-tweak-tool/gtt_steam.py:64
+msgid "Generate the en_US.UTF-8 locale (Steam needs it)"
+msgstr "Generează localizarea en_US.UTF-8 (Steam are nevoie de ea)"
+
+#: usr/share/gaming-tweak-tool/gtt_steam.py:75
+msgid "Turn the 32-bit repository off again if no 32-bit package is left"
+msgstr ""
+"Oprește din nou depozitul pe 32 de biți dacă nu mai rămâne niciun pachet pe "
+"32 de biți"
+
+#: po/gaming-tweak-tool.desktop.in:2
+msgid "Gaming Tweak Tool"
+msgstr "Gaming Tweak Tool"
+
+#: po/gaming-tweak-tool.desktop.in:3
+msgid "Gaming setup"
+msgstr "Configurare pentru jocuri"
+
+#: po/gaming-tweak-tool.desktop.in:4
+msgid ""
+"Get Steam working: 32-bit repository, matching 32-bit drivers and Steam "
+"itself"
+msgstr ""
+"Fă Steam să meargă: depozit pe 32 de biți, drivere pe 32 de biți potrivite "
+"și Steam însuși"
+
+#: po/gaming-tweak-tool.desktop.in:10
+msgid "steam;gaming;multilib;lib32;gamemode;"
+msgstr "steam;jocuri;gaming;multilib;lib32;gamemode;"

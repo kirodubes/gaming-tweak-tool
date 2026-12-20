@@ -3,6 +3,7 @@
 ## 2026.12.20
 
 ### What Changed
+- **Translations**: GTT speaks the same 13 languages as fish-tweak-tool and ATT (nl, de, es, fr, pt_BR, it, ru, hu, tr, pl, ja, zh_CN, ro). Every visible text is translated, including the step list and the live activity line; the menu entry has its translated GenericName, Comment and Keywords. Pick a language in the top row.
 - **Set up Steam / Remove Steam.** A click starts at once: the password prompt is the confirmation, the step list opens the Details log, and a fixed line under the buttons says Set up Steam also updates the whole system. The same for GameMode. All action buttons are greyed out while a run is going. Setup turns on multilib in place, updates the whole system and installs Steam, the matching 32-bit drivers, `ttf-liberation` and `ntsync-autoload` in one pacman run, and generates en_US.UTF-8 when it is missing. Remove takes away Steam and only what GTT added, and turns multilib off only when GTT turned it on and no 32-bit package is left.
 - **GameMode**: Set up / Remove, with its own row. Setup turns ananicy-cpp off when it runs (both change process priorities and fight each other), installs `gamemode` (+ `lib32-gamemode` when multilib is on), adds you to the `gamemode` group and turns on your `gamemoded` service. Remove undoes it and turns ananicy-cpp back on only when GTT turned it off.
 - Tested on plain Arch (the arch-pure VM, nemesis_repo added the README way, no chaotic-aur): Set up Steam and GameMode both pass.
@@ -15,6 +16,8 @@
 - Initial package. Gaming Tweak Tool gets Steam working on Arch Linux and on Kiro. The first version has the status page: multilib, graphics cards, driver packages, the matching 32-bit drivers, Steam, and one "ready / not ready" line.
 
 ### Technical Details
+- Translations follow fish-tweak-tool: `po/make-mo.sh` extracts `_()`/`N_()` strings from `usr/share/gaming-tweak-tool/*.py` and the menu entry (`po/gaming-tweak-tool.desktop.in`) into `po/gaming-tweak-tool.pot`, merges each `po/<lang>.po` and compiles `usr/share/locale/<lang>/LC_MESSAGES/gaming-tweak-tool.mo`, which the package ships as is. 86 entries, 0 fuzzy, 0 untranslated in all 13 catalogs. Shared top-row texts and ATT's wording (32-bit repository, Remove, Launch) were reused through `msgmerge --compendium`.
+- The step texts in `gtt_steam.py` / `gtt_gamemode.py` are now `_()` with a `{pkgs}` placeholder instead of string concatenation; the pacman activity texts in `gtt_gui.py` are marked `N_()` and translated where shown. The GameMode line carries `# xgettext:no-python-format`, otherwise `%command%` reads as a Python format and `msgfmt --check` demands `%c`/`% i` in every translation.
 - Root steps go through `/usr/lib/gaming-tweak-tool/gtt-helper`, started by pkexec (polkit action `be.kiroproject.gaming-tweak-tool.helper`, `auth_admin_keep`). It has named subcommands only, and install/remove accept only the packages in `usr/lib/gaming-tweak-tool/allowlist`. What GTT added is kept in `/var/lib/gaming-tweak-tool/state`.
 - Multilib is uncommented in place, never appended at the end: on Kiro it sits above [cachyos], and below it pacman would take cachyos's own `lib32-mesa`. With no commented block, it is added right after [extra].
 - All providers are named in the one transaction, so pacman never asks and `--noconfirm` is safe. With no Vulkan driver at all, `vulkan-swrast` + `lib32-vulkan-swrast` are named, otherwise pacman picks `lib32-nvidia-utils` alphabetically.
@@ -39,4 +42,5 @@
 - `usr/share/gaming-tweak-tool/` (`gaming-tweak-tool.py`, `gtt_gui.py`, `gtt_status.py`, `gtt_config.py`, `gtt_i18n.py`, `log.py`, `gtt.css`)
 - `usr/share/gaming-tweak-tool/gtt_header.py`, `usr/share/gaming-tweak-tool/gtt_gamemode.py`
 - `usr/lib/gaming-tweak-tool/gtt-helper`, `usr/lib/gaming-tweak-tool/allowlist`, `usr/share/polkit-1/actions/be.kiroproject.gaming-tweak-tool.policy`, `usr/share/gaming-tweak-tool/gtt_steam.py`, `usr/share/gaming-tweak-tool/known-issues.json`, `tests/test_gtt.py`
+- `po/` (`make-mo.sh`, `LINGUAS`, `gaming-tweak-tool.desktop.in`, `gaming-tweak-tool.pot`, 13 `.po` files), `usr/share/locale/*/LC_MESSAGES/gaming-tweak-tool.mo`
 - `README.md`, `CHANGELOG.md`, `CLAUDE.md`, `LICENSE`, `up.sh`, `setup.sh`, `ruff.toml`, `.codespellrc`, `.gitignore`, `kiro.jpg`

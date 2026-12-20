@@ -14,17 +14,17 @@ import gtt_gamemode
 import gtt_header
 import gtt_status
 import gtt_steam
-from gtt_i18n import _
+from gtt_i18n import N_, _
 
 
 _PACMAN_ACTION = re.compile(r"^\((\d+)/(\d+)\) (installing|upgrading|reinstalling|removing|downgrading) (\S+)")
 _PACMAN_DOWNLOAD = re.compile(r"^\s*(\S+?)-[^-\s]+-[^-\s]+-(?:x86_64|any)\s+downloading")
 _ACTIONS = {
-    "installing": "Installing {pkg} ({n} of {total})",
-    "reinstalling": "Installing {pkg} ({n} of {total})",
-    "upgrading": "Updating {pkg} ({n} of {total})",
-    "downgrading": "Updating {pkg} ({n} of {total})",
-    "removing": "Removing {pkg} ({n} of {total})",
+    "installing": N_("Installing {pkg} ({n} of {total})"),
+    "reinstalling": N_("Installing {pkg} ({n} of {total})"),
+    "upgrading": N_("Updating {pkg} ({n} of {total})"),
+    "downgrading": N_("Updating {pkg} ({n} of {total})"),
+    "removing": N_("Removing {pkg} ({n} of {total})"),
 }
 
 
@@ -62,6 +62,7 @@ def _running_commands():
 
 def _gamemode_detail(status):
     if not status.gamemode:
+        # xgettext:no-python-format
         return _("Not installed. GameMode gives a game more CPU while it runs (gamemoderun %command% in Steam).")
     parts = [_("Installed"), _("service on") if status.gamemode_service else _("service off")]
     if status.ananicy_active:
