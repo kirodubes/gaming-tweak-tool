@@ -24,6 +24,13 @@ if "utf-8" not in _cur_locale.lower() and "utf8" not in _cur_locale.lower():
     os.environ["LANG"] = "C.UTF-8"
     os.environ["LC_ALL"] = "C.UTF-8"
 
+# The theme goes in through GTK_THEME before GTK opens the display, as in archlinux-tweak-tool: set later,
+# gresource themes (Arc) never load and the window stays light while the desktop is dark
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gtt_theme  # noqa: E402
+
+gtt_theme.apply()
+
 import gi  # noqa: E402
 
 gi.require_version("Gtk", "4.0")

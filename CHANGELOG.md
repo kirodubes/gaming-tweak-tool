@@ -2,6 +2,17 @@
 
 ## 2026.12.21
 
+### Window follows the desktop theme from the start, like ATT (26.12-17)
+
+- **What changed:** on riker (Cinnamon, dark Arc-style theme) ATT was dark but the gaming app was light. The app now
+  resolves the theme the way ATT does and sets `GTK_THEME` before GTK opens the display.
+- **Technical details:** new `gtt_theme.py` (byte-identical in both apps), a user-side copy of ATT's
+  `_resolve_effective_theme`: a forced `GTK_THEME` (environment or `/etc/environment`), else Plasma's light/dark
+  scheme from kdeglobals (Breeze/Breeze-Dark or Adwaita), else gsettings `gtk-theme` + `color-scheme`. GTK 4.24
+  fails to load a theme's gtk.gresource when the theme changes at runtime (ATT's own comment), so the theme must be
+  in the environment before `import gi`. Tests for the `-dark` suffix and the Plasma luminance check.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_theme.py` (new), `usr/share/gaming-tweak-tool/gaming-tweak-tool.py`, `tests/test_gtt.py`, `CHANGELOG.md`
+
 ### Games page: 41 native Linux games as colourful cards (M2)
 
 - **What changed:** a new **Games** page right after Steam, free (Erik, 2026-12-21): 41 native games from Arch's own

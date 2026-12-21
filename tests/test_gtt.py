@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "usr/share/gaming-t
 
 import gtt_games as gg  # noqa: E402
 import gtt_status as st  # noqa: E402
+import gtt_theme as th  # noqa: E402
 import gtt_gamemode as gm  # noqa: E402
 import gtt_steam as sp  # noqa: E402
 
@@ -180,6 +181,18 @@ class Games(unittest.TestCase):
     def test_chaotic_detection(self):
         self.assertTrue(gg.chaotic_enabled("[chaotic-aur]\nInclude = x\n"))
         self.assertFalse(gg.chaotic_enabled("#[chaotic-aur]\n"))
+
+
+class Theme(unittest.TestCase):
+    def test_dark_suffix(self):
+        self.assertEqual(th.parse_gtk_theme("Arc-Dark"), ("Arc", True))
+        self.assertEqual(th.parse_gtk_theme("Arc"), ("Arc", False))
+        self.assertEqual(th.parse_gtk_theme(None), (None, False))
+
+    def test_plasma_dark_by_window_background(self):
+        self.assertTrue(th.plasma_dark("[Colors:Window]\nBackgroundNormal=32,35,38\n"))
+        self.assertFalse(th.plasma_dark("[Colors:Window]\nBackgroundNormal=239,240,241\n"))
+        self.assertTrue(th.plasma_dark("[General]\nColorScheme=BreezeDark\n"))
 
 
 if __name__ == "__main__":
