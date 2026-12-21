@@ -21,6 +21,14 @@ Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arc
   links to Ko-fi, the Ko-fi button). A new Premium page adds its entry in `gtt_shell._pages`, its points in
   `gtt_premium.feature_points` and its picture (Premium's `tests/premium-shots.sh --only <id>`) in the same change.
   Pictures and words only, never Premium code. `gtt_gui.py` stays identical to Premium's copy.
+- **Games page is free** (Erik, 2026-12-21): `gtt_games.py` (catalog of native games from Arch's repos and
+  chaotic-aur, by category, plus the card states and plans) and `gtt_games_page.py`, both byte-identical in Premium.
+  Cards with each game's own icon in `usr/share/gaming-tweak-tool/icons/<key>.svg` (Surfn copies; OpenRA has our own
+  radar icon, Surfn's shows a hammer and sickle). Every card always shows: chaotic-aur games offer **Turn on
+  chaotic-aur** (asks first; helper `chaotic-on`, ATT's mechanics, the keyring/mirrorlist packages in
+  `usr/share/gaming-tweak-tool/chaotic/` copied from ATT), others open in pamac; **More games in pamac** opens pamac's
+  search. Every game package goes on the helper allowlist (a test checks it, and that each game has an icon).
+- `gtt_cards.py` (card icon, grid, heading, badge, run panel, the chaotic-aur question) is byte-identical in both apps.
 - The top row (title, Steam version, language, ♥ Support, Quit) in `gtt_header.py` is the shared tweak-tool pattern, copied from fish-tweak-tool: keep it in step with the other tools.
 
 ## Translations

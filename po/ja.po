@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 06:29+0100\n"
+"POT-Creation-Date: 2026-12-21 07:00+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -16,6 +16,74 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:43
+#: usr/share/gaming-tweak-tool/gtt_gui.py:191
+msgid "Details"
+msgstr "詳細"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:44
+#: usr/share/gaming-tweak-tool/gtt_cards.py:57
+#: usr/share/gaming-tweak-tool/gtt_cards.py:75
+#: usr/share/gaming-tweak-tool/gtt_gui.py:192
+#: usr/share/gaming-tweak-tool/gtt_gui.py:295
+msgid "Hide"
+msgstr "隠す"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:57
+#: usr/share/gaming-tweak-tool/gtt_gui.py:295
+msgid "Show"
+msgstr "表示"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:73
+#: usr/share/gaming-tweak-tool/gtt_gui.py:309
+msgid "This runs, in order:"
+msgstr "次の順に実行します："
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:82
+#: usr/share/gaming-tweak-tool/gtt_gui.py:319
+#, python-brace-format
+msgid "Step {n} of {total}: {text}"
+msgstr "ステップ {n}/{total}：{text}"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:92
+#: usr/share/gaming-tweak-tool/gtt_gui.py:333
+msgid "Stopped: this step failed or was cancelled."
+msgstr "停止：このステップは失敗したか、キャンセルされました。"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:95
+#: usr/share/gaming-tweak-tool/gtt_gui.py:336
+msgid "Done."
+msgstr "完了。"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:95
+#: usr/share/gaming-tweak-tool/gtt_gui.py:336
+msgid "Stopped: see the details below."
+msgstr "停止：下の詳細を確認してください。"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:130
+msgid "Turn on the chaotic-aur repository?"
+msgstr "chaotic-aur リポジトリを有効にしますか?"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:131
+msgid ""
+"chaotic-aur is a community repository with ready-built packages from the "
+"AUR, used by many Arch users. Kiro and Arch Linux do not check its packages. "
+"This adds it to /etc/pacman.conf; you can turn it off again in archlinux-"
+"tweak-tool."
+msgstr ""
+"chaotic-aur は AUR のビルド済みパッケージを提供するコミュニティのリポジトリ"
+"で、多くの Arch ユーザーが使っています。Kiro と Arch Linux はそのパッケージを"
+"確認していません。/etc/pacman.conf に追加されます。archlinux-tweak-tool で再"
+"び無効にできます。"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:134
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:134
+msgid "Turn on"
+msgstr "有効にする"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:13
 msgid ""
@@ -26,6 +94,7 @@ msgstr ""
 "を変更し、互いに干渉します"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
+#: usr/share/gaming-tweak-tool/gtt_games.py:326
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -44,6 +113,7 @@ msgid "Turn off the GameMode service"
 msgstr "GameMode サービスをオフにする"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
+#: usr/share/gaming-tweak-tool/gtt_games.py:332
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -52,6 +122,259 @@ msgstr "削除：{pkgs}"
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:45
 msgid "Turn ananicy-cpp back on"
 msgstr "ananicy-cpp をオンに戻す"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:32
+msgid "Strategy"
+msgstr "ストラテジー"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:33
+msgid "Racing & sports"
+msgstr "レースとスポーツ"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:34
+msgid "Shooters"
+msgstr "シューティング"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:35
+msgid "Adventure & RPG"
+msgstr "アドベンチャーと RPG"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:36
+msgid "Puzzle & casual"
+msgstr "パズルとカジュアル"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:37
+msgid "Building & simulation"
+msgstr "建設とシミュレーション"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:38
+msgid "Retro & emulators"
+msgstr "レトロとエミュレーター"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:39
+msgid "Classic game engines"
+msgstr "クラシックゲームのエンジン"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:44
+msgid "Build an ancient civilization and lead it in real-time battles."
+msgstr "古代文明を築き、リアルタイムの戦いを指揮します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:50
+msgid "Command fantasy armies in turn-based tactical battles."
+msgstr "ターン制の戦術バトルでファンタジーの軍を指揮します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:53
+msgid "Lead a team of hedgehogs in turn-based artillery duels."
+msgstr "ハリネズミのチームを率いてターン制の砲撃戦をします。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:60
+msgid "Gather resources and command armies in a 3D fantasy realm."
+msgstr "3D のファンタジー世界で資源を集め、軍を指揮します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:67
+msgid "Play remade classic real-time strategy games."
+msgstr "リメイクされたクラシックなリアルタイムストラテジーを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:75
+msgid "Play an open-source engine for Heroes of Might and Magic III."
+msgstr "Heroes of Might and Magic III のオープンソースエンジンで遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:85
+msgid "Build a base and fight in a post-apocalyptic real-time war."
+msgstr "終末後の世界でリアルタイムの戦争を戦い、基地を築きます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:92
+msgid "Build up a settlement and its economy, in the style of Settlers."
+msgstr "The Settlers のように集落と経済を育てます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:100
+msgid "Race light cycles and trap your rivals behind your trail."
+msgstr "ライトサイクルで走り、軌跡でライバルを閉じ込めます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:102
+msgid "Race karts and grab items on colorful tracks."
+msgstr "カラフルなコースでカートレースをし、アイテムを集めます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:109
+msgid "Pilot a spaceship in a fast vertical shooter."
+msgstr "高速な縦スクロールシューティングで宇宙船を操縦します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:116
+msgid "Solve cooperative platform maps with hook and gun."
+msgstr "フックと銃で協力型のアクションマップを解きます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:125
+msgid "Fight in fast 2D multiplayer matches with a hook and guns."
+msgstr "フックと武器を使う高速な 2D マルチプレイ対戦。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:132
+msgid "Play a fast arena shooter with many game modes."
+msgstr "多くのゲームモードがある高速なアリーナシューティング。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:141
+msgid "Survive in a post-apocalyptic world full of zombies."
+msgstr "ゾンビだらけの終末後の世界で生き延びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:145
+msgid "Explore deep dungeons in a classic roguelike."
+msgstr "クラシックなローグライクで深いダンジョンを探検します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:147
+msgid "Fly a spaceship, trade and fight across a 2D galaxy."
+msgstr "宇宙船を操縦し、2D の銀河で交易し、戦います。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:153
+msgid "Fight rogue robots in a sci-fi role-playing game."
+msgstr "SF ロールプレイングゲームで暴走ロボットと戦います。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:156
+msgid "Explore space, trade and fight in a 2D space adventure."
+msgstr "2D の宇宙冒険で宇宙を探検し、交易し、戦います。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:157
+msgid "Descend through a dungeon in the classic text roguelike."
+msgstr "クラシックなテキスト型ローグライクでダンジョンを下ります。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:158
+msgid "Fly and trade across a full galaxy in a space adventure."
+msgstr "宇宙冒険で銀河全体を飛び回り、交易します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:164
+msgid "Fight through a pixel-art roguelike dungeon."
+msgstr "ピクセルアートのローグライクダンジョンを進みます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:167
+msgid "Play trading card games online with friends."
+msgstr "友達とオンラインでトレーディングカードゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:168
+msgid "Guide penguins to safety in a Lemmings-like puzzle game."
+msgstr "レミングスのようなパズルでペンギンを安全な場所へ導きます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:174
+msgid "Run through 3D platform levels in a Sonic fan game."
+msgstr "ソニックのファンゲームで 3D のステージを駆け抜けます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:182
+msgid "Jump and run through 2D levels in a classic platformer."
+msgstr "クラシックな 2D アクションでジャンプして走り抜けます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:186
+msgid "Build and manage a dwarven fortress."
+msgstr "ドワーフの要塞を築き、管理します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:188
+msgid "Plan and grow a city while keeping its economy alive."
+msgstr "経済を保ちながら都市を計画し、発展させます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:190
+msgid "Build and explore blocky worlds, with mods and servers."
+msgstr "MOD やサーバーを使ってブロックの世界を作り、探検します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:196
+msgid "Build and run a theme park, in an open RollerCoaster Tycoon 2."
+msgstr "オープンな RollerCoaster Tycoon 2 でテーマパークを作り、運営します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:200
+msgid "Run a transport company with trains, buses, ships and planes."
+msgstr "列車、バス、船、飛行機で輸送会社を経営します。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:203
+msgid "Play Nintendo DS games from your own ROMs."
+msgstr "自分の ROM からニンテンドー DS のゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:209
+msgid "Play GameCube and Wii games from your own discs."
+msgstr "自分のディスクからゲームキューブと Wii のゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:212
+msgid "Run classic DOS games and programs."
+msgstr "クラシックな DOS のゲームやプログラムを動かします。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:218
+msgid "Run classic DOS games with a modern DOSBox."
+msgstr "モダンな DOSBox でクラシックな DOS ゲームを動かします。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:228
+msgid "Play Sega Dreamcast games from your own discs."
+msgstr "自分のディスクからドリームキャストのゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:237
+msgid "Play Nintendo 64 games from your own ROMs."
+msgstr "自分の ROM からニンテンドウ 64 のゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:245
+msgid "Play Nintendo Switch games from your own files."
+msgstr "自分のファイルから Nintendo Switch のゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:254
+msgid "Play classic point-and-click adventures with your game files."
+msgstr ""
+"自分のゲームファイルでクラシックなポイント&クリックアドベンチャーを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:263
+msgid "Play Doom and its mods with a modern engine."
+msgstr "モダンなエンジンで Doom とその MOD を遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:272
+msgid "Play The Elder Scrolls III: Morrowind on an open engine."
+msgstr "オープンなエンジンで The Elder Scrolls III: Morrowind を遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:337
+msgid "Turn on the chaotic-aur repository"
+msgstr "chaotic-aur リポジトリを有効にする"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:41
+msgid "All games"
+msgstr "すべてのゲーム"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
+msgid ""
+"These are games we picked from Arch's repositories and chaotic-aur. Many "
+"more are a search away."
+msgstr ""
+"これらは Arch のリポジトリと chaotic-aur から選んだゲームです。ほかにも検索ひ"
+"とつでたくさん見つかります。"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:60
+msgid "More games in pamac"
+msgstr "pamac でさらにゲームを探す"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
+msgid "Needs files from the original game"
+msgstr "元のゲームのファイルが必要です"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:121
+msgid "Play"
+msgstr "プレイ"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:122
+msgid "Remove"
+msgstr "削除"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:124
+msgid "Install"
+msgstr "インストール"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:126
+msgid "In the chaotic-aur repository"
+msgstr "chaotic-aur リポジトリにあります"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:127
+msgid "Turn on chaotic-aur"
+msgstr "chaotic-aur を有効にする"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:131
+msgid "In the AUR"
+msgstr "AUR にあります"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:133
+msgid "Open in pamac"
+msgstr "pamac で開く"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:135
+msgid "Install pamac or another AUR helper to build it."
+msgstr "ビルドするには pamac か別の AUR ヘルパーをインストールしてください。"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:23
 #: usr/share/gaming-tweak-tool/gtt_gui.py:24
@@ -195,7 +518,7 @@ msgid "Not installed"
 msgstr "未インストール"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:115
-#: usr/share/gaming-tweak-tool/gtt_shell.py:29
+#: usr/share/gaming-tweak-tool/gtt_shell.py:30
 msgid "Steam"
 msgstr "Steam"
 
@@ -241,15 +564,6 @@ msgid ""
 msgstr ""
 "アンチチート (Easy Anti-Cheat、BattlEye) を使うゲームは、開発元が許可した場合"
 "にのみ Linux で動作します。購入前に確認してください:"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:191
-msgid "Details"
-msgstr "詳細"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:192
-#: usr/share/gaming-tweak-tool/gtt_gui.py:295
-msgid "Hide"
-msgstr "隠す"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:208
 msgid "Checking…"
@@ -299,31 +613,6 @@ msgstr ""
 "お使いの NVIDIA カードは 580xx ドライバーを使用しますが、これは Arch 公式リポ"
 "ジトリにありません。まず chaotic-aur リポジトリ（または cachyos）を追加してか"
 "ら、再確認してください。"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:295
-msgid "Show"
-msgstr "表示"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:309
-msgid "This runs, in order:"
-msgstr "次の順に実行します："
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:319
-#, python-brace-format
-msgid "Step {n} of {total}: {text}"
-msgstr "ステップ {n}/{total}：{text}"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:333
-msgid "Stopped: this step failed or was cancelled."
-msgstr "停止：このステップは失敗したか、キャンセルされました。"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:336
-msgid "Done."
-msgstr "完了。"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:336
-msgid "Stopped: see the details below."
-msgstr "停止：下の詳細を確認してください。"
 
 #: usr/share/gaming-tweak-tool/gtt_header.py:19
 msgid "best value — almost all goes to the project"
@@ -525,70 +814,78 @@ msgstr ""
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "各設定の保存場所と、そのフォルダーを開くボタン。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:29
+#: usr/share/gaming-tweak-tool/gtt_shell.py:30
 msgid "Get Steam working: 32-bit repository, matching drivers, GameMode."
 msgstr "Steam を動かす：32 ビットリポジトリ、対応ドライバー、GameMode。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:31
+#: usr/share/gaming-tweak-tool/gtt_shell.py:32
+msgid "Games"
+msgstr "ゲーム"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:32
+msgid "Native Linux games, ready to install and play."
+msgstr "すぐにインストールして遊べる Linux ネイティブのゲーム。"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:35
 msgid "Install or remove the launchers and tools gamers use."
 msgstr "ゲーマーが使うランチャーやツールをインストール、または削除します。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:31
+#: usr/share/gaming-tweak-tool/gtt_shell.py:35
 msgid "Launchers & tools"
 msgstr "ランチャーとツール"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:34
+#: usr/share/gaming-tweak-tool/gtt_shell.py:38
 msgid "Build the Launch options line for one of your Steam games."
 msgstr "Steam ゲームの起動オプションの行を作成します。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:34
+#: usr/share/gaming-tweak-tool/gtt_shell.py:38
 msgid "Launch options"
 msgstr "起動オプション"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:36
+#: usr/share/gaming-tweak-tool/gtt_shell.py:40
 msgid "MangoHud"
 msgstr "MangoHud"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:36
+#: usr/share/gaming-tweak-tool/gtt_shell.py:40
 msgid "Pick how much MangoHud shows over your games."
 msgstr "MangoHudがゲーム上に表示する内容を選びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:38
+#: usr/share/gaming-tweak-tool/gtt_shell.py:42
 msgid "Controllers"
 msgstr "コントローラー"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:38
+#: usr/share/gaming-tweak-tool/gtt_shell.py:42
 msgid ""
 "See which controllers this system finds and test their buttons and sticks."
 msgstr ""
 "このシステムが認識しているコントローラーを確認し、ボタンとスティックをテスト"
 "します。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:41
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "ゲームを滑らかにする任意の調整です。どれも元に戻せます。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:41
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "Tweaks"
 msgstr "チューニング"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:44
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
 msgid "Benchmarks"
 msgstr "ベンチマーク"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:44
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "SteamライブラリのベンチマークゲームをRunで起動し、スコアを記録します。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:46
+#: usr/share/gaming-tweak-tool/gtt_shell.py:50
 msgid "Status"
 msgstr "ステータス"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:46
+#: usr/share/gaming-tweak-tool/gtt_shell.py:50
 msgid "What is installed, and where this app keeps its settings."
 msgstr "インストール済みのものと、このアプリが設定を保存する場所。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:86
+#: usr/share/gaming-tweak-tool/gtt_shell.py:90
 msgid "Search"
 msgstr "検索"
 

@@ -8,6 +8,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk
 
+import gtt_games_page
 import gtt_gui
 import gtt_header
 import gtt_premium
@@ -28,6 +29,9 @@ def _pages():
     return [
         ("steam", _("Steam"), _("Get Steam working: 32-bit repository, matching drivers, GameMode."),
          "steam multilib lib32 gamemode driver nvidia amd intel", lambda: gtt_gui.SteamPage()),
+        ("games", _("Games"), _("Native Linux games, ready to install and play."),
+         "games play install strategy racing shooter rpg puzzle emulator retro supertuxkart 0ad xonotic openttd luanti",
+         lambda: gtt_games_page.GamesPage()),
         ("tools", _("Launchers & tools"), _("Install or remove the launchers and tools gamers use."),
          "lutris heroic bottles protonplus proton mangohud gamescope goverlay install remove epic gog premium",
          premium("tools")),

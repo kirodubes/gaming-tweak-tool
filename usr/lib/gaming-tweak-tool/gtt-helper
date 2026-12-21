@@ -11,7 +11,7 @@ set -euo pipefail
 #   - Root helper for Gaming Tweak Tool, started through pkexec.
 #   - Named subcommands only: enable-multilib, disable-multilib,
 #     install, remove, gen-locale, ananicy-off, ananicy-on,
-#     gamemode-group.
+#     gamemode-group, chaotic-on.
 #   - install/remove accept only packages on the allowlist below and
 #     record what GTT added in /var/lib/gaming-tweak-tool/state.
 #
@@ -58,6 +58,7 @@ LOCALE_GEN="/etc/locale.gen"
 STATE_DIR="/var/lib/gaming-tweak-tool"
 STATE_FILE="${STATE_DIR}/state"
 ALLOWLIST_FILE="${SCRIPT_DIR}/allowlist"
+CHAOTIC_DIR="/usr/share/gaming-tweak-tool/chaotic"
 
 state_add() {
     mkdir -p "${STATE_DIR}"
@@ -226,6 +227,30 @@ gamemode_group() {
     log_success "${user} added to the gamemode group (takes effect at the next login)"
 }
 
+chaotic_on() {
+    # ATT's way (data/bin/setup-chaotic-aur): the key, then the keyring and mirrorlist packages this app ships,
+    # so turning it on does not depend on Chaotic's download server; copies of ATT's files, keep them in step
+    if grep -q '^\[chaotic-aur\]' "${PACMAN_CONF}"; then
+        log_info "chaotic-aur is already on"; return 0
+    fi
+    local keyring mirrorlist
+    keyring="$(find "${CHAOTIC_DIR}" -name 'chaotic-keyring-*.pkg.tar.zst' | head -1)"
+    mirrorlist="$(find "${CHAOTIC_DIR}" -name 'chaotic-mirrorlist-*.pkg.tar.zst' | head -1)"
+    [[ -n "${keyring}" && -n "${mirrorlist}" ]] || { log_error "No chaotic-aur packages in ${CHAOTIC_DIR}"; exit 3; }
+    pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com
+    pacman-key --lsign-key 3056513887B78AEB
+    pacman -U --noconfirm --needed "${keyring}" "${mirrorlist}"
+    if grep -q '^#\s*\[chaotic-aur\]' "${PACMAN_CONF}"; then
+        # a block someone turned off: turn it back on instead of adding a second one
+        sed -i '/^#\s*\[chaotic-aur\]/{s/^#\s*//;n;s/^#\s*Include/Include/}' "${PACMAN_CONF}"
+    else
+        printf '\n[chaotic-aur]\nInclude = /etc/pacman.d/chaotic-mirrorlist\n' >> "${PACMAN_CONF}"
+    fi
+    pacman -Sy
+    state_add "chaotic"
+    log_success "chaotic-aur is on"
+}
+
 main() {
     local cmd="${1:-}"
     shift || true
@@ -238,6 +263,7 @@ main() {
         ananicy-off)      ananicy_off ;;
         ananicy-on)       ananicy_on ;;
         gamemode-group)   gamemode_group ;;
+        chaotic-on)       chaotic_on ;;
         *) log_error "Unknown command: ${cmd:-none}"; exit 2 ;;
     esac
     log_success "$(basename "$0") done"

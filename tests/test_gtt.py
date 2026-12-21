@@ -6,6 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "usr/share/gaming-tweak-tool"))
 
+import gtt_games as gg  # noqa: E402
 import gtt_status as st  # noqa: E402
 import gtt_gamemode as gm  # noqa: E402
 import gtt_steam as sp  # noqa: E402
@@ -149,6 +150,36 @@ class GameModePlans(unittest.TestCase):
         self.assertTrue(on[-1].endswith("ananicy-on"))
         off = self._cmds(gm.remove_plan(st.Status(gamemode=True)))
         self.assertFalse(any("ananicy" in c for c in off))
+
+
+class Games(unittest.TestCase):
+    APP = Path(__file__).resolve().parents[1] / "usr/share" / 'gaming-tweak-tool'
+
+    def test_keys_unique_and_categories_known(self):
+        keys = [g.key for g in gg.GAMES]
+        self.assertEqual(len(keys), len(set(keys)))
+        known = {key for key, _heading in gg.CATEGORIES}
+        for game in gg.GAMES:
+            self.assertIn(game.category, known, game.key)
+
+    def test_every_game_has_an_icon(self):
+        for game in gg.GAMES:
+            self.assertTrue((self.APP / "icons" / f"{game.key}.svg").is_file(), game.key)
+
+    def test_every_game_is_on_the_allowlist(self):
+        allowlist = Path(__file__).resolve().parents[1] / "usr/lib" / 'gaming-tweak-tool' / "allowlist"
+        self.assertFalse(set(gg.all_packages()) - set(allowlist.read_text().split()))
+
+    def test_card_states(self):
+        game = next(g for g in gg.GAMES if g.source == gg.CHAOTIC)
+        self.assertEqual(gg.game_state(game, set(), set(), False).needs, gg.CHAOTIC)
+        self.assertEqual(gg.game_state(game, set(), set(), True).needs, gg.AUR)
+        self.assertTrue(gg.game_state(game, {game.package}, set(), False).installed)
+        self.assertEqual(gg.game_state(game, set(), {game.package}, False).needs, "")
+
+    def test_chaotic_detection(self):
+        self.assertTrue(gg.chaotic_enabled("[chaotic-aur]\nInclude = x\n"))
+        self.assertFalse(gg.chaotic_enabled("#[chaotic-aur]\n"))
 
 
 if __name__ == "__main__":

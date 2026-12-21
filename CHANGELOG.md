@@ -2,6 +2,26 @@
 
 ## 2026.12.21
 
+### Games page: 41 native Linux games as colourful cards (M2)
+
+- **What changed:** a new **Games** page right after Steam, free (Erik, 2026-12-21): 41 native games from Arch's own
+  repositories and chaotic-aur (0 A.D., SuperTuxKart, Xonotic, OpenTTD, Luanti, Wesnoth, OpenRCT2, Ryujinx, ...) as
+  two-column cards with each game's icon, in eight categories behind coloured chips. Install, Play and Remove on each
+  card; engines and emulators that need the original game's files say so. Every card shows: chaotic-aur games offer
+  to turn that repository on (after asking), the rest open in pamac, and **More games in pamac** opens its search.
+  The greyed Launchers & tools picture shows Premium's new card grid.
+- **Technical details:** catalog + `game_state()`/plans in `gtt_games.py`, page in `gtt_games_page.py`, shared card
+  pieces in `gtt_cards.py` (all three byte-identical in Premium). Helper `gtt-helper` gets `chaotic-on` (ATT's
+  steps, keyring + mirrorlist packages shipped in `usr/share/gaming-tweak-tool/chaotic/`); the allowlist gets every
+  game package. Icons: Surfn copies (`icons/`), NetHack drawn the same day in Surfn, Surfn Kiro and neo-candy,
+  OpenRA a radar of our own. Catalog built from a `pacman -Si` check on 2026-12-21 (all 41 found). 56 new strings,
+  13 languages. Tests: unique keys, known category, an icon and an allowlist entry per game, card states.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt_cards.py}` (new),
+  `usr/share/gaming-tweak-tool/{gtt_shell.py,gtt.css}`, `usr/share/gaming-tweak-tool/icons/` (new),
+  `usr/share/gaming-tweak-tool/chaotic/` (new), `usr/share/gaming-tweak-tool/previews/premium/{tools,pads}.png`,
+  `usr/lib/gaming-tweak-tool/{gtt-helper,allowlist}`, `tests/test_gtt.py`, `po/*`, `usr/share/locale/*`, `CLAUDE.md`,
+  `CHANGELOG.md`
+
 ### Anti-cheat note on the Steam page, sharper Benchmarks picture
 
 - **What changed:** the Steam page notes that games with anti-cheat (Easy Anti-Cheat, BattlEye) run on Linux only

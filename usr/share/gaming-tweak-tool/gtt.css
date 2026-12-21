@@ -29,3 +29,21 @@ label.info-label {
     padding: 2px 10px;
     border-radius: 10px;
 }
+.gttp-card { background-color: alpha(currentColor, 0.06); border-radius: 12px; padding: 12px; }
+.gttp-card-installed { box-shadow: inset 4px 0 0 #2ec27e; }
+.gttp-section { margin-top: 12px; font-size: 1.1em; }
+.gttp-badge { font-size: 0.85em; font-weight: bold; }
+.gttp-badge-chaotic { color: #e0567a; }
+.gttp-badge-aur { color: #3daee9; }
+.gttp-badge-files { color: #e5a50a; }
+.gtt-chip { border-radius: 16px; padding: 4px 14px; font-weight: bold; }
+.gtt-chip:checked { color: #ffffff; }
+.gtt-chip-all:checked { background-color: #5e5c64; }
+.gtt-chip-strategy:checked { background-color: #c64600; }
+.gtt-chip-racing:checked { background-color: #e01b24; }
+.gtt-chip-shooters:checked { background-color: #9141ac; }
+.gtt-chip-rpg:checked { background-color: #1c71d8; }
+.gtt-chip-puzzle:checked { background-color: #e66100; }
+.gtt-chip-building:checked { background-color: #26a269; }
+.gtt-chip-retro:checked { background-color: #c061cb; }
+.gtt-chip-engines:checked { background-color: #865e3c; }
