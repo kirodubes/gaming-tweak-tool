@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 05:53+0100\n"
+"POT-Creation-Date: 2026-12-21 06:29+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -53,45 +53,45 @@ msgstr "Verwijderen: {pkgs}"
 msgid "Turn ananicy-cpp back on"
 msgstr "ananicy-cpp weer inschakelen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:22
 #: usr/share/gaming-tweak-tool/gtt_gui.py:23
+#: usr/share/gaming-tweak-tool/gtt_gui.py:24
 #, python-brace-format
 msgid "Installing {pkg} ({n} of {total})"
 msgstr "{pkg} wordt geïnstalleerd ({n} van {total})"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:24
 #: usr/share/gaming-tweak-tool/gtt_gui.py:25
+#: usr/share/gaming-tweak-tool/gtt_gui.py:26
 #, python-brace-format
 msgid "Updating {pkg} ({n} of {total})"
 msgstr "{pkg} wordt bijgewerkt ({n} van {total})"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:26
+#: usr/share/gaming-tweak-tool/gtt_gui.py:27
 #, python-brace-format
 msgid "Removing {pkg} ({n} of {total})"
 msgstr "{pkg} wordt verwijderd ({n} van {total})"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:38
+#: usr/share/gaming-tweak-tool/gtt_gui.py:39
 #, python-brace-format
 msgid "Downloading {pkg}…"
 msgstr "{pkg} wordt gedownload…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:40
+#: usr/share/gaming-tweak-tool/gtt_gui.py:41
 msgid "Refreshing the package lists…"
 msgstr "De pakketlijsten worden vernieuwd…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:42
+#: usr/share/gaming-tweak-tool/gtt_gui.py:43
 msgid "Checking for system updates…"
 msgstr "Zoeken naar systeemupdates…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:44
+#: usr/share/gaming-tweak-tool/gtt_gui.py:45
 msgid "Finishing up…"
 msgstr "Afronden…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:46
+#: usr/share/gaming-tweak-tool/gtt_gui.py:47
 msgid "Generating the en_US.UTF-8 locale…"
 msgstr "De locale en_US.UTF-8 wordt aangemaakt…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:65
+#: usr/share/gaming-tweak-tool/gtt_gui.py:66
 #, no-python-format
 msgid ""
 "Not installed. GameMode gives a game more CPU while it runs (gamemoderun "
@@ -100,164 +100,172 @@ msgstr ""
 "Niet geïnstalleerd. GameMode geeft een spel meer CPU zolang het draait "
 "(gamemoderun %command% in Steam)."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:66
-#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
 msgid "Installed"
 msgstr "Geïnstalleerd"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:66
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
 msgid "service off"
 msgstr "dienst uit"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:66
+#: usr/share/gaming-tweak-tool/gtt_gui.py:67
 msgid "service on"
 msgstr "dienst aan"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
+#: usr/share/gaming-tweak-tool/gtt_gui.py:69
 msgid "ananicy-cpp is still running: set up GameMode again to turn it off"
 msgstr ""
 "ananicy-cpp draait nog: stel GameMode opnieuw in om het uit te schakelen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:70
+#: usr/share/gaming-tweak-tool/gtt_gui.py:71
 msgid "ananicy-cpp turned off by GTT"
 msgstr "ananicy-cpp uitgeschakeld door GTT"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:95
-#: usr/share/gaming-tweak-tool/gtt_gui.py:97
+#: usr/share/gaming-tweak-tool/gtt_gui.py:96
+#: usr/share/gaming-tweak-tool/gtt_gui.py:98
 msgid "32-bit repository (multilib)"
 msgstr "32-bit-repo (multilib)"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:95
+#: usr/share/gaming-tweak-tool/gtt_gui.py:96
 msgid "On"
 msgstr "Aan"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:97
+#: usr/share/gaming-tweak-tool/gtt_gui.py:98
 msgid "Off. Steam needs it. Kiro keeps it off by default."
 msgstr "Uit. Steam heeft het nodig. Kiro laat het standaard uit."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:98
+#: usr/share/gaming-tweak-tool/gtt_gui.py:99
 msgid "No graphics card found"
 msgstr "Geen grafische kaart gevonden"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:99
+#: usr/share/gaming-tweak-tool/gtt_gui.py:100
 msgid "Graphics"
 msgstr "Grafische kaart"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:100
+#: usr/share/gaming-tweak-tool/gtt_gui.py:101
 msgid "No driver packages found"
 msgstr "Geen stuurprogrammapakketten gevonden"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:102
+#: usr/share/gaming-tweak-tool/gtt_gui.py:103
 #, python-brace-format
 msgid "kiro-hwd profile: {profile}"
 msgstr "kiro-hwd-profiel: {profile}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:103
+#: usr/share/gaming-tweak-tool/gtt_gui.py:104
 msgid "Drivers"
 msgstr "Stuurprogramma's"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:105
-#: usr/share/gaming-tweak-tool/gtt_gui.py:107
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#: usr/share/gaming-tweak-tool/gtt_gui.py:108
 msgid "32-bit drivers"
 msgstr "32-bit-stuurprogramma's"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:105
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
 #, python-brace-format
 msgid "Missing: {pkgs}"
 msgstr "Ontbreekt: {pkgs}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:107
+#: usr/share/gaming-tweak-tool/gtt_gui.py:108
 msgid "Match the installed drivers"
 msgstr "Passen bij de geïnstalleerde stuurprogramma's"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:109
+#: usr/share/gaming-tweak-tool/gtt_gui.py:110
 msgid "Driver versions"
 msgstr "Versies van stuurprogramma's"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:109
+#: usr/share/gaming-tweak-tool/gtt_gui.py:110
 #, python-brace-format
 msgid "{a} {va} and {b} {vb} differ: update the system"
 msgstr "{a} {va} en {b} {vb} verschillen: werk het systeem bij"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:113
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
 #: usr/share/gaming-tweak-tool/gtt_header.py:68
 msgid "Language"
 msgstr "Taal"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:113
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
 msgid "en_US.UTF-8 is not generated. Steam needs it; your own language stays."
 msgstr ""
 "en_US.UTF-8 is niet aangemaakt. Steam heeft het nodig; je eigen taal blijft."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
 msgid "Not installed"
 msgstr "Niet geïnstalleerd"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+#: usr/share/gaming-tweak-tool/gtt_gui.py:115
 #: usr/share/gaming-tweak-tool/gtt_shell.py:29
 msgid "Steam"
 msgstr "Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:117
 msgid "Known issue"
 msgstr "Bekend probleem"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:134
+#: usr/share/gaming-tweak-tool/gtt_gui.py:135
 msgid "Set up Steam"
 msgstr "Steam instellen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:137
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
 msgid "Remove Steam"
 msgstr "Steam verwijderen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+#: usr/share/gaming-tweak-tool/gtt_gui.py:140
 msgid "Launch Steam"
 msgstr "Steam starten"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:141
+#: usr/share/gaming-tweak-tool/gtt_gui.py:142
 msgid "Check again"
 msgstr "Opnieuw controleren"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:147
+#: usr/share/gaming-tweak-tool/gtt_gui.py:148
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "Steam instellen werkt eerst je hele systeem bij, zoals Arch Linux vereist."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:161
+#: usr/share/gaming-tweak-tool/gtt_gui.py:162
 msgid "Set up GameMode"
 msgstr "GameMode instellen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:165
+#: usr/share/gaming-tweak-tool/gtt_gui.py:166
 msgid "Remove GameMode"
 msgstr "GameMode verwijderen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:182
+#: usr/share/gaming-tweak-tool/gtt_gui.py:179
+msgid ""
+"Games with anti-cheat (Easy Anti-Cheat, BattlEye) run on Linux only when "
+"their maker allows it. Check a game before you buy it:"
+msgstr ""
+"Games met anti-cheat (Easy Anti-Cheat, BattlEye) draaien alleen op Linux als "
+"de maker het toelaat. Controleer een game voor je hem koopt:"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:191
 msgid "Details"
 msgstr "Details"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:183
-#: usr/share/gaming-tweak-tool/gtt_gui.py:286
+#: usr/share/gaming-tweak-tool/gtt_gui.py:192
+#: usr/share/gaming-tweak-tool/gtt_gui.py:295
 msgid "Hide"
 msgstr "Verbergen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:199
+#: usr/share/gaming-tweak-tool/gtt_gui.py:208
 msgid "Checking…"
 msgstr "Controleren…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:221
+#: usr/share/gaming-tweak-tool/gtt_gui.py:230
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:224
+#: usr/share/gaming-tweak-tool/gtt_gui.py:233
 msgid "Not ready for Steam yet"
 msgstr "Nog niet klaar voor Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:224
+#: usr/share/gaming-tweak-tool/gtt_gui.py:233
 msgid "Ready for Steam"
 msgstr "Klaar voor Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:242
+#: usr/share/gaming-tweak-tool/gtt_gui.py:251
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
@@ -265,15 +273,15 @@ msgstr ""
 "Steam start. Even geduld: de eerste start downloadt de eigen update van "
 "Steam, dat kan enkele minuten duren."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:253
+#: usr/share/gaming-tweak-tool/gtt_gui.py:262
 msgid "Steam is running."
 msgstr "Steam draait."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:257
+#: usr/share/gaming-tweak-tool/gtt_gui.py:266
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "Steam werkt zichzelf bij en maakt zich klaar. Even geduld…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:260
+#: usr/share/gaming-tweak-tool/gtt_gui.py:269
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -282,7 +290,7 @@ msgstr ""
 "internetverbinding, of start Steam vanuit een terminal om te zien wat het "
 "meldt."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:276
+#: usr/share/gaming-tweak-tool/gtt_gui.py:285
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -291,28 +299,28 @@ msgstr ""
 "repo's van Arch zit. Voeg eerst de chaotic-aur-repo (of cachyos) toe en "
 "controleer daarna opnieuw."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:286
+#: usr/share/gaming-tweak-tool/gtt_gui.py:295
 msgid "Show"
 msgstr "Tonen"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:300
+#: usr/share/gaming-tweak-tool/gtt_gui.py:309
 msgid "This runs, in order:"
 msgstr "Dit wordt uitgevoerd, in deze volgorde:"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:310
+#: usr/share/gaming-tweak-tool/gtt_gui.py:319
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "Stap {n} van {total}: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:324
+#: usr/share/gaming-tweak-tool/gtt_gui.py:333
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Gestopt: deze stap is mislukt of geannuleerd."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:327
+#: usr/share/gaming-tweak-tool/gtt_gui.py:336
 msgid "Done."
 msgstr "Klaar."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:327
+#: usr/share/gaming-tweak-tool/gtt_gui.py:336
 msgid "Stopped: see the details below."
 msgstr "Gestopt: zie de details hieronder."
 

@@ -11,6 +11,7 @@ gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk
 
 import gtt_gamemode
+import gtt_header
 import gtt_status
 import gtt_steam
 from gtt_i18n import N_, _
@@ -171,6 +172,14 @@ class SteamPage(Gtk.Box):
         self._gm_section.append(self._gm_row)
         self._gm_section.append(gm_buttons)
         self.insert_child_after(self._gm_section, buttons)
+        # Asked on Discussions #154: anti-cheat is decided per game by its maker, no setting here can change it
+        anticheat = Gtk.Label(xalign=0, wrap=True)
+        anticheat.add_css_class("dim-label")
+        anticheat.set_markup(GLib.markup_escape_text(
+            _("Games with anti-cheat (Easy Anti-Cheat, BattlEye) run on Linux only when their maker allows it. "
+              "Check a game before you buy it:")) + ' <a href="https://areweanticheatyet.com">areweanticheatyet.com</a>')
+        anticheat.connect("activate-link", lambda label, uri: gtt_header._open_url(label, uri) or True)
+        self.append(anticheat)
         self._plan_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         self.append(self._plan_box)
         self._output = Gtk.TextView(editable=False, monospace=True, cursor_visible=False)

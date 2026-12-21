@@ -2,6 +2,16 @@
 
 ## 2026.12.21
 
+### Anti-cheat note on the Steam page, sharper Benchmarks picture
+
+- **What changed:** the Steam page notes that games with anti-cheat (Easy Anti-Cheat, BattlEye) run on Linux only
+  when their maker allows it, with a link to areweanticheatyet.com (asked by cyberagency on Discussions #154). The
+  Benchmarks picture was retaken after Premium's page got narrower (its Run buttons were cut off).
+- **Technical details:** a link label whose `activate-link` goes through `gtt_header._open_url`; `gtt_gui.py` stays
+  byte-identical to Premium's copy. One new string, 13 languages.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_gui.py`, `usr/share/gaming-tweak-tool/previews/premium/bench.png`,
+  `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Same layout as Premium: sidebar, greyed Premium pages with pictures
 
 - **What changed:** the free app now has Premium's layout: a search field and sidebar on the left, the Steam page
