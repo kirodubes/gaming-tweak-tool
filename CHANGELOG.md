@@ -2,6 +2,10 @@
 
 ## 2026.12.21
 
+### Monitor picture retaken after Premium's redesign
+
+- **Files Modified:** `usr/share/gaming-tweak-tool/previews/premium/monitor.png`, `CHANGELOG.md`
+
 ### Greyed Monitor page with its picture
 
 - **What changed:** Premium's new Monitor page (live ring gauges, core bars, chart, full screen) is in the sidebar
