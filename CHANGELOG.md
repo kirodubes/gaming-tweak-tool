@@ -2,6 +2,13 @@
 
 ## 2026.12.21
 
+### Greyed Monitor page with its picture
+
+- **What changed:** Premium's new Monitor page (live ring gauges, core bars, chart, full screen) is in the sidebar
+  as a greyed page with three bullet points and a picture.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_shell.py,gtt_premium.py}`,
+  `usr/share/gaming-tweak-tool/previews/premium/monitor.png` (new), `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Search finds cards; where to get game files; a slider of Premium pictures
 
 - **What changed:** Erik searched "hedge" and "minecraft" in the top search and got nothing: it only knew page names.

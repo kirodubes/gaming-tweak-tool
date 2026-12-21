@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 07:35+0100\n"
+"POT-Creation-Date: 2026-12-21 07:49+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -869,23 +869,40 @@ msgid "Plug a controller in or pair it over Bluetooth: it shows up by itself."
 msgstr "Conecte um controle ou pareie por Bluetooth: ele aparece sozinho."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:173
+msgid ""
+"Ring gauges for the processor, graphics card, memory, video memory and both "
+"temperatures, live."
+msgstr ""
+"Medidores circulares do processador, placa de vídeo, memória, memória de "
+"vídeo e das duas temperaturas, ao vivo."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:174
+msgid "A bar per processor core and a chart of the last two minutes."
+msgstr ""
+"Uma barra por núcleo do processador e um gráfico dos últimos dois minutos."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:175
+msgid "Full screen with one click: keep it on a second screen while you play."
+msgstr "Tela cheia com um clique: deixe em uma segunda tela enquanto joga."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:178
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Desligue a lentidão de split-lock que prejudica alguns jogos, com Reverter."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:174
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Um cache de shaders maior para menos travadas."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:175
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "Switch the power profile between Balanced and Performance."
 msgstr "Alterne o perfil de energia entre Equilibrado e Desempenho."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Inicie um jogo de benchmark da sua biblioteca Steam com um clique."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -893,14 +910,14 @@ msgstr ""
 "Guarde suas pontuações com data e nota, ao lado das pontuações dos nossos "
 "PCs de teste."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr ""
 "As versões do aplicativo e da Steam, sua placa de vídeo e drivers de relance."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Onde fica cada configuração, com um botão que abre a pasta."
 
@@ -954,32 +971,42 @@ msgstr ""
 "Veja quais controles este sistema encontra e teste os botões e analógicos."
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:48
+msgid "Monitor"
+msgstr "Monitor"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+msgid "Processor, graphics card, memory and temperatures, live while you play."
+msgstr ""
+"Processador, placa de vídeo, memória e temperaturas, ao vivo enquanto você "
+"joga."
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "Ajustes opcionais para jogos mais fluidos, cada um com Reverter."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Tweaks"
 msgstr "Ajustes"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Benchmarks"
 msgstr "Benchmarks"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr ""
 "Execute um jogo de benchmark da sua biblioteca Steam e guarde suas "
 "pontuações."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:53
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "Status"
 msgstr "Status"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:53
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "What is installed, and where this app keeps its settings."
 msgstr "O que está instalado e onde este aplicativo guarda suas configurações."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:93
+#: usr/share/gaming-tweak-tool/gtt_shell.py:96
 msgid "Search"
 msgstr "Pesquisar"
 

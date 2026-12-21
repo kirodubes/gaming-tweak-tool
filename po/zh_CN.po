@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 07:35+0100\n"
+"POT-Creation-Date: 2026-12-21 07:49+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -832,34 +832,48 @@ msgid "Plug a controller in or pair it over Bluetooth: it shows up by itself."
 msgstr "插入手柄或通过蓝牙配对：它会自动出现。"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:173
+msgid ""
+"Ring gauges for the processor, graphics card, memory, video memory and both "
+"temperatures, live."
+msgstr "用环形仪表实时显示处理器、显卡、内存、显存和两项温度。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:174
+msgid "A bar per processor core and a chart of the last two minutes."
+msgstr "每个处理器核心一根条形，以及最近两分钟的图表。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:175
+msgid "Full screen with one click: keep it on a second screen while you play."
+msgstr "一键全屏：玩游戏时把它放在第二块屏幕上。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:178
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr "关闭会拖慢部分游戏的 split-lock 减速，可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:174
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid "A bigger shader cache for fewer stutters."
 msgstr "更大的着色器缓存，减少卡顿。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:175
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "Switch the power profile between Balanced and Performance."
 msgstr "在“平衡”和“性能”之间切换电源模式。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "一键从 Steam 库启动基准测试游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
 msgstr "保存带日期和备注的成绩，并与我们自己测试电脑的成绩对照。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr "应用和 Steam 的版本、显卡和驱动一目了然。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "每项设置的存放位置，并附有打开其文件夹的按钮。"
 
@@ -909,30 +923,38 @@ msgid ""
 msgstr "查看此系统找到了哪些手柄，并测试它们的按键和摇杆。"
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:48
+msgid "Monitor"
+msgstr "监视器"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+msgid "Processor, graphics card, memory and temperatures, live while you play."
+msgstr "游戏时实时显示处理器、显卡、内存和温度。"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "让游戏更流畅的可选调整,每项都可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Tweaks"
 msgstr "调整"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Benchmarks"
 msgstr "基准测试"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "从Steam游戏库运行基准测试游戏,并保存你的成绩。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:53
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "Status"
 msgstr "状态"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:53
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "What is installed, and where this app keeps its settings."
 msgstr "已安装的内容，以及此应用保存设置的位置。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:93
+#: usr/share/gaming-tweak-tool/gtt_shell.py:96
 msgid "Search"
 msgstr "搜索"
 

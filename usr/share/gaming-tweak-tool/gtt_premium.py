@@ -169,6 +169,11 @@ def feature_points():
             _("Every controller your system finds, with its buttons and sticks shown live."),
             _("Plug a controller in or pair it over Bluetooth: it shows up by itself."),
         ],
+        "monitor": [
+            _("Ring gauges for the processor, graphics card, memory, video memory and both temperatures, live."),
+            _("A bar per processor core and a chart of the last two minutes."),
+            _("Full screen with one click: keep it on a second screen while you play."),
+        ],
         "tweaks": [
             _("Turn off the split-lock slowdown that hurts some games, with Revert."),
             _("A bigger shader cache for fewer stutters."),
