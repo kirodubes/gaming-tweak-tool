@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 08:09+0100\n"
+"POT-Creation-Date: 2026-12-21 08:25+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -847,39 +847,44 @@ msgstr "一键全屏：玩游戏时把它放在第二块屏幕上。"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:176
 msgid ""
-"Fourteen colour palettes, dark and light, picked with the coloured dots at "
-"the top."
-msgstr "十四种深色和浅色配色，用顶部的彩色圆点选择。"
+"Sixteen colour looks, dark and light, or the colours of your own desktop "
+"theme."
+msgstr "十六种深色和浅色配色，或你桌面主题的颜色。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:177
+msgid ""
+"Give each ring its own colour and drag the tiles into the order you like."
+msgstr "为每个圆环设置颜色，并把方块拖成你喜欢的顺序。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr "关闭会拖慢部分游戏的 split-lock 减速，可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid "A bigger shader cache for fewer stutters."
 msgstr "更大的着色器缓存，减少卡顿。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
 msgid "Switch the power profile between Balanced and Performance."
 msgstr "在“平衡”和“性能”之间切换电源模式。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "一键从 Steam 库启动基准测试游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:185
+#: usr/share/gaming-tweak-tool/gtt_premium.py:186
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
 msgstr "保存带日期和备注的成绩，并与我们自己测试电脑的成绩对照。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr "应用和 Steam 的版本、显卡和驱动一目了然。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "每项设置的存放位置，并附有打开其文件夹的按钮。"
 

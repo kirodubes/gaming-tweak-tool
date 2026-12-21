@@ -2,6 +2,14 @@
 
 ## 2026.12.21
 
+### Monitor pictures: System, Black, own ring colours and tile order
+
+- **What changed:** the greyed Monitor page shows four pictures (System with a pink ring and graphics temperature
+  moved to the front, Black, Dracula, Catppuccin Latte) and two new bullets: sixteen looks or the desktop theme's
+  own colours, and own ring colours plus tiles you can drag into place.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_premium.py`,
+  `usr/share/gaming-tweak-tool/previews/premium/monitor-{1,2,3,4}.png`, `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Monitor shown in three palettes, with a line about the colours
 
 - **What changed:** the greyed Monitor page is a slider of three pictures (Kiro, Dracula, Catppuccin Latte) instead
