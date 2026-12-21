@@ -47,3 +47,6 @@ label.info-label {
 .gtt-chip-building:checked { background-color: #26a269; }
 .gtt-chip-retro:checked { background-color: #c061cb; }
 .gtt-chip-engines:checked { background-color: #865e3c; }
+.gtt-slider-dot { color: alpha(currentColor, 0.35); min-width: 0; padding: 0 2px; }
+.gtt-slider-dot-on { color: #e0567a; }
+.gtt-where { font-size: 0.85em; padding: 0 6px; min-height: 0; }

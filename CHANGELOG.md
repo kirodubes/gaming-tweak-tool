@@ -2,6 +2,25 @@
 
 ## 2026.12.21
 
+### Search finds cards; where to get game files; a slider of Premium pictures
+
+- **What changed:** Erik searched "hedge" and "minecraft" in the top search and got nothing: it only knew page names.
+  Now the sidebar search also looks in every game's name, description (English and translated), package and a few
+  keywords (Luanti: minecraft, OpenRA: command conquer, ...), and the Games page shows only matching cards, across
+  all categories. The yellow "Needs files from the original game" badge gets a **Where to get them?** button with a
+  one-line answer per game (buy it on GOG/Steam, copies of your own discs, or free files such as Freedoom). The
+  greyed Launchers & tools page shows Premium's 22 cards as a slider of five pictures instead of one.
+- **Technical details:** `gtt_games.Game` gains `files_hint` (N_) and `keywords`; `search_text()` /
+  `all_search_words()`; `GamesPage.filter_cards()`; the shell keeps built pages and calls `filter_cards` on every
+  search change (and on a page opened during a search). Slider: `gtt_premium.PictureSlider` (a `Gtk.Stack` with a
+  slide transition, ‹ › and dots, 5 s, timer only while shown), `picture_files()` takes `name.png` or a series
+  `name-1.png`...; Premium's `tests/premium_shots.py` scrolls long pages (`SLIDE_PAGES`) a screen at a time. Hints
+  added with the AST (a regex hit the wrong bracket). 14 new strings, 13 languages. Tests: hint for every
+  needs-files game, search by name and keyword.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt_premium.py,gtt_shell.py,gtt.css}`,
+  `usr/share/gaming-tweak-tool/previews/premium/tools-{1..5}.png` (new, `tools.png` removed), `tests/test_gtt.py`,
+  `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Window follows the desktop theme from the start, like ATT (26.12-17)
 
 - **What changed:** on riker (Cinnamon, dark Arc-style theme) ATT was dark but the gaming app was light. The app now

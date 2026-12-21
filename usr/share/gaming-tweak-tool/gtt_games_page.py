@@ -24,6 +24,7 @@ class GamesPage(Gtk.Box):
     def __init__(self):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=10)
         self._category = ALL
+        self._query = ""
         self._states = []
         self._buttons = []
         self.append(self._chips())
@@ -67,6 +68,11 @@ class GamesPage(Gtk.Box):
             self._category = key
             self._show(self._states)
 
+    def filter_cards(self, query):
+        """Show only the cards whose text has the query (the sidebar search), across every category."""
+        self._query = query.strip().lower()
+        self._show(self._states)
+
     def refresh(self):
         """Ask pacman off the GTK thread, then redraw the cards."""
         threading.Thread(target=self._collect, daemon=True).start()
@@ -87,9 +93,11 @@ class GamesPage(Gtk.Box):
             self._list.remove(child)
         self._buttons = []
         for key, heading in gtt_games.CATEGORIES:
-            if self._category not in (ALL, key):
+            # a search looks through every category; without one the chosen chip decides
+            if not self._query and self._category not in (ALL, key):
                 continue
-            cards = [s for s in states if s.game.category == key]
+            cards = [s for s in states if s.game.category == key
+                     and (not self._query or self._query in gtt_games.search_text(s.game))]
             if not cards:
                 continue
             self._list.append(section_heading(_(heading)))
@@ -115,7 +123,7 @@ class GamesPage(Gtk.Box):
         description.set_max_width_chars(34)
         text.append(description)
         if game.needs_files:
-            text.append(badge(_("Needs files from the original game"), "gttp-badge-files"))
+            text.append(self._files_row(game))
         buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6, margin_top=4)
         if state.installed:
             buttons.append(self._button(_("Play"), lambda: gtt_games.play(game), True))
@@ -136,6 +144,20 @@ class GamesPage(Gtk.Box):
         text.append(buttons)
         box.append(text)
         return box
+
+    @staticmethod
+    def _files_row(game):
+        """The yellow badge, with a button that tells where to get the files."""
+        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6)
+        row.append(badge(_("Needs files from the original game"), "gttp-badge-files"))
+        hint = Gtk.Label(label=_(game.files_hint), wrap=True, max_width_chars=40, xalign=0)
+        for side in ("top", "bottom", "start", "end"):
+            getattr(hint, f"set_margin_{side}")(8)
+        where = Gtk.MenuButton(label=_("Where to get them?"), popover=Gtk.Popover(child=hint))
+        where.add_css_class("flat")
+        where.add_css_class("gtt-where")
+        row.append(where)
+        return row
 
     def _button(self, label, action, suggested=False):
         button = Gtk.Button(label=label, halign=Gtk.Align.START)

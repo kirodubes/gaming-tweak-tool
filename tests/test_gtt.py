@@ -171,6 +171,14 @@ class Games(unittest.TestCase):
         allowlist = Path(__file__).resolve().parents[1] / "usr/lib" / 'gaming-tweak-tool' / "allowlist"
         self.assertFalse(set(gg.all_packages()) - set(allowlist.read_text().split()))
 
+    def test_needs_files_always_says_where(self):
+        for game in gg.GAMES:
+            self.assertEqual(game.needs_files, bool(game.files_hint), game.key)
+
+    def test_search_finds_by_name_and_keyword(self):
+        self.assertEqual([g.key for g in gg.GAMES if "hedge" in gg.search_text(g)], ["hedgewars"])
+        self.assertIn("luanti", [g.key for g in gg.GAMES if "minecraft" in gg.search_text(g)])
+
     def test_card_states(self):
         game = next(g for g in gg.GAMES if g.source == gg.CHAOTIC)
         self.assertEqual(gg.game_state(game, set(), set(), False).needs, gg.CHAOTIC)

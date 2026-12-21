@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 07:00+0100\n"
+"POT-Creation-Date: 2026-12-21 07:35+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -90,7 +90,7 @@ msgid ""
 msgstr "关闭 ananicy-cpp：它和 GameMode 都会修改进程优先级，会相互冲突"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:326
+#: usr/share/gaming-tweak-tool/gtt_games.py:403
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -109,7 +109,7 @@ msgid "Turn off the GameMode service"
 msgstr "关闭 GameMode 服务"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:332
+#: usr/share/gaming-tweak-tool/gtt_games.py:412
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -119,256 +119,327 @@ msgstr "移除：{pkgs}"
 msgid "Turn ananicy-cpp back on"
 msgstr "重新开启 ananicy-cpp"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:32
+#: usr/share/gaming-tweak-tool/gtt_games.py:36
 msgid "Strategy"
 msgstr "策略"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:33
+#: usr/share/gaming-tweak-tool/gtt_games.py:37
 msgid "Racing & sports"
 msgstr "竞速与运动"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:34
+#: usr/share/gaming-tweak-tool/gtt_games.py:38
 msgid "Shooters"
 msgstr "射击"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:35
+#: usr/share/gaming-tweak-tool/gtt_games.py:39
 msgid "Adventure & RPG"
 msgstr "冒险与角色扮演"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:36
+#: usr/share/gaming-tweak-tool/gtt_games.py:40
 msgid "Puzzle & casual"
 msgstr "解谜与休闲"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:37
+#: usr/share/gaming-tweak-tool/gtt_games.py:41
 msgid "Building & simulation"
 msgstr "建造与模拟"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:38
+#: usr/share/gaming-tweak-tool/gtt_games.py:42
 msgid "Retro & emulators"
 msgstr "复古与模拟器"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:39
+#: usr/share/gaming-tweak-tool/gtt_games.py:43
 msgid "Classic game engines"
 msgstr "经典游戏引擎"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:44
+#: usr/share/gaming-tweak-tool/gtt_games.py:48
 msgid "Build an ancient civilization and lead it in real-time battles."
 msgstr "建立一个古代文明，带领它进行即时战斗。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:50
+#: usr/share/gaming-tweak-tool/gtt_games.py:54
 msgid "Command fantasy armies in turn-based tactical battles."
 msgstr "在回合制战术战斗中指挥奇幻军队。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:53
+#: usr/share/gaming-tweak-tool/gtt_games.py:57
 msgid "Lead a team of hedgehogs in turn-based artillery duels."
 msgstr "在回合制炮战中带领一队刺猬。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:60
+#: usr/share/gaming-tweak-tool/gtt_games.py:64
 msgid "Gather resources and command armies in a 3D fantasy realm."
 msgstr "在 3D 奇幻世界中收集资源并指挥军队。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:67
+#: usr/share/gaming-tweak-tool/gtt_games.py:71
 msgid "Play remade classic real-time strategy games."
 msgstr "玩重制的经典即时战略游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:75
+#: usr/share/gaming-tweak-tool/gtt_games.py:80
 msgid "Play an open-source engine for Heroes of Might and Magic III."
 msgstr "用开源引擎玩《魔法门之英雄无敌 III》。"
 
 #: usr/share/gaming-tweak-tool/gtt_games.py:85
+msgid ""
+"Buy Heroes of Might and Magic III Complete on GOG; vcmibuilder copies the "
+"files from its installer."
+msgstr ""
+"在 GOG 购买《魔法门之英雄无敌 III 完整版》；vcmibuilder 会从它的安装程序复制"
+"文件。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:94
 msgid "Build a base and fight in a post-apocalyptic real-time war."
 msgstr "建造基地，在末日后的世界里打一场即时战争。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:92
+#: usr/share/gaming-tweak-tool/gtt_games.py:101
 msgid "Build up a settlement and its economy, in the style of Settlers."
 msgstr "以《工人物语》的风格发展定居点和它的经济。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:100
+#: usr/share/gaming-tweak-tool/gtt_games.py:110
 msgid "Race light cycles and trap your rivals behind your trail."
 msgstr "驾驶光轮摩托，用你的轨迹困住对手。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:102
+#: usr/share/gaming-tweak-tool/gtt_games.py:117
 msgid "Race karts and grab items on colorful tracks."
 msgstr "驾驶卡丁车，在多彩赛道上收集道具。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:109
+#: usr/share/gaming-tweak-tool/gtt_games.py:126
 msgid "Pilot a spaceship in a fast vertical shooter."
 msgstr "在快节奏的纵版射击游戏中驾驶飞船。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:116
+#: usr/share/gaming-tweak-tool/gtt_games.py:133
 msgid "Solve cooperative platform maps with hook and gun."
 msgstr "用钩索和枪解开合作平台地图。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:125
+#: usr/share/gaming-tweak-tool/gtt_games.py:142
 msgid "Fight in fast 2D multiplayer matches with a hook and guns."
 msgstr "用钩索和枪械在快节奏的 2D 多人对战中比拼。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:132
+#: usr/share/gaming-tweak-tool/gtt_games.py:149
 msgid "Play a fast arena shooter with many game modes."
 msgstr "玩一款有多种模式的快节奏竞技场射击游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:141
+#: usr/share/gaming-tweak-tool/gtt_games.py:159
 msgid "Survive in a post-apocalyptic world full of zombies."
 msgstr "在满是僵尸的末日世界中生存。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:145
+#: usr/share/gaming-tweak-tool/gtt_games.py:163
 msgid "Explore deep dungeons in a classic roguelike."
 msgstr "在经典 roguelike 中探索深层地下城。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:147
+#: usr/share/gaming-tweak-tool/gtt_games.py:165
 msgid "Fly a spaceship, trade and fight across a 2D galaxy."
 msgstr "驾驶飞船，在 2D 银河中做贸易和战斗。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:153
+#: usr/share/gaming-tweak-tool/gtt_games.py:171
 msgid "Fight rogue robots in a sci-fi role-playing game."
 msgstr "在科幻角色扮演游戏中对抗失控的机器人。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:156
+#: usr/share/gaming-tweak-tool/gtt_games.py:174
 msgid "Explore space, trade and fight in a 2D space adventure."
 msgstr "在 2D 太空冒险中探索宇宙、做贸易和战斗。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:157
+#: usr/share/gaming-tweak-tool/gtt_games.py:175
 msgid "Descend through a dungeon in the classic text roguelike."
 msgstr "在经典的文字 roguelike 中深入地下城。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:158
+#: usr/share/gaming-tweak-tool/gtt_games.py:176
 msgid "Fly and trade across a full galaxy in a space adventure."
 msgstr "在太空冒险中飞遍整个银河并做贸易。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:164
+#: usr/share/gaming-tweak-tool/gtt_games.py:182
 msgid "Fight through a pixel-art roguelike dungeon."
 msgstr "在像素风 roguelike 地下城中杀出一条路。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:167
+#: usr/share/gaming-tweak-tool/gtt_games.py:185
 msgid "Play trading card games online with friends."
 msgstr "和朋友在线玩集换式卡牌游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:168
+#: usr/share/gaming-tweak-tool/gtt_games.py:191
 msgid "Guide penguins to safety in a Lemmings-like puzzle game."
 msgstr "在类似 Lemmings 的解谜游戏中带企鹅脱险。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:174
+#: usr/share/gaming-tweak-tool/gtt_games.py:199
 msgid "Run through 3D platform levels in a Sonic fan game."
 msgstr "在索尼克同人游戏中跑过 3D 平台关卡。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:182
+#: usr/share/gaming-tweak-tool/gtt_games.py:208
 msgid "Jump and run through 2D levels in a classic platformer."
 msgstr "在经典平台游戏中跑跳穿越 2D 关卡。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:186
+#: usr/share/gaming-tweak-tool/gtt_games.py:212
 msgid "Build and manage a dwarven fortress."
 msgstr "建造并管理一座矮人要塞。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:188
+#: usr/share/gaming-tweak-tool/gtt_games.py:214
 msgid "Plan and grow a city while keeping its economy alive."
 msgstr "规划并发展一座城市，同时让它的经济保持活力。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:190
+#: usr/share/gaming-tweak-tool/gtt_games.py:221
 msgid "Build and explore blocky worlds, with mods and servers."
 msgstr "建造和探索方块世界，支持模组和服务器。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:196
+#: usr/share/gaming-tweak-tool/gtt_games.py:229
 msgid "Build and run a theme park, in an open RollerCoaster Tycoon 2."
 msgstr "在开放版的 RollerCoaster Tycoon 2 中建造并经营主题公园。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:200
+#: usr/share/gaming-tweak-tool/gtt_games.py:231
+msgid ""
+"Buy RollerCoaster Tycoon 2 on GOG or Steam; OpenRCT2 asks for its folder the "
+"first time."
+msgstr ""
+"在 GOG 或 Steam 购买 RollerCoaster Tycoon 2；OpenRCT2 第一次启动时会询问它的"
+"文件夹。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:239
 msgid "Run a transport company with trains, buses, ships and planes."
 msgstr "经营一家拥有火车、巴士、轮船和飞机的运输公司。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:203
+#: usr/share/gaming-tweak-tool/gtt_games.py:248
 msgid "Play Nintendo DS games from your own ROMs."
 msgstr "用你自己的 ROM 玩 Nintendo DS 游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:209
+#: usr/share/gaming-tweak-tool/gtt_games.py:250
+msgid "Make copies of your own Nintendo DS cartridges."
+msgstr "制作你自己的 Nintendo DS 卡带的副本。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:258
 msgid "Play GameCube and Wii games from your own discs."
 msgstr "用你自己的光盘玩 GameCube 和 Wii 游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:212
+#: usr/share/gaming-tweak-tool/gtt_games.py:260
+msgid "Make copies of your own GameCube and Wii discs."
+msgstr "制作你自己的 GameCube 和 Wii 光盘的副本。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:268
 msgid "Run classic DOS games and programs."
 msgstr "运行经典的 DOS 游戏和程序。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:218
+#: usr/share/gaming-tweak-tool/gtt_games.py:270
+#: usr/share/gaming-tweak-tool/gtt_games.py:281
+msgid ""
+"Use DOS games you own, for example from GOG; many old games are free as "
+"shareware."
+msgstr ""
+"使用你拥有的 DOS 游戏，例如来自 GOG 的；许多老游戏作为共享软件是免费的。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:277
 msgid "Run classic DOS games with a modern DOSBox."
 msgstr "用现代 DOSBox 运行经典的 DOS 游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:228
+#: usr/share/gaming-tweak-tool/gtt_games.py:288
 msgid "Play Sega Dreamcast games from your own discs."
 msgstr "用你自己的光盘玩世嘉 Dreamcast 游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:237
+#: usr/share/gaming-tweak-tool/gtt_games.py:291
+msgid "Make copies of your own Dreamcast discs."
+msgstr "制作你自己的 Dreamcast 光盘的副本。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:299
 msgid "Play Nintendo 64 games from your own ROMs."
 msgstr "用你自己的 ROM 玩 Nintendo 64 游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:245
+#: usr/share/gaming-tweak-tool/gtt_games.py:301
+msgid "Make copies of your own Nintendo 64 cartridges."
+msgstr "制作你自己的 Nintendo 64 卡带的副本。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:309
 msgid "Play Nintendo Switch games from your own files."
 msgstr "用你自己的文件玩 Nintendo Switch 游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:254
+#: usr/share/gaming-tweak-tool/gtt_games.py:312
+msgid ""
+"Make copies of your own Switch games, with the keys and firmware from your "
+"own console."
+msgstr "制作你自己的 Switch 游戏的副本，以及你自己主机的密钥和固件。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:320
 msgid "Play classic point-and-click adventures with your game files."
 msgstr "用你自己的游戏文件玩经典的点击式冒险游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:263
+#: usr/share/gaming-tweak-tool/gtt_games.py:323
+msgid ""
+"Use adventure games you own, or the free ones, like Beneath a Steel Sky, "
+"from scummvm.org/games."
+msgstr ""
+"使用你拥有的冒险游戏，或 scummvm.org/games 上的免费游戏，例如 Beneath a "
+"Steel Sky。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:333
 msgid "Play Doom and its mods with a modern engine."
 msgstr "用现代引擎玩 Doom 及其模组。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:272
+#: usr/share/gaming-tweak-tool/gtt_games.py:336
+msgid ""
+"Use Doom from Steam or GOG, or the free Freedoom game files from "
+"freedoom.github.io."
+msgstr ""
+"使用 Steam 或 GOG 上的 Doom，或 freedoom.github.io 上免费的 Freedoom 文件。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:344
 msgid "Play The Elder Scrolls III: Morrowind on an open engine."
 msgstr "在开放引擎上玩《上古卷轴 III：晨风》。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:337
+#: usr/share/gaming-tweak-tool/gtt_games.py:347
+msgid ""
+"Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds "
+"the game folder."
+msgstr "在 GOG 或 Steam 购买并安装《晨风》；OpenMW 启动器会找到游戏文件夹。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:417
 msgid "Turn on the chaotic-aur repository"
 msgstr "启用 chaotic-aur 软件仓库"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:41
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:42
 msgid "All games"
 msgstr "全部游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:56
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
 msgstr ""
 "这些游戏是我们从 Arch 软件仓库和 chaotic-aur 中挑选的。更多游戏只需一次搜索。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:60
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:61
 msgid "More games in pamac"
 msgstr "在 pamac 中查找更多游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
-msgid "Needs files from the original game"
-msgstr "需要原版游戏的文件"
-
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:121
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:129
 msgid "Play"
 msgstr "开始游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:122
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
 msgid "Remove"
 msgstr "移除"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:124
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:132
 msgid "Install"
 msgstr "安装"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:126
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:134
 msgid "In the chaotic-aur repository"
 msgstr "在 chaotic-aur 软件仓库中"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:127
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:135
 msgid "Turn on chaotic-aur"
 msgstr "启用 chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:131
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:139
 msgid "In the AUR"
 msgstr "在 AUR 中"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:133
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:141
 msgid "Open in pamac"
 msgstr "在 pamac 中打开"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:135
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:143
 msgid "Install pamac or another AUR helper to build it."
 msgstr "安装 pamac 或其他 AUR 助手来构建它。"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:152
+msgid "Needs files from the original game"
+msgstr "需要原版游戏的文件"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:156
+msgid "Where to get them?"
+msgstr "在哪里获取？"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:23
 #: usr/share/gaming-tweak-tool/gtt_gui.py:24
@@ -509,7 +580,7 @@ msgid "Not installed"
 msgstr "未安装"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:115
-#: usr/share/gaming-tweak-tool/gtt_shell.py:30
+#: usr/share/gaming-tweak-tool/gtt_shell.py:31
 msgid "Steam"
 msgstr "Steam"
 
@@ -673,187 +744,195 @@ msgstr "支持 Kiro 的开发"
 msgid "Quit"
 msgstr "退出"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:32
+#: usr/share/gaming-tweak-tool/gtt_premium.py:41
 msgid "Premium"
 msgstr "Premium"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:37
+#: usr/share/gaming-tweak-tool/gtt_premium.py:46
 #, python-brace-format
 msgid "A picture of {app}. Click to get it on Ko-fi."
 msgstr "{app} 的截图。点击即可在 Ko-fi 获取。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:44
+#: usr/share/gaming-tweak-tool/gtt_premium.py:64
+msgid "Previous picture"
+msgstr "上一张图片"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:75
+msgid "Next picture"
+msgstr "下一张图片"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:121
 #, python-brace-format
 msgid "This page in {app}:"
 msgstr "{app} 中的此页面："
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:64
+#: usr/share/gaming-tweak-tool/gtt_premium.py:141
 #, python-brace-format
 msgid "This page works in {app}."
 msgstr "此页面在 {app} 中可用。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:65
+#: usr/share/gaming-tweak-tool/gtt_premium.py:142
 msgid "This free tool only shows what it adds."
 msgstr "这个免费工具只展示它增加的功能。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:67
+#: usr/share/gaming-tweak-tool/gtt_premium.py:144
 msgid "Get Premium on Ko-fi"
 msgstr "在Ko-fi获取Premium"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:77
+#: usr/share/gaming-tweak-tool/gtt_premium.py:154
 msgid ""
 "Lutris, Heroic, Bottles and ProtonPlus, each with its own Install button."
 msgstr "Lutris、Heroic、Bottles 和 ProtonPlus，各有自己的安装按钮。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:78
+#: usr/share/gaming-tweak-tool/gtt_premium.py:155
 msgid ""
 "MangoHud, gamescope and GOverlay, plus the Proton-GE and Proton CachyOS "
 "builds."
 msgstr ""
 "MangoHud、gamescope 和 GOverlay，以及 Proton-GE 和 Proton CachyOS 版本。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:79
+#: usr/share/gaming-tweak-tool/gtt_premium.py:156
 msgid ""
 "Drivers for Xbox controllers and rules that let games see many more "
 "controllers."
 msgstr "Xbox 手柄驱动，以及让游戏识别更多手柄的规则。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:80
+#: usr/share/gaming-tweak-tool/gtt_premium.py:157
 msgid "Remove anything again with one click."
 msgstr "任何内容都能一键移除。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:83
+#: usr/share/gaming-tweak-tool/gtt_premium.py:160
 msgid "Pick a Steam game and tick GameMode, MangoHud, gamescope or prime-run."
 msgstr "选择一款 Steam 游戏，勾选 GameMode、MangoHud、gamescope 或 prime-run。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:84
+#: usr/share/gaming-tweak-tool/gtt_premium.py:161
 msgid "The app writes the Launch options line for you: copy it into Steam."
 msgstr "应用会为你写好启动选项这一行：把它复制到 Steam。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:85
+#: usr/share/gaming-tweak-tool/gtt_premium.py:162
 msgid "Your choices are kept for each game."
 msgstr "你的选择会按游戏分别保存。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:88
+#: usr/share/gaming-tweak-tool/gtt_premium.py:165
 msgid ""
 "Off, Minimal or Full: one click changes what MangoHud shows over your games."
 msgstr "关闭、精简或完整：一键切换 MangoHud 在游戏上显示的内容。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:89
+#: usr/share/gaming-tweak-tool/gtt_premium.py:166
 msgid "Your own MangoHud file is saved first, and Revert brings it back."
 msgstr "你自己的 MangoHud 文件会先备份，“还原”可恢复它。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:92
+#: usr/share/gaming-tweak-tool/gtt_premium.py:169
 msgid ""
 "Every controller your system finds, with its buttons and sticks shown live."
 msgstr "系统找到的每个手柄，按键和摇杆实时显示。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:93
+#: usr/share/gaming-tweak-tool/gtt_premium.py:170
 msgid "Plug a controller in or pair it over Bluetooth: it shows up by itself."
 msgstr "插入手柄或通过蓝牙配对：它会自动出现。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:96
+#: usr/share/gaming-tweak-tool/gtt_premium.py:173
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr "关闭会拖慢部分游戏的 split-lock 减速，可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:97
+#: usr/share/gaming-tweak-tool/gtt_premium.py:174
 msgid "A bigger shader cache for fewer stutters."
 msgstr "更大的着色器缓存，减少卡顿。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:98
+#: usr/share/gaming-tweak-tool/gtt_premium.py:175
 msgid "Switch the power profile between Balanced and Performance."
 msgstr "在“平衡”和“性能”之间切换电源模式。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:101
+#: usr/share/gaming-tweak-tool/gtt_premium.py:178
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "一键从 Steam 库启动基准测试游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:102
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
 msgstr "保存带日期和备注的成绩，并与我们自己测试电脑的成绩对照。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:105
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr "应用和 Steam 的版本、显卡和驱动一目了然。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:106
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "每项设置的存放位置，并附有打开其文件夹的按钮。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:30
+#: usr/share/gaming-tweak-tool/gtt_shell.py:31
 msgid "Get Steam working: 32-bit repository, matching drivers, GameMode."
 msgstr "让 Steam 正常运行：32 位软件源、匹配的驱动、GameMode。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:32
+#: usr/share/gaming-tweak-tool/gtt_shell.py:33
 msgid "Games"
 msgstr "游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:32
+#: usr/share/gaming-tweak-tool/gtt_shell.py:33
 msgid "Native Linux games, ready to install and play."
 msgstr "原生 Linux 游戏，可直接安装和游玩。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:35
+#: usr/share/gaming-tweak-tool/gtt_shell.py:36
 msgid "Install or remove the launchers and tools gamers use."
 msgstr "安装或移除玩家常用的启动器和工具。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:35
+#: usr/share/gaming-tweak-tool/gtt_shell.py:36
 msgid "Launchers & tools"
 msgstr "启动器和工具"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:38
+#: usr/share/gaming-tweak-tool/gtt_shell.py:41
 msgid "Build the Launch options line for one of your Steam games."
 msgstr "为你的某个 Steam 游戏生成启动选项。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:38
+#: usr/share/gaming-tweak-tool/gtt_shell.py:41
 msgid "Launch options"
 msgstr "启动选项"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:40
+#: usr/share/gaming-tweak-tool/gtt_shell.py:43
 msgid "MangoHud"
 msgstr "MangoHud"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:40
+#: usr/share/gaming-tweak-tool/gtt_shell.py:43
 msgid "Pick how much MangoHud shows over your games."
 msgstr "选择MangoHud在游戏上显示多少内容。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:42
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "Controllers"
 msgstr "手柄"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:42
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid ""
 "See which controllers this system finds and test their buttons and sticks."
 msgstr "查看此系统找到了哪些手柄，并测试它们的按键和摇杆。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:45
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "让游戏更流畅的可选调整,每项都可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:45
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
 msgid "Tweaks"
 msgstr "调整"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Benchmarks"
 msgstr "基准测试"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "从Steam游戏库运行基准测试游戏,并保存你的成绩。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:50
+#: usr/share/gaming-tweak-tool/gtt_shell.py:53
 msgid "Status"
 msgstr "状态"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:50
+#: usr/share/gaming-tweak-tool/gtt_shell.py:53
 msgid "What is installed, and where this app keeps its settings."
 msgstr "已安装的内容，以及此应用保存设置的位置。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:90
+#: usr/share/gaming-tweak-tool/gtt_shell.py:93
 msgid "Search"
 msgstr "搜索"
 

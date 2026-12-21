@@ -25,6 +25,10 @@ class Game:
     needs_files: bool = False
     source: str = ""
     command: str = ""
+    # Where to get those files, shown from the badge's "Where to get them?" button
+    files_hint: str = ""
+    # Extra English search words (the sidebar search finds cards by name, description, package and these)
+    keywords: str = ""
 
 
 # (category key, heading) in page order
@@ -66,6 +70,7 @@ GAMES = (
         "strategy",
         N_("Play remade classic real-time strategy games."),
         command="openra-ra",
+        keywords="command conquer red alert dune",
     ),
     Game(
         "vcmi",
@@ -76,6 +81,10 @@ GAMES = (
         needs_files=True,
         source=CHAOTIC,
         command="vcmilauncher",
+        files_hint=N_(
+            "Buy Heroes of Might and Magic III Complete on GOG; vcmibuilder copies the files from its installer."
+        ),
+        keywords="heroes might magic",
     ),
     Game(
         "warzone2100",
@@ -90,6 +99,7 @@ GAMES = (
         "widelands",
         "strategy",
         N_("Build up a settlement and its economy, in the style of Settlers."),
+        keywords="settlers",
     ),
     # ── Racing & sports ──
     Game(
@@ -99,7 +109,14 @@ GAMES = (
         "racing",
         N_("Race light cycles and trap your rivals behind your trail."),
     ),
-    Game("supertuxkart", "SuperTuxKart", "supertuxkart", "racing", N_("Race karts and grab items on colorful tracks.")),
+    Game(
+        "supertuxkart",
+        "SuperTuxKart",
+        "supertuxkart",
+        "racing",
+        N_("Race karts and grab items on colorful tracks."),
+        keywords="mario kart",
+    ),
     # ── Shooters ──
     Game(
         "chromiumbsu",
@@ -131,6 +148,7 @@ GAMES = (
         "shooters",
         N_("Play a fast arena shooter with many game modes."),
         command="xonotic-glx",
+        keywords="quake",
     ),
     # ── Adventure & RPG ──
     Game(
@@ -165,7 +183,14 @@ GAMES = (
     ),
     # ── Puzzle & casual ──
     Game("cockatrice", "Cockatrice", "cockatrice", "puzzle", N_("Play trading card games online with friends.")),
-    Game("pingus", "Pingus", "pingus", "puzzle", N_("Guide penguins to safety in a Lemmings-like puzzle game.")),
+    Game(
+        "pingus",
+        "Pingus",
+        "pingus",
+        "puzzle",
+        N_("Guide penguins to safety in a Lemmings-like puzzle game."),
+        keywords="lemmings",
+    ),
     Game(
         "srb2",
         "Sonic Robo Blast 2",
@@ -173,6 +198,7 @@ GAMES = (
         "puzzle",
         N_("Run through 3D platform levels in a Sonic fan game."),
         source=CHAOTIC,
+        keywords="sonic",
     ),
     Game(
         "supertux",
@@ -187,7 +213,14 @@ GAMES = (
     Game(
         "lincityng", "Lincity-NG", "lincity-ng", "building", N_("Plan and grow a city while keeping its economy alive.")
     ),
-    Game("luanti", "Luanti", "luanti", "building", N_("Build and explore blocky worlds, with mods and servers.")),
+    Game(
+        "luanti",
+        "Luanti",
+        "luanti",
+        "building",
+        N_("Build and explore blocky worlds, with mods and servers."),
+        keywords="minecraft voxel blocks minetest",
+    ),
     Game(
         "openrct2",
         "OpenRCT2",
@@ -195,12 +228,28 @@ GAMES = (
         "building",
         N_("Build and run a theme park, in an open RollerCoaster Tycoon 2."),
         needs_files=True,
+        files_hint=N_("Buy RollerCoaster Tycoon 2 on GOG or Steam; OpenRCT2 asks for its folder the first time."),
+        keywords="rollercoaster tycoon",
     ),
     Game(
-        "openttd", "OpenTTD", "openttd", "building", N_("Run a transport company with trains, buses, ships and planes.")
+        "openttd",
+        "OpenTTD",
+        "openttd",
+        "building",
+        N_("Run a transport company with trains, buses, ships and planes."),
+        keywords="transport tycoon",
     ),
     # ── Retro & emulators ──
-    Game("desmume", "DeSmuME", "desmume", "retro", N_("Play Nintendo DS games from your own ROMs."), needs_files=True),
+    Game(
+        "desmume",
+        "DeSmuME",
+        "desmume",
+        "retro",
+        N_("Play Nintendo DS games from your own ROMs."),
+        needs_files=True,
+        files_hint=N_("Make copies of your own Nintendo DS cartridges."),
+        keywords="nintendo ds",
+    ),
     Game(
         "dolphin",
         "Dolphin",
@@ -208,8 +257,18 @@ GAMES = (
         "retro",
         N_("Play GameCube and Wii games from your own discs."),
         needs_files=True,
+        files_hint=N_("Make copies of your own GameCube and Wii discs."),
+        keywords="gamecube wii nintendo",
     ),
-    Game("dosbox", "DOSBox", "dosbox", "retro", N_("Run classic DOS games and programs."), needs_files=True),
+    Game(
+        "dosbox",
+        "DOSBox",
+        "dosbox",
+        "retro",
+        N_("Run classic DOS games and programs."),
+        needs_files=True,
+        files_hint=N_("Use DOS games you own, for example from GOG; many old games are free as shareware."),
+    ),
     Game(
         "dosboxstaging",
         "DOSBox Staging",
@@ -219,6 +278,7 @@ GAMES = (
         needs_files=True,
         source=CHAOTIC,
         command="dosbox",
+        files_hint=N_("Use DOS games you own, for example from GOG; many old games are free as shareware."),
     ),
     Game(
         "flycast",
@@ -228,6 +288,8 @@ GAMES = (
         N_("Play Sega Dreamcast games from your own discs."),
         needs_files=True,
         source=CHAOTIC,
+        files_hint=N_("Make copies of your own Dreamcast discs."),
+        keywords="dreamcast sega",
     ),
     Game(
         "mupen64plus",
@@ -236,6 +298,8 @@ GAMES = (
         "retro",
         N_("Play Nintendo 64 games from your own ROMs."),
         needs_files=True,
+        files_hint=N_("Make copies of your own Nintendo 64 cartridges."),
+        keywords="nintendo n64",
     ),
     Game(
         "ryujinx",
@@ -245,6 +309,8 @@ GAMES = (
         N_("Play Nintendo Switch games from your own files."),
         needs_files=True,
         source=CHAOTIC,
+        files_hint=N_("Make copies of your own Switch games, with the keys and firmware from your own console."),
+        keywords="switch nintendo",
     ),
     Game(
         "scummvm",
@@ -253,6 +319,10 @@ GAMES = (
         "retro",
         N_("Play classic point-and-click adventures with your game files."),
         needs_files=True,
+        files_hint=N_(
+            "Use adventure games you own, or the free ones, like Beneath a Steel Sky, from scummvm.org/games."
+        ),
+        keywords="monkey island lucasarts adventure",
     ),
     # ── Classic game engines ──
     Game(
@@ -263,6 +333,8 @@ GAMES = (
         N_("Play Doom and its mods with a modern engine."),
         needs_files=True,
         source=CHAOTIC,
+        files_hint=N_("Use Doom from Steam or GOG, or the free Freedoom game files from freedoom.github.io."),
+        keywords="doom",
     ),
     Game(
         "openmw",
@@ -272,6 +344,8 @@ GAMES = (
         N_("Play The Elder Scrolls III: Morrowind on an open engine."),
         needs_files=True,
         command="openmw-launcher",
+        files_hint=N_("Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds the game folder."),
+        keywords="morrowind elder scrolls",
     ),
 )
 
@@ -323,8 +397,14 @@ def game_state(game, installed, in_repo, chaotic):
 
 def install_plan(game):
     """One helper call that installs the game (the helper updates the system first, as Arch requires)."""
-    return Plan([Step(_("Update the whole system, then install: {pkgs}").format(pkgs=game.package),
-                      _helper("install", game.package))])
+    return Plan(
+        [
+            Step(
+                _("Update the whole system, then install: {pkgs}").format(pkgs=game.package),
+                _helper("install", game.package),
+            )
+        ]
+    )
 
 
 def remove_plan(game):
@@ -351,3 +431,23 @@ def open_pamac(search=None, package=None):
     """Open pamac on a search or on one package."""
     arg = f"--details={package}" if package else f"--search={search}"
     subprocess.Popen(["pamac-manager", arg], start_new_session=True)
+
+
+def search_text(game):
+    """Everything the search looks in for one game, lower case: English and translated."""
+    parts = [
+        game.title,
+        game.package,
+        game.key,
+        game.description,
+        _(game.description),
+        game.keywords,
+        game.category,
+        *(_(h) for k, h in CATEGORIES if k == game.category),
+    ]
+    return " ".join(parts).lower()
+
+
+def all_search_words():
+    """Every game's search text, for the sidebar row of the Games page."""
+    return " ".join(search_text(game) for game in GAMES)

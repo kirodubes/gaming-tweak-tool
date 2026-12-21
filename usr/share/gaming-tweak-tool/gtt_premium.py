@@ -17,11 +17,20 @@ PREMIUM_URL = "https://ko-fi.com/s/e7acaa7bfb"
 PREMIUM_PICTURES = Path(__file__).resolve().parent / "previews" / "premium"
 
 
-def premium_picture(name):
-    """The screenshot of Premium's page name (a click opens Ko-fi), or None when there is none."""
-    path = PREMIUM_PICTURES / f"{name}.png"
-    if not path.is_file():
-        return None
+SLIDE_SECONDS = 5
+
+
+def picture_files(name):
+    """Premium's pictures of one page: name.png, or a series name-1.png, name-2.png, ... in order."""
+    single = PREMIUM_PICTURES / f"{name}.png"
+    if single.is_file():
+        return [single]
+    series = [p for p in PREMIUM_PICTURES.glob(f"{name}-*.png") if p.stem.rsplit("-", 1)[1].isdigit()]
+    return sorted(series, key=lambda p: int(p.stem.rsplit("-", 1)[1]))
+
+
+def _picture(path):
+    """One screenshot at 1:1 with the Premium badge; a click opens Ko-fi."""
     texture = Gdk.Texture.new_from_filename(str(path))
     picture = Gtk.Picture.new_for_paintable(texture)
     # 1:1, never stretched: GTK scales a picture up to the room it gets, which blurs it
@@ -38,8 +47,76 @@ def premium_picture(name):
     click = Gtk.GestureClick()
     click.connect("released", lambda *_args: gtt_header._open_url(overlay, PREMIUM_URL))
     overlay.add_controller(click)
+    return overlay
+
+
+class PictureSlider(Gtk.Box):
+    """Several screenshots of one long Premium page: they slide on by themselves, with arrows and dots."""
+
+    def __init__(self, paths):
+        super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=6)
+        self._stack = Gtk.Stack(transition_type=Gtk.StackTransitionType.SLIDE_LEFT_RIGHT, transition_duration=400)
+        for n, path in enumerate(paths):
+            self._stack.add_named(_picture(path), str(n))
+        self._count, self._index = len(paths), 0
+        self.append(self._stack)
+        bar = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8, halign=Gtk.Align.CENTER)
+        back = Gtk.Button(label="\u2039", tooltip_text=_("Previous picture"))
+        back.connect("clicked", lambda _w: self._go(self._index - 1))
+        bar.append(back)
+        self._dots = []
+        for n in range(self._count):
+            dot = Gtk.Button(label="\u25cf")
+            dot.add_css_class("flat")
+            dot.add_css_class("gtt-slider-dot")
+            dot.connect("clicked", lambda _w, i=n: self._go(i))
+            self._dots.append(dot)
+            bar.append(dot)
+        forward = Gtk.Button(label="\u203a", tooltip_text=_("Next picture"))
+        forward.connect("clicked", lambda _w: self._go(self._index + 1))
+        bar.append(forward)
+        self.append(bar)
+        self._go(0)
+        # a click on an arrow or dot restarts the count, so the picture someone picked stays a while
+        self._timer = None
+        self.connect("map", lambda _w: self._start_timer())
+        self.connect("unmap", lambda _w: self._stop_timer())
+
+    def _go(self, index):
+        self._index = index % self._count
+        self._stack.set_visible_child_name(str(self._index))
+        for n, dot in enumerate(self._dots):
+            if n == self._index:
+                dot.add_css_class("gtt-slider-dot-on")
+            else:
+                dot.remove_css_class("gtt-slider-dot-on")
+        if getattr(self, "_timer", None):
+            self._start_timer()
+
+    def _start_timer(self):
+        self._stop_timer()
+        self._timer = GLib.timeout_add_seconds(SLIDE_SECONDS, self._next)
+
+    def _stop_timer(self):
+        if self._timer:
+            GLib.source_remove(self._timer)
+            self._timer = None
+
+    def _next(self):
+        self._timer = None
+        self._go(self._index + 1)
+        self._start_timer()
+        return False
+
+
+def premium_picture(name):
+    """The screenshot(s) of Premium's page name, framed with a caption (a slider for a series), or None."""
+    paths = picture_files(name)
+    if not paths:
+        return None
+    shown = _picture(paths[0]) if len(paths) == 1 else PictureSlider(paths)
     # a frame and a caption: without them the picture's own sidebar looks like part of this window
-    frame = Gtk.Frame(child=overlay, halign=Gtk.Align.START, valign=Gtk.Align.START, hexpand=False, vexpand=False)
+    frame = Gtk.Frame(child=shown, halign=Gtk.Align.START, valign=Gtk.Align.START, hexpand=False, vexpand=False)
     box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
     caption = Gtk.Label(label=_("This page in {app}:").format(app=PREMIUM_NAME), xalign=0)
     caption.add_css_class("dim-label")

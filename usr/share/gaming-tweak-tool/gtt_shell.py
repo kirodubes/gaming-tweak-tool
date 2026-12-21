@@ -8,6 +8,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk
 
+import gtt_games
 import gtt_games_page
 import gtt_gui
 import gtt_header
@@ -30,10 +31,12 @@ def _pages():
         ("steam", _("Steam"), _("Get Steam working: 32-bit repository, matching drivers, GameMode."),
          "steam multilib lib32 gamemode driver nvidia amd intel", lambda: gtt_gui.SteamPage()),
         ("games", _("Games"), _("Native Linux games, ready to install and play."),
-         "games play install strategy racing shooter rpg puzzle emulator retro supertuxkart 0ad xonotic openttd luanti",
+         "games play install strategy racing shooter rpg puzzle emulator retro " + gtt_games.all_search_words(),
          lambda: gtt_games_page.GamesPage()),
         ("tools", _("Launchers & tools"), _("Install or remove the launchers and tools gamers use."),
-         "lutris heroic bottles protonplus proton mangohud gamescope goverlay install remove epic gog premium",
+         "lutris heroic bottles minigalaxy itch prism launcher minecraft discord protonplus protonup proton "
+         "mangohud gamescope goverlay lact retroarch ppsspp moonlight chiaki playstation controllers xbox install "
+         "remove epic gog premium",
          premium("tools")),
         ("launch", _("Launch options"), _("Build the Launch options line for one of your Steam games."),
          "gamemoderun mangohud prime-run gamescope steam game command fps nvidia laptop premium", premium("launch")),
@@ -103,8 +106,12 @@ def build(window):
     def show(page_id):
         # Pages are built when first opened: the Launch and Status pages read the system
         if page_id not in built:
-            built[page_id] = True
-            stack.add_named(page_frame(titles[page_id], subtitles[page_id], makers[page_id]()), page_id)
+            content = makers[page_id]()
+            built[page_id] = content
+            stack.add_named(page_frame(titles[page_id], subtitles[page_id], content), page_id)
+            # a page opened during a search starts filtered too
+            if hasattr(content, "filter_cards"):
+                content.filter_cards(search.get_text())
         stack.set_visible_child_name(page_id)
 
     titles, subtitles, makers, rows = {}, {}, {}, []
@@ -122,7 +129,14 @@ def build(window):
         haystack[row] = f"{title} {subtitle} {words}".lower()
 
     listbox.set_filter_func(lambda row: search.get_text().strip().lower() in haystack[row])
-    search.connect("search-changed", lambda _entry: _on_search(listbox, search, rows, haystack))
+    def on_search_changed(_entry):
+        _on_search(listbox, search, rows, haystack)
+        # the search also filters the cards of the Games and Launchers & tools pages
+        for content in built.values():
+            if hasattr(content, "filter_cards"):
+                content.filter_cards(search.get_text())
+
+    search.connect("search-changed", on_search_changed)
     listbox.connect("row-selected", lambda _box, row: show(row.page_id) if row else None)
 
     controller = Gtk.ShortcutController()
