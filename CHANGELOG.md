@@ -2,14 +2,26 @@
 
 ## 2026.12.21
 
-### Premium preview lists the Controllers page
+### Same layout as Premium: sidebar, greyed Premium pages with pictures
 
-- **What changed:** the greyed Premium list on the Steam page names Premium's new Controllers page (see which
-  controllers the system finds and test their buttons and sticks live).
-- **Technical details:** one more (title, text) pair in the preview tuple; the 13 catalogs got the two strings
-  through `msgmerge --compendium` (the title reuses Premium's translation). Text only, no new code.
-- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_gui.py`, `po/*.po`, `po/gaming-tweak-tool.pot`,
-  `usr/share/locale/*/LC_MESSAGES/gaming-tweak-tool.mo`, `CHANGELOG.md`
+- **What changed:** the free app now has Premium's layout: a search field and sidebar on the left, the Steam page
+  first (the only working page), then every Premium page (Launchers & tools, Launch options, MangoHud, Controllers,
+  Tweaks, Benchmarks, Status) greyed out with bullet points, a sharp screenshot of that Premium page and a "Get
+  Premium on Ko-fi" button. Clicking the picture also opens Ko-fi. This replaces the small greyed Premium list at the
+  bottom of the Steam page. Asked by Erik 2026-12-21, same pattern as the free X11 tool kiro-twm-tweak-tool.
+- **Technical details:** new `gtt_shell.py` is a copy of Premium's window shell (search, 190 px sidebar, lazy page
+  stack, Ctrl+F, `page_frame`); new `gtt_premium.py` holds `PremiumFeaturePage` and `premium_picture`, reused from
+  kiro-twm-tweak-tool's `gui.py` (picture at 1:1 with `ContentFit.SCALE_DOWN` and a pinned size so it never blurs,
+  frame, caption, badge, click to Ko-fi). `gtt_gui.py` is now identical to Premium's copy (`StatusPage` renamed
+  `SteamPage`, old `_premium_preview` and `build()` removed), which keeps the hand-copy between the two apps simple.
+  Pictures are 800x515 PNGs (1:1, PNG not JPEG, window title bar left out) in `usr/share/gaming-tweak-tool/previews/premium/<page id>.png`, made by Premium's private
+  screenshot script on a virtual display with staged data; pictures only, no Premium code. Default window width
+  840 -> 1100 so an 800 px picture fits next to the sidebar (at 1040 it was cut off at the right). `--page <id>` opens the window on a page. 22 new strings
+  translated in 13 languages; page titles and subtitles taken from Premium's catalogs with `msgmerge --compendium`.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_shell.py` (new), `usr/share/gaming-tweak-tool/gtt_premium.py`
+  (new), `usr/share/gaming-tweak-tool/gtt_gui.py`, `usr/share/gaming-tweak-tool/gaming-tweak-tool.py`,
+  `usr/share/gaming-tweak-tool/gtt.css`, `usr/share/gaming-tweak-tool/previews/premium/*.png` (new), `CLAUDE.md`,
+  `po/*.po`, `po/gaming-tweak-tool.pot`, `usr/share/locale/*/LC_MESSAGES/gaming-tweak-tool.mo`, `CHANGELOG.md`
 
 ## 2026.12.20
 

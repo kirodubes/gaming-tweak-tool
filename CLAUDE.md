@@ -15,6 +15,12 @@ Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arc
 - A 32-bit driver is suggested only when its x86_64 driver is installed **and** a matching GPU vendor is present (`NEEDS_VENDOR`).
 - GameMode and ananicy-cpp never run together: GTT turns ananicy-cpp off with GameMode (state `ananicy`) and back on only when it turned it off.
 - Modules are prefixed `gtt_`.
+- **Same layout as Premium, every Premium page greyed with a picture** (Erik, 2026-12-21, like kiro-twm-tweak-tool):
+  `gtt_shell.py` is Premium's shell (sidebar in Premium's order); Steam is the only working page, every other Premium
+  page is a `gtt_premium.PremiumFeaturePage` (bullet points, a 1:1 screenshot `previews/premium/<page id>.png` that
+  links to Ko-fi, the Ko-fi button). A new Premium page adds its entry in `gtt_shell._pages`, its points in
+  `gtt_premium.feature_points` and its picture (Premium's `tests/premium-shots.sh --only <id>`) in the same change.
+  Pictures and words only, never Premium code. `gtt_gui.py` stays identical to Premium's copy.
 - The top row (title, Steam version, language, ♥ Support, Quit) in `gtt_header.py` is the shared tweak-tool pattern, copied from fish-tweak-tool: keep it in step with the other tools.
 
 ## Translations

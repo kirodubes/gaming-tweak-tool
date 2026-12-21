@@ -21,3 +21,11 @@ label.info-label {
 .gtt-missing { color: #e5a50a; }
 .gtt-row { padding: 6px 0; }
 .gtt-mark { font-weight: bold; font-size: 1.2em; min-width: 1.2em; }
+.gtt-page-title { font-size: 1.3em; font-weight: bold; }
+.premium-badge {
+    background-color: #e0567a;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 10px;
+}

@@ -29,14 +29,15 @@ import gi  # noqa: E402
 gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk  # noqa: E402
 
-DEFAULT_WIDTH = 840
+# sidebar + an 800 px picture of a Premium page + margins
+DEFAULT_WIDTH = 1100
 DEFAULT_HEIGHT = 900
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE_DIR)
 
 import gtt_config  # noqa: E402
-import gtt_gui as gui_module  # noqa: E402
+import gtt_shell  # noqa: E402
 import log  # noqa: E402
 
 
@@ -69,7 +70,7 @@ class Main(Gtk.ApplicationWindow):
         self.connect("close-request", self._on_close)
         self._load_css()
         self._build_headerbar()
-        gui_module.build(self)
+        gtt_shell.build(self)
         log.log_timing("GUI built")
 
     def _build_headerbar(self):
@@ -99,6 +100,8 @@ def main():
         log.DEBUG = True
     if "--dev" in sys.argv:
         log.DEV = True
+    if "--page" in sys.argv[:-1]:
+        gtt_shell.START_PAGE = sys.argv[sys.argv.index("--page") + 1]
     log.log_section("Gaming Tweak Tool")
     app = GamingTweakApp()
     app.run(None)
