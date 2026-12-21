@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 19:18+0100\n"
+"POT-Creation-Date: 2026-12-21 05:45+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -235,82 +235,94 @@ msgid "Three presets for the on-screen display, with Revert."
 msgstr "Três predefinições para a exibição na tela, com Reverter."
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid "Controllers"
+msgstr "Controles"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+msgid ""
+"See which controllers your system finds and test their buttons and sticks "
+"live."
+msgstr ""
+"Veja quais controles seu sistema encontra e teste os botões e analógicos ao "
+"vivo."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
 msgid "Split-lock, shader cache and the power profile."
 msgstr "Split-lock, cache de shaders e o perfil de energia."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:138
+#: usr/share/gaming-tweak-tool/gtt_gui.py:139
 msgid "Tweaks & performance mode"
 msgstr "Ajustes e modo de desempenho"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+#: usr/share/gaming-tweak-tool/gtt_gui.py:140
 msgid "Benchmarks"
 msgstr "Benchmarks"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+#: usr/share/gaming-tweak-tool/gtt_gui.py:140
 msgid "Run a benchmark game and keep your scores."
 msgstr "Execute um jogo de benchmark e guarde suas pontuações."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:146
+#: usr/share/gaming-tweak-tool/gtt_gui.py:147
 msgid "Get Premium on Ko-fi"
 msgstr "Obter o Premium no Ko-fi"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:167
+#: usr/share/gaming-tweak-tool/gtt_gui.py:168
 msgid "Set up Steam"
 msgstr "Configurar o Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:170
+#: usr/share/gaming-tweak-tool/gtt_gui.py:171
 msgid "Remove Steam"
 msgstr "Remover o Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:172
+#: usr/share/gaming-tweak-tool/gtt_gui.py:173
 msgid "Launch Steam"
 msgstr "Iniciar o Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:174
+#: usr/share/gaming-tweak-tool/gtt_gui.py:175
 msgid "Check again"
 msgstr "Verificar de novo"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:180
+#: usr/share/gaming-tweak-tool/gtt_gui.py:181
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "“Configurar o Steam” primeiro atualiza todo o seu sistema, como o Arch Linux "
 "exige."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:194
+#: usr/share/gaming-tweak-tool/gtt_gui.py:195
 msgid "Set up GameMode"
 msgstr "Configurar o GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:198
+#: usr/share/gaming-tweak-tool/gtt_gui.py:199
 msgid "Remove GameMode"
 msgstr "Remover o GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:215
+#: usr/share/gaming-tweak-tool/gtt_gui.py:216
 msgid "Details"
 msgstr "Detalhes"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:216
-#: usr/share/gaming-tweak-tool/gtt_gui.py:320
+#: usr/share/gaming-tweak-tool/gtt_gui.py:217
+#: usr/share/gaming-tweak-tool/gtt_gui.py:321
 msgid "Hide"
 msgstr "Ocultar"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:233
+#: usr/share/gaming-tweak-tool/gtt_gui.py:234
 msgid "Checking…"
 msgstr "Verificando…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:255
+#: usr/share/gaming-tweak-tool/gtt_gui.py:256
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+#: usr/share/gaming-tweak-tool/gtt_gui.py:259
 msgid "Not ready for Steam yet"
 msgstr "Ainda não está pronto para o Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:258
+#: usr/share/gaming-tweak-tool/gtt_gui.py:259
 msgid "Ready for Steam"
 msgstr "Pronto para o Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:276
+#: usr/share/gaming-tweak-tool/gtt_gui.py:277
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
@@ -318,15 +330,15 @@ msgstr ""
 "O Steam está iniciando. Tenha paciência: a primeira inicialização baixa a "
 "própria atualização do Steam, o que pode levar alguns minutos."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:287
+#: usr/share/gaming-tweak-tool/gtt_gui.py:288
 msgid "Steam is running."
 msgstr "O Steam está rodando."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:291
+#: usr/share/gaming-tweak-tool/gtt_gui.py:292
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "O Steam está se atualizando e se preparando. Tenha paciência…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:294
+#: usr/share/gaming-tweak-tool/gtt_gui.py:295
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -334,7 +346,7 @@ msgstr ""
 "O Steam não mostrou sua janela após 10 minutos. Verifique sua conexão com a "
 "internet ou inicie o Steam em um terminal para ver o que ele diz."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:310
+#: usr/share/gaming-tweak-tool/gtt_gui.py:311
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -343,28 +355,28 @@ msgstr ""
 "do Arch. Adicione primeiro o repositório chaotic-aur (ou cachyos) e depois "
 "verifique de novo."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:320
+#: usr/share/gaming-tweak-tool/gtt_gui.py:321
 msgid "Show"
 msgstr "Mostrar"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:334
+#: usr/share/gaming-tweak-tool/gtt_gui.py:335
 msgid "This runs, in order:"
 msgstr "Isto será executado, nesta ordem:"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:344
+#: usr/share/gaming-tweak-tool/gtt_gui.py:345
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "Etapa {n} de {total}: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:358
+#: usr/share/gaming-tweak-tool/gtt_gui.py:359
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Parado: esta etapa falhou ou foi cancelada."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:361
+#: usr/share/gaming-tweak-tool/gtt_gui.py:362
 msgid "Done."
 msgstr "Concluído."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:361
+#: usr/share/gaming-tweak-tool/gtt_gui.py:362
 msgid "Stopped: see the details below."
 msgstr "Parado: veja os detalhes abaixo."
 

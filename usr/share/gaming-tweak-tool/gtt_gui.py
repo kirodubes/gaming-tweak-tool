@@ -135,6 +135,7 @@ def _premium_preview():
         (_("Launchers & tools"), _("Lutris, Heroic, Bottles, Proton builds, MangoHud and game controller drivers.")),
         (_("Launch options"), _("Build the Launch options line for each Steam game.")),
         (_("MangoHud"), _("Three presets for the on-screen display, with Revert.")),
+        (_("Controllers"), _("See which controllers your system finds and test their buttons and sticks live.")),
         (_("Tweaks & performance mode"), _("Split-lock, shader cache and the power profile.")),
         (_("Benchmarks"), _("Run a benchmark game and keep your scores.")),
     ):

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.21
+
+### Premium preview lists the Controllers page
+
+- **What changed:** the greyed Premium list on the Steam page names Premium's new Controllers page (see which
+  controllers the system finds and test their buttons and sticks live).
+- **Technical details:** one more (title, text) pair in the preview tuple; the 13 catalogs got the two strings
+  through `msgmerge --compendium` (the title reuses Premium's translation). Text only, no new code.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_gui.py`, `po/*.po`, `po/gaming-tweak-tool.pot`,
+  `usr/share/locale/*/LC_MESSAGES/gaming-tweak-tool.mo`, `CHANGELOG.md`
+
 ## 2026.12.20
 
 ### What Changed
