@@ -2,6 +2,14 @@
 
 ## 2026.12.21
 
+### Monitor shown in three palettes, with a line about the colours
+
+- **What changed:** the greyed Monitor page is a slider of three pictures (Kiro, Dracula, Catppuccin Latte) instead
+  of one, and a fourth bullet names the fourteen palettes.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_premium.py`,
+  `usr/share/gaming-tweak-tool/previews/premium/monitor-{1,2,3}.png` (new, `monitor.png` removed), `po/*`,
+  `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Monitor picture retaken after Premium's redesign
 
 - **Files Modified:** `usr/share/gaming-tweak-tool/previews/premium/monitor.png`, `CHANGELOG.md`

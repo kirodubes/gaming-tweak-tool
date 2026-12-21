@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 07:49+0100\n"
+"POT-Creation-Date: 2026-12-21 08:09+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -884,25 +884,33 @@ msgid "Full screen with one click: keep it on a second screen while you play."
 msgstr ""
 "Teljes képernyő egy kattintással: hagyd egy második képernyőn játék közben."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:176
+msgid ""
+"Fourteen colour palettes, dark and light, picked with the coloured dots at "
+"the top."
+msgstr ""
+"Tizennégy színpaletta, sötét és világos, a fenti színes pöttyökkel "
+"választható."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Kapcsold ki a split-lock lassítást, amely egyes játékokat visszafog, "
 "Visszaállítással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Nagyobb shader-gyorsítótár a kevesebb akadásért."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid "Switch the power profile between Balanced and Performance."
 msgstr "Válts az energiaprofilok között: Kiegyensúlyozott és Teljesítmény."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Indíts egy benchmark-játékot a Steam-könyvtáradból egy kattintással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -910,7 +918,7 @@ msgstr ""
 "Őrizd meg az eredményeidet dátummal és megjegyzéssel, a saját tesztgépeink "
 "eredményei mellett."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -918,7 +926,7 @@ msgstr ""
 "Az alkalmazás és a Steam verziója, a videokártyád és illesztőprogramjaid egy "
 "pillantással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Hol van minden beállítás, egy gombbal, amely megnyitja a mappáját."
 

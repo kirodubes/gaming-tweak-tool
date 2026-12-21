@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 07:49+0100\n"
+"POT-Creation-Date: 2026-12-21 08:09+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -903,25 +903,33 @@ msgstr ""
 "Plein écran en un clic : gardez-le sur un second écran pendant que vous "
 "jouez."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:176
+msgid ""
+"Fourteen colour palettes, dark and light, picked with the coloured dots at "
+"the top."
+msgstr ""
+"Quatorze palettes de couleurs, sombres et claires, choisies avec les points "
+"colorés en haut."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Désactivez le ralentissement split-lock qui pénalise certains jeux, avec "
 "Rétablir."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Un cache de shaders plus grand pour moins de saccades."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid "Switch the power profile between Balanced and Performance."
 msgstr "Passez le profil d'énergie de Équilibré à Performance et inversement."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Lancez un jeu de benchmark de votre bibliothèque Steam en un clic."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -929,7 +937,7 @@ msgstr ""
 "Gardez vos scores avec une date et une note, à côté des scores de nos "
 "propres PC de test."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -937,7 +945,7 @@ msgstr ""
 "Les versions de l'application et de Steam, votre carte graphique et vos "
 "pilotes en un coup d'œil."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Où se trouve chaque réglage, avec un bouton qui ouvre son dossier."
 

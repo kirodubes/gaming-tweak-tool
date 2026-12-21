@@ -173,6 +173,7 @@ def feature_points():
             _("Ring gauges for the processor, graphics card, memory, video memory and both temperatures, live."),
             _("A bar per processor core and a chart of the last two minutes."),
             _("Full screen with one click: keep it on a second screen while you play."),
+            _("Fourteen colour palettes, dark and light, picked with the coloured dots at the top."),
         ],
         "tweaks": [
             _("Turn off the split-lock slowdown that hurts some games, with Revert."),
