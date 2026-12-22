@@ -39,6 +39,7 @@ label.info-label {
 .gtt-chip { border-radius: 16px; padding: 4px 14px; font-weight: bold; }
 .gtt-chip:checked { color: #ffffff; }
 .gtt-chip-all:checked { background-color: #5e5c64; }
+.gtt-chip-installed:checked { background-color: #1a7f5a; }
 .gtt-chip-strategy:checked { background-color: #c64600; }
 .gtt-chip-racing:checked { background-color: #e01b24; }
 .gtt-chip-shooters:checked { background-color: #9141ac; }

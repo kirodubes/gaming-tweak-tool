@@ -2,6 +2,16 @@
 
 ## 2026.12.22
 
+### Games page: Installed games
+
+- **What changed:** a new chip next to All games shows only the installed games of this page (Erik), with a line of text when there
+  are none. A game that ended no longer stays behind as a dead process: after a crash GameMode could think it still ran.
+- **Technical details:** `gtt_games.is_shown` decides per card (tested without GTK); a search still looks through every game.
+  `play()` waits for the game in a daemon thread, and keeps `played_at`, which only Premium's Monitor uses.
+- **Tested:** real page in both apps, with two games installed and with none.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt.css}`, `tests/test_gtt.py`, `po/*`,
+  `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Pictures of seven Premium pages retaken
 
 - **What changed:** MangoHud shows Premium's new choice of place on the screen; Controllers, Monitor, Save games, Benchmarks

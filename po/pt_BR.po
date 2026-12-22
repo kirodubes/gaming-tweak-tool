@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:02+0100\n"
+"POT-Creation-Date: 2026-12-22 12:34+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -209,7 +209,7 @@ msgstr ""
 "e entram em conflito"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:403
+#: usr/share/gaming-tweak-tool/gtt_games.py:413
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -228,7 +228,7 @@ msgid "Turn off the GameMode service"
 msgstr "Desativar o serviço do GameMode"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:412
+#: usr/share/gaming-tweak-tool/gtt_games.py:422
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -512,15 +512,19 @@ msgstr ""
 "Compre Morrowind na GOG ou Steam e instale; o lançador do OpenMW encontra a "
 "pasta do jogo."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:417
+#: usr/share/gaming-tweak-tool/gtt_games.py:427
 msgid "Turn on the chaotic-aur repository"
 msgstr "Ativar o repositório chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:54
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
 msgid "All games"
 msgstr "Todos os jogos"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:68
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
+msgid "Installed games"
+msgstr "Jogos instalados"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:69
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
@@ -528,15 +532,15 @@ msgstr ""
 "Escolhemos estes jogos dos repositórios do Arch e do chaotic-aur. Muitos "
 "outros estão a uma busca de distância."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:73
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:74
 msgid "More games in pamac"
 msgstr "Mais jogos no pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:80
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
 msgid "Start the games on this page with GameMode"
 msgstr "Iniciar os jogos desta página com o GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:110
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:111
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -546,7 +550,7 @@ msgstr ""
 "velocidade máxima enquanto você joga e coloca tudo de volta quando você sai. "
 "Você pode mudar isso depois com o botão nesta página."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -554,17 +558,21 @@ msgstr ""
 "O GameMode ainda não está instalado. Se você escolher Sim, primeiro o "
 "sistema é atualizado e o GameMode é instalado."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:116
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "Start games with GameMode?"
 msgstr "Iniciar os jogos com o GameMode?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "No"
 msgstr "Não"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "Yes"
 msgstr "Sim"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:194
+msgid "You have not installed any of the games on this page yet."
+msgstr "Você ainda não instalou nenhum dos jogos desta página."
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:216
 msgid "Play"

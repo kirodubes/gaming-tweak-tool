@@ -4,6 +4,8 @@ import os
 import re
 import shutil
 import subprocess
+import threading
+import time
 from dataclasses import dataclass
 
 from gtt_i18n import N_, _
@@ -361,6 +363,9 @@ def all_packages():
 
 
 AUR = "aur"
+# chips that are no category
+ALL = "all"
+INSTALLED = "installed"
 
 
 @dataclass
@@ -395,6 +400,13 @@ def game_state(game, installed, in_repo, chaotic):
     return GameState(game, False, False, CHAOTIC if game.source == CHAOTIC and not chaotic else AUR)
 
 
+def is_shown(state, choice, query=""):
+    """True when this card belongs on the page: a search looks through every game, else the chosen chip decides."""
+    if query:
+        return query in search_text(state.game)
+    return choice == ALL or (state.installed if choice == INSTALLED else state.game.category == choice)
+
+
 def install_plan(game):
     """One helper call that installs the game (the helper updates the system first, as Arch requires)."""
     return Plan(
@@ -417,6 +429,10 @@ def chaotic_plan():
     return Plan([Step(_("Turn on the chaotic-aur repository"), _helper("chaotic-on"))])
 
 
+# when a game was last started from the Games page: its window opens on the screen of this app
+played_at = None
+
+
 def play_argv(game, gamemode):
     """The command that starts a game, through GameMode when the user wants that and it is installed."""
     argv = [game.command or game.package]
@@ -425,7 +441,11 @@ def play_argv(game, gamemode):
 
 def play(game, gamemode=False):
     """Start an installed game in its own session, so closing this app does not close the game."""
-    subprocess.Popen(play_argv(game, gamemode), start_new_session=True)
+    global played_at
+    played_at = time.monotonic()
+    process = subprocess.Popen(play_argv(game, gamemode), start_new_session=True)
+    # a game that nobody waits for stays as a dead process, and GameMode would think it still runs
+    threading.Thread(target=process.wait, daemon=True).start()
 
 
 def pamac_available():

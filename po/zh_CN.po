@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:02+0100\n"
+"POT-Creation-Date: 2026-12-22 12:34+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -190,7 +190,7 @@ msgid ""
 msgstr "关闭 ananicy-cpp：它和 GameMode 都会修改进程优先级，会相互冲突"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:403
+#: usr/share/gaming-tweak-tool/gtt_games.py:413
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -209,7 +209,7 @@ msgid "Turn off the GameMode service"
 msgstr "关闭 GameMode 服务"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:412
+#: usr/share/gaming-tweak-tool/gtt_games.py:422
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -482,30 +482,34 @@ msgid ""
 "the game folder."
 msgstr "在 GOG 或 Steam 购买并安装《晨风》；OpenMW 启动器会找到游戏文件夹。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:417
+#: usr/share/gaming-tweak-tool/gtt_games.py:427
 msgid "Turn on the chaotic-aur repository"
 msgstr "启用 chaotic-aur 软件仓库"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:54
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
 msgid "All games"
 msgstr "全部游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:68
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
+msgid "Installed games"
+msgstr "已安装的游戏"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:69
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
 msgstr ""
 "这些游戏是我们从 Arch 软件仓库和 chaotic-aur 中挑选的。更多游戏只需一次搜索。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:73
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:74
 msgid "More games in pamac"
 msgstr "在 pamac 中查找更多游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:80
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
 msgid "Start the games on this page with GameMode"
 msgstr "使用 GameMode 启动本页的游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:110
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:111
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -514,23 +518,27 @@ msgstr ""
 "GameMode 是一个小巧的免费程序，会在您游戏时让电脑全速运行，退出后恢复原状。以"
 "后可以用本页的开关更改。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
 msgstr "GameMode 尚未安装。如果选择“是”，会先更新系统并安装 GameMode。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:116
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "Start games with GameMode?"
 msgstr "使用 GameMode 启动游戏吗？"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "No"
 msgstr "否"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "Yes"
 msgstr "是"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:194
+msgid "You have not installed any of the games on this page yet."
+msgstr "您还没有安装此页面上的任何游戏。"
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:216
 msgid "Play"

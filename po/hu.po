@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:02+0100\n"
+"POT-Creation-Date: 2026-12-22 12:34+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -206,7 +206,7 @@ msgstr ""
 "állítja, és zavarják egymást"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:403
+#: usr/share/gaming-tweak-tool/gtt_games.py:413
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -225,7 +225,7 @@ msgid "Turn off the GameMode service"
 msgstr "A GameMode szolgáltatás kikapcsolása"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:412
+#: usr/share/gaming-tweak-tool/gtt_games.py:422
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -505,15 +505,19 @@ msgstr ""
 "Vásárold meg a Morrowindot a GOG-on vagy a Steamen, és telepítsd; az OpenMW "
 "indítója megtalálja a játék mappáját."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:417
+#: usr/share/gaming-tweak-tool/gtt_games.py:427
 msgid "Turn on the chaotic-aur repository"
 msgstr "A chaotic-aur tároló bekapcsolása"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:54
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
 msgid "All games"
 msgstr "Minden játék"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:68
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
+msgid "Installed games"
+msgstr "Telepített játékok"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:69
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
@@ -521,15 +525,15 @@ msgstr ""
 "Ezeket a játékokat az Arch tárolóiból és a chaotic-aurból válogattuk. Sok "
 "más is csak egy keresésnyire van."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:73
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:74
 msgid "More games in pamac"
 msgstr "További játékok a pamacban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:80
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
 msgid "Start the games on this page with GameMode"
 msgstr "Az oldal játékainak indítása GameMode-dal"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:110
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:111
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -539,7 +543,7 @@ msgstr ""
 "állítja a számítógépet, kilépéskor pedig mindent visszaállít. Ezt később az "
 "oldalon lévő kapcsolóval módosíthatod."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -547,17 +551,21 @@ msgstr ""
 "A GameMode még nincs telepítve. Ha az Igent választod, először frissül a "
 "rendszer, és települ a GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:116
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "Start games with GameMode?"
 msgstr "GameMode-dal induljanak a játékok?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "No"
 msgstr "Nem"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "Yes"
 msgstr "Igen"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:194
+msgid "You have not installed any of the games on this page yet."
+msgstr "Még egyetlen játékot sem telepítettél erről az oldalról."
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:216
 msgid "Play"

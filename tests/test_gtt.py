@@ -33,6 +33,20 @@ def _install_args(plan):
     return [a for step in plan.steps if "install" in step.argv for a in step.argv[step.argv.index("install") + 1:]]
 
 
+class GamesShown(unittest.TestCase):
+    """Which cards the chips and the search leave on the Games page."""
+
+    def test_chips_and_search(self):
+        first, other = gg.GAMES[0], next(g for g in gg.GAMES if g.category != gg.GAMES[0].category)
+        here, missing = gg.GameState(first, True, True), gg.GameState(other, False, True)
+        self.assertTrue(gg.is_shown(here, gg.ALL) and gg.is_shown(missing, gg.ALL))
+        self.assertTrue(gg.is_shown(here, gg.INSTALLED))
+        self.assertFalse(gg.is_shown(missing, gg.INSTALLED))
+        self.assertTrue(gg.is_shown(missing, other.category))
+        self.assertFalse(gg.is_shown(here, other.category))
+        self.assertTrue(gg.is_shown(missing, gg.INSTALLED, other.title.lower()))
+
+
 class Lib32Rules(unittest.TestCase):
     def test_intel(self):
         self.assertEqual(st.lib32_missing({"mesa", "vulkan-intel"}, {"intel"}), ["lib32-mesa", "lib32-vulkan-intel"])

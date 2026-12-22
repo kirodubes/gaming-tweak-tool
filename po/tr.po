@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:02+0100\n"
+"POT-Creation-Date: 2026-12-22 12:34+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -206,7 +206,7 @@ msgstr ""
 "birbiriyle çakışır"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:403
+#: usr/share/gaming-tweak-tool/gtt_games.py:413
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -225,7 +225,7 @@ msgid "Turn off the GameMode service"
 msgstr "GameMode hizmetini kapat"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:412
+#: usr/share/gaming-tweak-tool/gtt_games.py:422
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -508,15 +508,19 @@ msgstr ""
 "Morrowind'i GOG veya Steam'den satın alıp kurun; OpenMW başlatıcısı oyun "
 "klasörünü bulur."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:417
+#: usr/share/gaming-tweak-tool/gtt_games.py:427
 msgid "Turn on the chaotic-aur repository"
 msgstr "chaotic-aur deposunu aç"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:54
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
 msgid "All games"
 msgstr "Tüm oyunlar"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:68
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
+msgid "Installed games"
+msgstr "Yüklü oyunlar"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:69
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
@@ -524,15 +528,15 @@ msgstr ""
 "Bu oyunları Arch depolarından ve chaotic-aur'dan seçtik. Çok daha fazlası "
 "bir arama uzağınızda."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:73
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:74
 msgid "More games in pamac"
 msgstr "pamac'ta daha fazla oyun"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:80
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
 msgid "Start the games on this page with GameMode"
 msgstr "Bu sayfadaki oyunları GameMode ile başlat"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:110
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:111
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -542,7 +546,7 @@ msgstr ""
 "şeyi eski hâline getiren küçük, ücretsiz bir programdır. Bunu daha sonra bu "
 "sayfadaki anahtarla değiştirebilirsiniz."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -550,17 +554,21 @@ msgstr ""
 "GameMode henüz kurulu değil. Evet'i seçerseniz önce sisteminiz güncellenir "
 "ve GameMode kurulur."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:116
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "Start games with GameMode?"
 msgstr "Oyunlar GameMode ile başlatılsın mı?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "No"
 msgstr "Hayır"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
 msgid "Yes"
 msgstr "Evet"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:194
+msgid "You have not installed any of the games on this page yet."
+msgstr "Bu sayfadaki oyunlardan hiçbirini henüz yüklemediniz."
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:216
 msgid "Play"

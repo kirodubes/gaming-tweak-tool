@@ -19,7 +19,6 @@ from gtt_config import load_prefs, update_prefs
 from gtt_i18n import _
 from gtt_info import info_button
 
-ALL = "all"
 # the saved answer: True, False, or missing as long as the user was never asked
 GAMEMODE_PREF = "games_gamemode"
 
@@ -34,7 +33,7 @@ class GamesPage(Gtk.Box):
         self._filling = False
         # the game that waits for GameMode to be installed
         self._waiting = None
-        self._category = ALL
+        self._choice = gtt_games.ALL
         self._query = ""
         self._states = []
         self._buttons = []
@@ -51,8 +50,10 @@ class GamesPage(Gtk.Box):
         box = Gtk.FlowBox(selection_mode=Gtk.SelectionMode.NONE, max_children_per_line=9, column_spacing=6,
                           row_spacing=6)
         first = None
-        for key, label in ((ALL, _("All games")), *((k, _(h)) for k, h in gtt_games.CATEGORIES)):
-            chip = Gtk.ToggleButton(label=label, active=key == ALL)
+        chips = ((gtt_games.ALL, _("All games")), (gtt_games.INSTALLED, _("Installed games")),
+                 *((k, _(h)) for k, h in gtt_games.CATEGORIES))
+        for key, label in chips:
+            chip = Gtk.ToggleButton(label=label, active=key == gtt_games.ALL)
             chip.add_css_class("gtt-chip")
             chip.add_css_class(f"gtt-chip-{key}")
             if first is None:
@@ -142,7 +143,7 @@ class GamesPage(Gtk.Box):
 
     def _on_chip(self, chip, key):
         if chip.get_active():
-            self._category = key
+            self._choice = key
             self._show(self._states)
 
     def filter_cards(self, query):
@@ -180,11 +181,7 @@ class GamesPage(Gtk.Box):
             self._list.remove(child)
         self._buttons = []
         for key, heading in gtt_games.CATEGORIES:
-            # a search looks through every category; without one the chosen chip decides
-            if not self._query and self._category not in (ALL, key):
-                continue
-            cards = [s for s in states if s.game.category == key
-                     and (not self._query or self._query in gtt_games.search_text(s.game))]
+            cards = [s for s in states if s.game.category == key and gtt_games.is_shown(s, self._choice, self._query)]
             if not cards:
                 continue
             self._list.append(section_heading(_(heading)))
@@ -192,6 +189,9 @@ class GamesPage(Gtk.Box):
             for state in cards:
                 grid.append(self._card(state))
             self._list.append(grid)
+        # states is empty until pacman has answered
+        if states and not self._query and self._choice == gtt_games.INSTALLED and not self._list.get_first_child():
+            self._list.append(muted(_("You have not installed any of the games on this page yet.")))
         return False
 
     def _card(self, state):
