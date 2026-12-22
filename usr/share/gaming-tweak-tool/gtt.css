@@ -50,3 +50,9 @@ label.info-label {
 .gtt-slider-dot { color: alpha(currentColor, 0.35); min-width: 0; padding: 0 2px; }
 .gtt-slider-dot-on { color: #e0567a; }
 .gtt-where { font-size: 0.85em; padding: 0 6px; min-height: 0; }
+/* the i that explains a name: faint until you point at it */
+.gtt-info { opacity: 0.45; }
+.gtt-info:hover, .gtt-info:focus-within { opacity: 1; }
+.gtt-info > button { padding: 0 3px; min-height: 0; min-width: 0; }
+/* an empty tick box is as good as invisible in some dark themes */
+checkbutton > check:not(:checked) { box-shadow: inset 0 0 0 1px alpha(currentColor, 0.5); }

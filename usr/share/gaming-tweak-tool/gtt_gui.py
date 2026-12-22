@@ -10,11 +10,13 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk
 
+import gtt_explain
 import gtt_gamemode
 import gtt_header
 import gtt_status
 import gtt_steam
 from gtt_i18n import N_, _
+from gtt_info import info_button
 from gtt_spinner import Spinner
 
 
@@ -73,7 +75,7 @@ def _gamemode_detail(status):
     return ", ".join(parts)
 
 
-def _row(title, ok, detail):
+def _row(title, ok, detail, answers=None):
     box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=12)
     box.add_css_class("gtt-row")
     # A text mark, not an icon: "ok" icons are missing from several icon themes
@@ -84,12 +86,24 @@ def _row(title, ok, detail):
     text = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=2)
     head = Gtk.Label(xalign=0)
     head.set_markup(f"<b>{GLib.markup_escape_text(title)}</b>")
-    text.append(head)
+    title_row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=4)
+    title_row.append(head)
+    if answers:
+        title_row.append(info_button(title, answers))
+    text.append(title_row)
     sub = Gtk.Label(label=detail, xalign=0, wrap=True)
     sub.add_css_class("dim-label")
     text.append(sub)
     box.append(text)
     return box
+
+
+def _answers(title):
+    """The explanation behind the i of a row, or None when its name says enough."""
+    return {_("32-bit repository (multilib)"): gtt_explain.STEAM["multilib"],
+            _("Drivers"): gtt_explain.STEAM["drivers"],
+            _("32-bit drivers"): gtt_explain.STEAM["drivers32"],
+            _("Language"): gtt_explain.STEAM["language"]}.get(title)
 
 
 def _rows(status):
@@ -213,7 +227,7 @@ class SteamPage(Gtk.Box):
         while child := self._list.get_first_child():
             self._list.remove(child)
         for title, ok, detail in _rows(status):
-            self._list.append(_row(title, ok, detail))
+            self._list.append(_row(title, ok, detail, _answers(title)))
         self._status = status
         self._install.set_sensitive(not status.ready)
         self._remove.set_sensitive(status.steam)
@@ -228,7 +242,7 @@ class SteamPage(Gtk.Box):
         while child := self._gm_row.get_first_child():
             self._gm_row.remove(child)
         gm_ok = status.gamemode and status.gamemode_service and not status.ananicy_active
-        self._gm_row.append(_row(_("GameMode"), gm_ok, _gamemode_detail(status)))
+        self._gm_row.append(_row(_("GameMode"), gm_ok, _gamemode_detail(status), gtt_explain.GAMEMODE))
         self._gm_install.set_sensitive(not gm_ok)
         self._gm_remove.set_sensitive(status.gamemode)
         self._summary.set_text(_("Ready for Steam") if status.ready else _("Not ready for Steam yet"))

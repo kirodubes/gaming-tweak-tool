@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 09:31+0100\n"
+"POT-Creation-Date: 2026-12-22 09:44+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,55 +17,55 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:44
-#: usr/share/gaming-tweak-tool/gtt_gui.py:192
+#: usr/share/gaming-tweak-tool/gtt_cards.py:45
+#: usr/share/gaming-tweak-tool/gtt_gui.py:206
 msgid "Details"
 msgstr "Detalles"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:45
-#: usr/share/gaming-tweak-tool/gtt_cards.py:58
-#: usr/share/gaming-tweak-tool/gtt_cards.py:76
-#: usr/share/gaming-tweak-tool/gtt_gui.py:193
-#: usr/share/gaming-tweak-tool/gtt_gui.py:296
+#: usr/share/gaming-tweak-tool/gtt_cards.py:46
+#: usr/share/gaming-tweak-tool/gtt_cards.py:59
+#: usr/share/gaming-tweak-tool/gtt_cards.py:77
+#: usr/share/gaming-tweak-tool/gtt_gui.py:207
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Hide"
 msgstr "Ocultar"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:58
-#: usr/share/gaming-tweak-tool/gtt_gui.py:296
+#: usr/share/gaming-tweak-tool/gtt_cards.py:59
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Show"
 msgstr "Mostrar"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:74
-#: usr/share/gaming-tweak-tool/gtt_gui.py:310
+#: usr/share/gaming-tweak-tool/gtt_cards.py:75
+#: usr/share/gaming-tweak-tool/gtt_gui.py:324
 msgid "This runs, in order:"
 msgstr "Esto se ejecuta, en orden:"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:83
-#: usr/share/gaming-tweak-tool/gtt_gui.py:320
+#: usr/share/gaming-tweak-tool/gtt_cards.py:84
+#: usr/share/gaming-tweak-tool/gtt_gui.py:334
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "Paso {n} de {total}: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:93
-#: usr/share/gaming-tweak-tool/gtt_gui.py:334
+#: usr/share/gaming-tweak-tool/gtt_cards.py:94
+#: usr/share/gaming-tweak-tool/gtt_gui.py:348
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Detenido: este paso falló o se canceló."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:96
-#: usr/share/gaming-tweak-tool/gtt_gui.py:337
+#: usr/share/gaming-tweak-tool/gtt_cards.py:97
+#: usr/share/gaming-tweak-tool/gtt_gui.py:351
 msgid "Done."
 msgstr "Listo."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:96
-#: usr/share/gaming-tweak-tool/gtt_gui.py:337
+#: usr/share/gaming-tweak-tool/gtt_cards.py:97
+#: usr/share/gaming-tweak-tool/gtt_gui.py:351
 msgid "Stopped: see the details below."
 msgstr "Detenido: consulta los detalles abajo."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:131
+#: usr/share/gaming-tweak-tool/gtt_cards.py:132
 msgid "Turn on the chaotic-aur repository?"
 msgstr "¿Activar el repositorio chaotic-aur?"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:132
+#: usr/share/gaming-tweak-tool/gtt_cards.py:133
 msgid ""
 "chaotic-aur is a community repository with ready-built packages from the "
 "AUR, used by many Arch users. Kiro and Arch Linux do not check its packages. "
@@ -77,13 +77,126 @@ msgstr ""
 "paquetes. Se añade a /etc/pacman.conf; puedes desactivarlo de nuevo en "
 "archlinux-tweak-tool."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:135
+#: usr/share/gaming-tweak-tool/gtt_cards.py:136
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:135
+#: usr/share/gaming-tweak-tool/gtt_cards.py:136
 msgid "Turn on"
 msgstr "Activar"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:8
+msgid ""
+"A small free program that puts your computer at full speed while you play, "
+"and puts everything back when you quit."
+msgstr ""
+"Un pequeño programa gratuito que pone tu equipo a toda velocidad mientras "
+"juegas y lo devuelve todo a su sitio cuando sales."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:10
+msgid "Your computer saves power when it can, like most laptops."
+msgstr ""
+"Tu equipo ahorra energía cuando puede, como la mayoría de los portátiles."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:11
+msgid "Your games work the same, perhaps a little less smooth."
+msgstr "Tus juegos funcionan igual, quizá un poco menos fluidos."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:14
+msgid ""
+"A part of Arch Linux's program collection with 32-bit programs, an older "
+"kind. Steam is one of them."
+msgstr ""
+"Una parte de la colección de programas de Arch Linux con programas de 32 "
+"bits, un tipo más antiguo. Steam es uno de ellos."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:16
+msgid "You want Steam."
+msgstr "Quieres usar Steam."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:17
+msgid "Steam cannot be installed. Nothing else on your computer needs it."
+msgstr "Steam no se puede instalar. Nada más en tu equipo lo necesita."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:18
+msgid "The software that lets Linux work with your graphics card."
+msgstr "El software que permite a Linux usar tu tarjeta gráfica."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:19
+msgid "Always. With a green tick here there is nothing to do."
+msgstr "Siempre. Si aquí hay una marca verde, no hay nada que hacer."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:20
+msgid "Games are very slow or do not start."
+msgstr "Los juegos van muy lentos o no se inician."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:21
+msgid ""
+"The same graphics driver once more, for Steam itself and for older games."
+msgstr ""
+"El mismo controlador gráfico otra vez, para el propio Steam y para juegos "
+"más antiguos."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:22
+msgid "You want Steam. The Set up Steam button installs the right ones."
+msgstr "Quieres usar Steam. El botón «Configurar Steam» instala los correctos."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:23
+msgid "Steam or older games do not start."
+msgstr "Steam o los juegos más antiguos no se inician."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:24
+msgid ""
+"Steam expects American English on every computer, as a reserve language."
+msgstr ""
+"Steam espera encontrar el inglés americano en todos los equipos, como idioma "
+"de reserva."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:25
+msgid "You want Steam. Your own language does not change."
+msgstr "Quieres usar Steam. Tu propio idioma no cambia."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:26
+msgid "Steam can show warnings or strange characters."
+msgstr "Steam puede mostrar avisos o caracteres extraños."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:29
+msgid ""
+"An extra program collection for Arch Linux, run by volunteers. It has ready-"
+"made programs that Arch itself does not offer."
+msgstr ""
+"Una colección adicional de programas para Arch Linux, mantenida por "
+"voluntarios. Tiene programas listos para usar que Arch no ofrece."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:31
+msgid ""
+"You want a program with this label. The app asks before it turns the "
+"collection on."
+msgstr ""
+"Quieres un programa con esta etiqueta. La aplicación pregunta antes de "
+"activar la colección."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:32
+#: usr/share/gaming-tweak-tool/gtt_explain.py:35
+msgid "You cannot install the programs with this label. Everything else works."
+msgstr ""
+"No puedes instalar los programas con esta etiqueta. Todo lo demás funciona."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:33
+msgid ""
+"A collection of recipes by Arch users. Your computer builds the program "
+"itself from such a recipe."
+msgstr ""
+"Una colección de recetas de usuarios de Arch. Tu equipo construye el "
+"programa por sí mismo con una de esas recetas."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:34
+msgid ""
+"You want a program with this label. Building can take a while, and nobody "
+"checks every recipe."
+msgstr ""
+"Quieres un programa con esta etiqueta. Construirlo puede tardar, y nadie "
+"revisa todas las recetas."
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:13
 msgid ""
@@ -401,11 +514,11 @@ msgstr ""
 msgid "Turn on the chaotic-aur repository"
 msgstr "Activar el repositorio chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:52
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:54
 msgid "All games"
 msgstr "Todos los juegos"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:66
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:68
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
@@ -413,15 +526,15 @@ msgstr ""
 "Estos juegos los elegimos de los repositorios de Arch y de chaotic-aur. Hay "
 "muchos más a una búsqueda de distancia."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:71
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:73
 msgid "More games in pamac"
 msgstr "Más juegos en pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:78
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:80
 msgid "Start the games on this page with GameMode"
 msgstr "Iniciar los juegos de esta página con GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:108
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:110
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -431,7 +544,7 @@ msgstr ""
 "mientras juegas y lo devuelve todo a su sitio cuando sales. Puedes cambiarlo "
 "más tarde con el interruptor de esta página."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:112
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -439,97 +552,97 @@ msgstr ""
 "GameMode aún no está instalado. Si eliges Sí, primero se actualiza tu "
 "sistema y se instala GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:116
 msgid "Start games with GameMode?"
 msgstr "¿Iniciar los juegos con GameMode?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "No"
 msgstr "No"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "Yes"
 msgstr "Sí"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:214
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:216
 msgid "Play"
 msgstr "Jugar"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:215
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:217
 msgid "Remove"
 msgstr "Quitar"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:217
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
 msgid "Install"
 msgstr "Instalar"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:221
 msgid "In the chaotic-aur repository"
 msgstr "En el repositorio chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:220
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:222
 msgid "Turn on chaotic-aur"
 msgstr "Activar chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:224
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:226
 msgid "In the AUR"
 msgstr "En el AUR"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:226
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:228
 msgid "Open in pamac"
 msgstr "Abrir en pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:228
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:230
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Instala pamac u otro ayudante del AUR para compilarlo."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:237
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:239
 msgid "Needs files from the original game"
 msgstr "Necesita archivos del juego original"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:241
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:243
 msgid "Where to get them?"
 msgstr "¿Dónde conseguirlos?"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:24
-#: usr/share/gaming-tweak-tool/gtt_gui.py:25
-#, python-brace-format
-msgid "Installing {pkg} ({n} of {total})"
-msgstr "Instalando {pkg} ({n} de {total})"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:26
 #: usr/share/gaming-tweak-tool/gtt_gui.py:27
 #, python-brace-format
+msgid "Installing {pkg} ({n} of {total})"
+msgstr "Instalando {pkg} ({n} de {total})"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:28
+#: usr/share/gaming-tweak-tool/gtt_gui.py:29
+#, python-brace-format
 msgid "Updating {pkg} ({n} of {total})"
 msgstr "Actualizando {pkg} ({n} de {total})"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:28
+#: usr/share/gaming-tweak-tool/gtt_gui.py:30
 #, python-brace-format
 msgid "Removing {pkg} ({n} of {total})"
 msgstr "Quitando {pkg} ({n} de {total})"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:40
+#: usr/share/gaming-tweak-tool/gtt_gui.py:42
 #, python-brace-format
 msgid "Downloading {pkg}…"
 msgstr "Descargando {pkg}…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:42
+#: usr/share/gaming-tweak-tool/gtt_gui.py:44
 msgid "Refreshing the package lists…"
 msgstr "Actualizando las listas de paquetes…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:44
+#: usr/share/gaming-tweak-tool/gtt_gui.py:46
 msgid "Checking for system updates…"
 msgstr "Buscando actualizaciones del sistema…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:46
+#: usr/share/gaming-tweak-tool/gtt_gui.py:48
 msgid "Finishing up…"
 msgstr "Terminando…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:48
+#: usr/share/gaming-tweak-tool/gtt_gui.py:50
 msgid "Generating the en_US.UTF-8 locale…"
 msgstr "Generando la configuración regional en_US.UTF-8…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+#: usr/share/gaming-tweak-tool/gtt_gui.py:69
 #, no-python-format
 msgid ""
 "Not installed. GameMode gives a game more CPU while it runs (gamemoderun "
@@ -538,141 +651,145 @@ msgstr ""
 "No instalado. GameMode da más CPU a un juego mientras se ejecuta "
 "(gamemoderun %command% en Steam)."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:70
+#: usr/share/gaming-tweak-tool/gtt_gui.py:130
 msgid "Installed"
 msgstr "Instalado"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
+#: usr/share/gaming-tweak-tool/gtt_gui.py:70
 msgid "service off"
 msgstr "servicio desactivado"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
+#: usr/share/gaming-tweak-tool/gtt_gui.py:70
 msgid "service on"
 msgstr "servicio activado"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:70
+#: usr/share/gaming-tweak-tool/gtt_gui.py:72
 msgid "ananicy-cpp is still running: set up GameMode again to turn it off"
 msgstr ""
 "ananicy-cpp sigue en ejecución: vuelve a configurar GameMode para "
 "desactivarlo"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:72
+#: usr/share/gaming-tweak-tool/gtt_gui.py:74
 msgid "ananicy-cpp turned off by GTT"
 msgstr "ananicy-cpp desactivado por GTT"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:97
-#: usr/share/gaming-tweak-tool/gtt_gui.py:99
+#: usr/share/gaming-tweak-tool/gtt_gui.py:103
+#: usr/share/gaming-tweak-tool/gtt_gui.py:111
+#: usr/share/gaming-tweak-tool/gtt_gui.py:113
 msgid "32-bit repository (multilib)"
 msgstr "Repositorio de 32 bits (multilib)"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:97
-msgid "On"
-msgstr "Activado"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:99
-msgid "Off. Steam needs it. Kiro keeps it off by default."
-msgstr "Desactivado. Steam lo necesita. Kiro lo deja desactivado por defecto."
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:100
-msgid "No graphics card found"
-msgstr "No se encontró ninguna tarjeta gráfica"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:101
-msgid "Graphics"
-msgstr "Gráficos"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:102
-msgid "No driver packages found"
-msgstr "No se encontraron paquetes de controladores"
-
 #: usr/share/gaming-tweak-tool/gtt_gui.py:104
-#, python-brace-format
-msgid "kiro-hwd profile: {profile}"
-msgstr "Perfil de kiro-hwd: {profile}"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:105
+#: usr/share/gaming-tweak-tool/gtt_gui.py:119
 msgid "Drivers"
 msgstr "Controladores"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:107
-#: usr/share/gaming-tweak-tool/gtt_gui.py:109
+#: usr/share/gaming-tweak-tool/gtt_gui.py:105
+#: usr/share/gaming-tweak-tool/gtt_gui.py:121
+#: usr/share/gaming-tweak-tool/gtt_gui.py:123
 msgid "32-bit drivers"
 msgstr "Controladores de 32 bits"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:107
-#, python-brace-format
-msgid "Missing: {pkgs}"
-msgstr "Faltan: {pkgs}"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:109
-msgid "Match the installed drivers"
-msgstr "Coinciden con los controladores instalados"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:111
-msgid "Driver versions"
-msgstr "Versiones de los controladores"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:111
-#, python-brace-format
-msgid "{a} {va} and {b} {vb} differ: update the system"
-msgstr "{a} {va} y {b} {vb} no coinciden: actualiza el sistema"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#: usr/share/gaming-tweak-tool/gtt_gui.py:129
 #: usr/share/gaming-tweak-tool/gtt_header.py:68
 msgid "Language"
 msgstr "Idioma"
 
+#: usr/share/gaming-tweak-tool/gtt_gui.py:111
+msgid "On"
+msgstr "Activado"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:113
+msgid "Off. Steam needs it. Kiro keeps it off by default."
+msgstr "Desactivado. Steam lo necesita. Kiro lo deja desactivado por defecto."
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+msgid "No graphics card found"
+msgstr "No se encontró ninguna tarjeta gráfica"
+
 #: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Graphics"
+msgstr "Gráficos"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+msgid "No driver packages found"
+msgstr "No se encontraron paquetes de controladores"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:118
+#, python-brace-format
+msgid "kiro-hwd profile: {profile}"
+msgstr "Perfil de kiro-hwd: {profile}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:121
+#, python-brace-format
+msgid "Missing: {pkgs}"
+msgstr "Faltan: {pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:123
+msgid "Match the installed drivers"
+msgstr "Coinciden con los controladores instalados"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:125
+msgid "Driver versions"
+msgstr "Versiones de los controladores"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:125
+#, python-brace-format
+msgid "{a} {va} and {b} {vb} differ: update the system"
+msgstr "{a} {va} y {b} {vb} no coinciden: actualiza el sistema"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:129
 msgid "en_US.UTF-8 is not generated. Steam needs it; your own language stays."
 msgstr ""
 "en_US.UTF-8 no está generado. Steam lo necesita; tu propio idioma se "
 "mantiene."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:130
 msgid "Not installed"
 msgstr "No instalado"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:130
 #: usr/share/gaming-tweak-tool/gtt_shell.py:31
 msgid "Steam"
 msgstr "Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:118
+#: usr/share/gaming-tweak-tool/gtt_gui.py:132
 msgid "Known issue"
 msgstr "Problema conocido"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+#: usr/share/gaming-tweak-tool/gtt_gui.py:150
 msgid "Set up Steam"
 msgstr "Configurar Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+#: usr/share/gaming-tweak-tool/gtt_gui.py:153
 msgid "Remove Steam"
 msgstr "Quitar Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:141
+#: usr/share/gaming-tweak-tool/gtt_gui.py:155
 msgid "Launch Steam"
 msgstr "Iniciar Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:143
+#: usr/share/gaming-tweak-tool/gtt_gui.py:157
 msgid "Check again"
 msgstr "Comprobar de nuevo"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:149
+#: usr/share/gaming-tweak-tool/gtt_gui.py:163
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "«Configurar Steam» actualiza primero todo tu sistema, como exige Arch Linux."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:163
+#: usr/share/gaming-tweak-tool/gtt_gui.py:177
 msgid "Set up GameMode"
 msgstr "Configurar GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:167
+#: usr/share/gaming-tweak-tool/gtt_gui.py:181
 msgid "Remove GameMode"
 msgstr "Quitar GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:180
+#: usr/share/gaming-tweak-tool/gtt_gui.py:194
 msgid ""
 "Games with anti-cheat (Easy Anti-Cheat, BattlEye) run on Linux only when "
 "their maker allows it. Check a game before you buy it:"
@@ -680,23 +797,23 @@ msgstr ""
 "Los juegos con antitrampas (Easy Anti-Cheat, BattlEye) solo funcionan en "
 "Linux si su creador lo permite. Comprueba un juego antes de comprarlo:"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:209
+#: usr/share/gaming-tweak-tool/gtt_gui.py:223
 msgid "Checking…"
 msgstr "Comprobando…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:231
+#: usr/share/gaming-tweak-tool/gtt_gui.py:245
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:234
+#: usr/share/gaming-tweak-tool/gtt_gui.py:248
 msgid "Not ready for Steam yet"
 msgstr "Aún no está listo para Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:234
+#: usr/share/gaming-tweak-tool/gtt_gui.py:248
 msgid "Ready for Steam"
 msgstr "Listo para Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:252
+#: usr/share/gaming-tweak-tool/gtt_gui.py:266
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
@@ -704,15 +821,15 @@ msgstr ""
 "Steam se está iniciando. Ten paciencia: el primer inicio descarga la "
 "actualización propia de Steam, lo que puede tardar unos minutos."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:263
+#: usr/share/gaming-tweak-tool/gtt_gui.py:277
 msgid "Steam is running."
 msgstr "Steam está en ejecución."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:267
+#: usr/share/gaming-tweak-tool/gtt_gui.py:281
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "Steam se está actualizando y preparando. Ten paciencia…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:270
+#: usr/share/gaming-tweak-tool/gtt_gui.py:284
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -720,7 +837,7 @@ msgstr ""
 "Steam no ha mostrado su ventana tras 10 minutos. Comprueba tu conexión a "
 "Internet o inicia Steam desde una terminal para ver qué dice."
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:286
+#: usr/share/gaming-tweak-tool/gtt_gui.py:300
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -802,6 +919,23 @@ msgstr "Apoyar el desarrollo de Kiro"
 #: usr/share/gaming-tweak-tool/gtt_header.py:162
 msgid "Quit"
 msgstr "Salir"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:35
+msgid "And if you skip it?"
+msgstr "¿Y si lo dejas?"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:35
+msgid "What is it?"
+msgstr "¿Qué es?"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:35
+msgid "When do you need it?"
+msgstr "¿Cuándo lo necesitas?"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:43
+#: usr/share/gaming-tweak-tool/gtt_info.py:45
+msgid "What is this?"
+msgstr "¿Qué es esto?"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:41
 msgid "Premium"

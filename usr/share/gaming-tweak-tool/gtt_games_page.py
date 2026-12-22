@@ -10,12 +10,14 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk
 
+import gtt_explain
 import gtt_gamemode
 import gtt_games
 import gtt_status
 from gtt_cards import RunPanel, ask_chaotic, badge, card_grid, card_icon, muted, section_heading
 from gtt_config import load_prefs, update_prefs
 from gtt_i18n import _
+from gtt_info import info_button
 
 ALL = "all"
 # the saved answer: True, False, or missing as long as the user was never asked
@@ -75,9 +77,9 @@ class GamesPage(Gtk.Box):
 
     def _gamemode_row(self):
         self._gamemode_box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=10)
-        self._gamemode_box.append(Gtk.Label(label=_("Start the games on this page with GameMode"), xalign=0, wrap=True,
-                                            hexpand=True))
-        self._gamemode_switch = Gtk.Switch(valign=Gtk.Align.CENTER)
+        self._gamemode_box.append(Gtk.Label(label=_("Start the games on this page with GameMode"), xalign=0, wrap=True))
+        self._gamemode_box.append(info_button("GameMode", gtt_explain.GAMEMODE))
+        self._gamemode_switch = Gtk.Switch(valign=Gtk.Align.CENTER, halign=Gtk.Align.END, hexpand=True)
         self._gamemode_switch.connect("notify::active", self._on_gamemode)
         self._gamemode_box.append(self._gamemode_switch)
         return self._gamemode_box
@@ -216,12 +218,12 @@ class GamesPage(Gtk.Box):
         elif state.in_repos:
             buttons.append(self._button(_("Install"), lambda: self._start(gtt_games.install_plan(game)), True))
         elif state.needs == gtt_games.CHAOTIC:
-            text.append(badge(_("In the chaotic-aur repository"), "gttp-badge-chaotic"))
+            text.append(badge(_("In the chaotic-aur repository"), "gttp-badge-chaotic", gtt_explain.CHAOTIC))
             turn_on = self._button(_("Turn on chaotic-aur"), None, True)
             turn_on.connect("clicked", lambda w: ask_chaotic(w, lambda: self._start(gtt_games.chaotic_plan())))
             buttons.append(turn_on)
         else:
-            text.append(badge(_("In the AUR"), "gttp-badge-aur"))
+            text.append(badge(_("In the AUR"), "gttp-badge-aur", gtt_explain.AUR))
             if gtt_games.pamac_available():
                 buttons.append(self._button(_("Open in pamac"), lambda: gtt_games.open_pamac(package=game.package)))
             else:

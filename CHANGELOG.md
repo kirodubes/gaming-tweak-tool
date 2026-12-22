@@ -2,6 +2,18 @@
 
 ## 2026.12.22
 
+### An i that explains every technical name
+
+- **What changed:** a faint i in a thin circle next to the technical names; a click opens a bubble with three plain
+  answers: what it is, when you need it, what happens if you skip it (Erik: the app gets technical fast; the i should be
+  almost invisible). On the Steam page, the GameMode switch of the Games page and the chaotic-aur and AUR labels. Empty tick boxes get a thin border: some dark themes hardly show them.
+- **Technical details:** `gtt_info.info_button` draws the i itself in the theme's text colour (no icon theme involved), CSS
+  opacity 0.45, full on hover and keyboard focus. Texts live in `gtt_explain.py`; the same
+  words are reused where the answer is the same. 108 new texts in 13 languages.
+  The greyed Premium pages have new pictures (Game mode now has three).
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_info.py,gtt_explain.py,gtt_cards.py,gtt_games_page.py,gtt_gui.py,gtt.css}`,
+  `usr/share/gaming-tweak-tool/previews/premium/*`, `po/*`, `usr/share/locale/*`, `CLAUDE.md`, `CHANGELOG.md`
+
 ### Games page asks whether games start with GameMode
 
 - **What changed:** the first **Play** explains GameMode and asks yes or no; the answer is kept, and a switch on the page

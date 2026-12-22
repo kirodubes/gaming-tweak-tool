@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 09:31+0100\n"
+"POT-Creation-Date: 2026-12-22 09:44+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,55 +17,55 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:44
-#: usr/share/gaming-tweak-tool/gtt_gui.py:192
+#: usr/share/gaming-tweak-tool/gtt_cards.py:45
+#: usr/share/gaming-tweak-tool/gtt_gui.py:206
 msgid "Details"
 msgstr "详情"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:45
-#: usr/share/gaming-tweak-tool/gtt_cards.py:58
-#: usr/share/gaming-tweak-tool/gtt_cards.py:76
-#: usr/share/gaming-tweak-tool/gtt_gui.py:193
-#: usr/share/gaming-tweak-tool/gtt_gui.py:296
+#: usr/share/gaming-tweak-tool/gtt_cards.py:46
+#: usr/share/gaming-tweak-tool/gtt_cards.py:59
+#: usr/share/gaming-tweak-tool/gtt_cards.py:77
+#: usr/share/gaming-tweak-tool/gtt_gui.py:207
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Hide"
 msgstr "隐藏"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:58
-#: usr/share/gaming-tweak-tool/gtt_gui.py:296
+#: usr/share/gaming-tweak-tool/gtt_cards.py:59
+#: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Show"
 msgstr "显示"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:74
-#: usr/share/gaming-tweak-tool/gtt_gui.py:310
+#: usr/share/gaming-tweak-tool/gtt_cards.py:75
+#: usr/share/gaming-tweak-tool/gtt_gui.py:324
 msgid "This runs, in order:"
 msgstr "将按顺序执行："
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:83
-#: usr/share/gaming-tweak-tool/gtt_gui.py:320
+#: usr/share/gaming-tweak-tool/gtt_cards.py:84
+#: usr/share/gaming-tweak-tool/gtt_gui.py:334
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "第 {n}/{total} 步：{text}"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:93
-#: usr/share/gaming-tweak-tool/gtt_gui.py:334
+#: usr/share/gaming-tweak-tool/gtt_cards.py:94
+#: usr/share/gaming-tweak-tool/gtt_gui.py:348
 msgid "Stopped: this step failed or was cancelled."
 msgstr "已停止：此步骤失败或已取消。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:96
-#: usr/share/gaming-tweak-tool/gtt_gui.py:337
+#: usr/share/gaming-tweak-tool/gtt_cards.py:97
+#: usr/share/gaming-tweak-tool/gtt_gui.py:351
 msgid "Done."
 msgstr "完成。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:96
-#: usr/share/gaming-tweak-tool/gtt_gui.py:337
+#: usr/share/gaming-tweak-tool/gtt_cards.py:97
+#: usr/share/gaming-tweak-tool/gtt_gui.py:351
 msgid "Stopped: see the details below."
 msgstr "已停止：请查看下方详情。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:131
+#: usr/share/gaming-tweak-tool/gtt_cards.py:132
 msgid "Turn on the chaotic-aur repository?"
 msgstr "启用 chaotic-aur 软件仓库吗？"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:132
+#: usr/share/gaming-tweak-tool/gtt_cards.py:133
 msgid ""
 "chaotic-aur is a community repository with ready-built packages from the "
 "AUR, used by many Arch users. Kiro and Arch Linux do not check its packages. "
@@ -76,13 +76,112 @@ msgstr ""
 "用。Kiro 和 Arch Linux 不检查它的软件包。它会被添加到 /etc/pacman.conf；你可"
 "以在 archlinux-tweak-tool 中再次关闭它。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:135
+#: usr/share/gaming-tweak-tool/gtt_cards.py:136
 msgid "Cancel"
 msgstr "取消"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:135
+#: usr/share/gaming-tweak-tool/gtt_cards.py:136
 msgid "Turn on"
 msgstr "启用"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:8
+msgid ""
+"A small free program that puts your computer at full speed while you play, "
+"and puts everything back when you quit."
+msgstr "一个小巧的免费程序，会在您游戏时让电脑全速运行，退出后恢复原状。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:10
+msgid "Your computer saves power when it can, like most laptops."
+msgstr "与大多数笔记本电脑一样，您的电脑会尽可能省电。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:11
+msgid "Your games work the same, perhaps a little less smooth."
+msgstr "游戏照常运行，可能稍微不那么流畅。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:14
+msgid ""
+"A part of Arch Linux's program collection with 32-bit programs, an older "
+"kind. Steam is one of them."
+msgstr ""
+"Arch Linux 软件集合中存放 32 位程序的部分，这是一种较旧的程序。Steam 就是其中"
+"之一。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:16
+msgid "You want Steam."
+msgstr "您想使用 Steam。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:17
+msgid "Steam cannot be installed. Nothing else on your computer needs it."
+msgstr "无法安装 Steam。电脑上的其他程序都不需要它。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:18
+msgid "The software that lets Linux work with your graphics card."
+msgstr "让 Linux 能够使用显卡的软件。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:19
+msgid "Always. With a green tick here there is nothing to do."
+msgstr "始终需要。如果这里有绿色对勾，就无需操作。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:20
+msgid "Games are very slow or do not start."
+msgstr "游戏会非常慢或无法启动。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:21
+msgid ""
+"The same graphics driver once more, for Steam itself and for older games."
+msgstr "同一个显卡驱动的另一份，供 Steam 本身和较旧的游戏使用。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:22
+msgid "You want Steam. The Set up Steam button installs the right ones."
+msgstr "您想使用 Steam。“设置 Steam”按钮会安装合适的驱动。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:23
+msgid "Steam or older games do not start."
+msgstr "Steam 或较旧的游戏无法启动。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:24
+msgid ""
+"Steam expects American English on every computer, as a reserve language."
+msgstr "Steam 要求每台电脑都有美式英语作为备用语言。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:25
+msgid "You want Steam. Your own language does not change."
+msgstr "您想使用 Steam。您自己的语言不会改变。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:26
+msgid "Steam can show warnings or strange characters."
+msgstr "Steam 可能会显示警告或奇怪的字符。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:29
+msgid ""
+"An extra program collection for Arch Linux, run by volunteers. It has ready-"
+"made programs that Arch itself does not offer."
+msgstr ""
+"由志愿者维护的 Arch Linux 额外软件集合，其中有 Arch 本身不提供的现成程序。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:31
+msgid ""
+"You want a program with this label. The app asks before it turns the "
+"collection on."
+msgstr "您想要带有此标签的程序。应用会先询问，再启用该集合。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:32
+#: usr/share/gaming-tweak-tool/gtt_explain.py:35
+msgid "You cannot install the programs with this label. Everything else works."
+msgstr "您无法安装带有此标签的程序。其他一切正常。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:33
+msgid ""
+"A collection of recipes by Arch users. Your computer builds the program "
+"itself from such a recipe."
+msgstr "由 Arch 用户编写的配方集合。您的电脑会按照配方自行构建程序。"
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:34
+msgid ""
+"You want a program with this label. Building can take a while, and nobody "
+"checks every recipe."
+msgstr ""
+"您想要带有此标签的程序。构建可能需要一些时间，而且并非每个配方都有人检查。"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:13
 msgid ""
@@ -387,26 +486,26 @@ msgstr "在 GOG 或 Steam 购买并安装《晨风》；OpenMW 启动器会找�
 msgid "Turn on the chaotic-aur repository"
 msgstr "启用 chaotic-aur 软件仓库"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:52
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:54
 msgid "All games"
 msgstr "全部游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:66
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:68
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
 msgstr ""
 "这些游戏是我们从 Arch 软件仓库和 chaotic-aur 中挑选的。更多游戏只需一次搜索。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:71
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:73
 msgid "More games in pamac"
 msgstr "在 pamac 中查找更多游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:78
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:80
 msgid "Start the games on this page with GameMode"
 msgstr "使用 GameMode 启动本页的游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:108
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:110
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -415,103 +514,103 @@ msgstr ""
 "GameMode 是一个小巧的免费程序，会在您游戏时让电脑全速运行，退出后恢复原状。以"
 "后可以用本页的开关更改。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:112
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
 msgstr "GameMode 尚未安装。如果选择“是”，会先更新系统并安装 GameMode。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:114
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:116
 msgid "Start games with GameMode?"
 msgstr "使用 GameMode 启动游戏吗？"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "No"
 msgstr "否"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid "Yes"
 msgstr "是"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:214
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:216
 msgid "Play"
 msgstr "开始游戏"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:215
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:217
 msgid "Remove"
 msgstr "移除"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:217
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
 msgid "Install"
 msgstr "安装"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:221
 msgid "In the chaotic-aur repository"
 msgstr "在 chaotic-aur 软件仓库中"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:220
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:222
 msgid "Turn on chaotic-aur"
 msgstr "启用 chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:224
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:226
 msgid "In the AUR"
 msgstr "在 AUR 中"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:226
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:228
 msgid "Open in pamac"
 msgstr "在 pamac 中打开"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:228
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:230
 msgid "Install pamac or another AUR helper to build it."
 msgstr "安装 pamac 或其他 AUR 助手来构建它。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:237
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:239
 msgid "Needs files from the original game"
 msgstr "需要原版游戏的文件"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:241
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:243
 msgid "Where to get them?"
 msgstr "在哪里获取？"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:24
-#: usr/share/gaming-tweak-tool/gtt_gui.py:25
-#, python-brace-format
-msgid "Installing {pkg} ({n} of {total})"
-msgstr "正在安装 {pkg}（{n}/{total}）"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:26
 #: usr/share/gaming-tweak-tool/gtt_gui.py:27
 #, python-brace-format
+msgid "Installing {pkg} ({n} of {total})"
+msgstr "正在安装 {pkg}（{n}/{total}）"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:28
+#: usr/share/gaming-tweak-tool/gtt_gui.py:29
+#, python-brace-format
 msgid "Updating {pkg} ({n} of {total})"
 msgstr "正在更新 {pkg}（{n}/{total}）"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:28
+#: usr/share/gaming-tweak-tool/gtt_gui.py:30
 #, python-brace-format
 msgid "Removing {pkg} ({n} of {total})"
 msgstr "正在移除 {pkg}（{n}/{total}）"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:40
+#: usr/share/gaming-tweak-tool/gtt_gui.py:42
 #, python-brace-format
 msgid "Downloading {pkg}…"
 msgstr "正在下载 {pkg}…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:42
+#: usr/share/gaming-tweak-tool/gtt_gui.py:44
 msgid "Refreshing the package lists…"
 msgstr "正在刷新软件包列表…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:44
+#: usr/share/gaming-tweak-tool/gtt_gui.py:46
 msgid "Checking for system updates…"
 msgstr "正在检查系统更新…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:46
+#: usr/share/gaming-tweak-tool/gtt_gui.py:48
 msgid "Finishing up…"
 msgstr "即将完成…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:48
+#: usr/share/gaming-tweak-tool/gtt_gui.py:50
 msgid "Generating the en_US.UTF-8 locale…"
 msgstr "正在生成 en_US.UTF-8 区域设置…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:67
+#: usr/share/gaming-tweak-tool/gtt_gui.py:69
 #, no-python-format
 msgid ""
 "Not installed. GameMode gives a game more CPU while it runs (gamemoderun "
@@ -520,136 +619,140 @@ msgstr ""
 "未安装。GameMode 会在游戏运行时给它更多 CPU（在 Steam 中使用 gamemoderun "
 "%command%）。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:70
+#: usr/share/gaming-tweak-tool/gtt_gui.py:130
 msgid "Installed"
 msgstr "已安装"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
+#: usr/share/gaming-tweak-tool/gtt_gui.py:70
 msgid "service off"
 msgstr "服务已关闭"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:68
+#: usr/share/gaming-tweak-tool/gtt_gui.py:70
 msgid "service on"
 msgstr "服务已开启"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:70
+#: usr/share/gaming-tweak-tool/gtt_gui.py:72
 msgid "ananicy-cpp is still running: set up GameMode again to turn it off"
 msgstr "ananicy-cpp 仍在运行：请重新设置 GameMode 以关闭它"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:72
+#: usr/share/gaming-tweak-tool/gtt_gui.py:74
 msgid "ananicy-cpp turned off by GTT"
 msgstr "ananicy-cpp 已由 GTT 关闭"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:97
-#: usr/share/gaming-tweak-tool/gtt_gui.py:99
+#: usr/share/gaming-tweak-tool/gtt_gui.py:103
+#: usr/share/gaming-tweak-tool/gtt_gui.py:111
+#: usr/share/gaming-tweak-tool/gtt_gui.py:113
 msgid "32-bit repository (multilib)"
 msgstr "32 位软件源（multilib）"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:97
-msgid "On"
-msgstr "开启"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:99
-msgid "Off. Steam needs it. Kiro keeps it off by default."
-msgstr "关闭。Steam 需要它。Kiro 默认关闭它。"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:100
-msgid "No graphics card found"
-msgstr "未找到显卡"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:101
-msgid "Graphics"
-msgstr "显卡"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:102
-msgid "No driver packages found"
-msgstr "未找到驱动软件包"
-
 #: usr/share/gaming-tweak-tool/gtt_gui.py:104
-#, python-brace-format
-msgid "kiro-hwd profile: {profile}"
-msgstr "kiro-hwd 配置：{profile}"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:105
+#: usr/share/gaming-tweak-tool/gtt_gui.py:119
 msgid "Drivers"
 msgstr "驱动"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:107
-#: usr/share/gaming-tweak-tool/gtt_gui.py:109
+#: usr/share/gaming-tweak-tool/gtt_gui.py:105
+#: usr/share/gaming-tweak-tool/gtt_gui.py:121
+#: usr/share/gaming-tweak-tool/gtt_gui.py:123
 msgid "32-bit drivers"
 msgstr "32 位驱动"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:107
-#, python-brace-format
-msgid "Missing: {pkgs}"
-msgstr "缺少：{pkgs}"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:109
-msgid "Match the installed drivers"
-msgstr "与已安装的驱动匹配"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:111
-msgid "Driver versions"
-msgstr "驱动版本"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:111
-#, python-brace-format
-msgid "{a} {va} and {b} {vb} differ: update the system"
-msgstr "{a} {va} 与 {b} {vb} 不一致：请更新系统"
-
-#: usr/share/gaming-tweak-tool/gtt_gui.py:115
+#: usr/share/gaming-tweak-tool/gtt_gui.py:106
+#: usr/share/gaming-tweak-tool/gtt_gui.py:129
 #: usr/share/gaming-tweak-tool/gtt_header.py:68
 msgid "Language"
 msgstr "语言"
 
+#: usr/share/gaming-tweak-tool/gtt_gui.py:111
+msgid "On"
+msgstr "开启"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:113
+msgid "Off. Steam needs it. Kiro keeps it off by default."
+msgstr "关闭。Steam 需要它。Kiro 默认关闭它。"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:114
+msgid "No graphics card found"
+msgstr "未找到显卡"
+
 #: usr/share/gaming-tweak-tool/gtt_gui.py:115
+msgid "Graphics"
+msgstr "显卡"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+msgid "No driver packages found"
+msgstr "未找到驱动软件包"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:118
+#, python-brace-format
+msgid "kiro-hwd profile: {profile}"
+msgstr "kiro-hwd 配置：{profile}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:121
+#, python-brace-format
+msgid "Missing: {pkgs}"
+msgstr "缺少：{pkgs}"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:123
+msgid "Match the installed drivers"
+msgstr "与已安装的驱动匹配"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:125
+msgid "Driver versions"
+msgstr "驱动版本"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:125
+#, python-brace-format
+msgid "{a} {va} and {b} {vb} differ: update the system"
+msgstr "{a} {va} 与 {b} {vb} 不一致：请更新系统"
+
+#: usr/share/gaming-tweak-tool/gtt_gui.py:129
 msgid "en_US.UTF-8 is not generated. Steam needs it; your own language stays."
 msgstr "未生成 en_US.UTF-8。Steam 需要它；你自己的语言保持不变。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:130
 msgid "Not installed"
 msgstr "未安装"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:116
+#: usr/share/gaming-tweak-tool/gtt_gui.py:130
 #: usr/share/gaming-tweak-tool/gtt_shell.py:31
 msgid "Steam"
 msgstr "Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:118
+#: usr/share/gaming-tweak-tool/gtt_gui.py:132
 msgid "Known issue"
 msgstr "已知问题"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:136
+#: usr/share/gaming-tweak-tool/gtt_gui.py:150
 msgid "Set up Steam"
 msgstr "设置 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:139
+#: usr/share/gaming-tweak-tool/gtt_gui.py:153
 msgid "Remove Steam"
 msgstr "移除 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:141
+#: usr/share/gaming-tweak-tool/gtt_gui.py:155
 msgid "Launch Steam"
 msgstr "启动 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:143
+#: usr/share/gaming-tweak-tool/gtt_gui.py:157
 msgid "Check again"
 msgstr "重新检查"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:149
+#: usr/share/gaming-tweak-tool/gtt_gui.py:163
 msgid ""
 "Set up Steam also updates your whole system first, as Arch Linux requires."
 msgstr "按照 Arch Linux 的要求，“设置 Steam”会先更新整个系统。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:163
+#: usr/share/gaming-tweak-tool/gtt_gui.py:177
 msgid "Set up GameMode"
 msgstr "设置 GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:167
+#: usr/share/gaming-tweak-tool/gtt_gui.py:181
 msgid "Remove GameMode"
 msgstr "移除 GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:180
+#: usr/share/gaming-tweak-tool/gtt_gui.py:194
 msgid ""
 "Games with anti-cheat (Easy Anti-Cheat, BattlEye) run on Linux only when "
 "their maker allows it. Check a game before you buy it:"
@@ -657,38 +760,38 @@ msgstr ""
 "带反作弊 (Easy Anti-Cheat、BattlEye) 的游戏只有在开发商允许时才能在 Linux 上"
 "运行。购买前请先查询："
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:209
+#: usr/share/gaming-tweak-tool/gtt_gui.py:223
 msgid "Checking…"
 msgstr "正在检查…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:231
+#: usr/share/gaming-tweak-tool/gtt_gui.py:245
 msgid "GameMode"
 msgstr "GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:234
+#: usr/share/gaming-tweak-tool/gtt_gui.py:248
 msgid "Not ready for Steam yet"
 msgstr "尚未准备好运行 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:234
+#: usr/share/gaming-tweak-tool/gtt_gui.py:248
 msgid "Ready for Steam"
 msgstr "已准备好运行 Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:252
+#: usr/share/gaming-tweak-tool/gtt_gui.py:266
 msgid ""
 "Steam is starting. Please be patient: the first start downloads Steam's own "
 "update, which can take a few minutes."
 msgstr ""
 "Steam 正在启动。请耐心等待：首次启动会下载 Steam 自身的更新，可能需要几分钟。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:263
+#: usr/share/gaming-tweak-tool/gtt_gui.py:277
 msgid "Steam is running."
 msgstr "Steam 正在运行。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:267
+#: usr/share/gaming-tweak-tool/gtt_gui.py:281
 msgid "Steam is updating itself and getting ready. Please be patient…"
 msgstr "Steam 正在更新自身并做准备。请耐心等待…"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:270
+#: usr/share/gaming-tweak-tool/gtt_gui.py:284
 msgid ""
 "Steam has not shown its window after 10 minutes. Check your internet "
 "connection, or start Steam from a terminal to see what it says."
@@ -696,7 +799,7 @@ msgstr ""
 "10 分钟后 Steam 仍未显示窗口。请检查网络连接，或在终端中启动 Steam 查看它的输"
 "出。"
 
-#: usr/share/gaming-tweak-tool/gtt_gui.py:286
+#: usr/share/gaming-tweak-tool/gtt_gui.py:300
 msgid ""
 "Your NVIDIA card uses the 580xx driver, which is not in Arch's own repos. "
 "Add the chaotic-aur repository (or cachyos) first, then check again."
@@ -775,6 +878,23 @@ msgstr "支持 Kiro 的开发"
 #: usr/share/gaming-tweak-tool/gtt_header.py:162
 msgid "Quit"
 msgstr "退出"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:35
+msgid "And if you skip it?"
+msgstr "如果不用它呢？"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:35
+msgid "What is it?"
+msgstr "它是什么？"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:35
+msgid "When do you need it?"
+msgstr "什么时候需要它？"
+
+#: usr/share/gaming-tweak-tool/gtt_info.py:43
+#: usr/share/gaming-tweak-tool/gtt_info.py:45
+msgid "What is this?"
+msgstr "这是什么？"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:41
 msgid "Premium"

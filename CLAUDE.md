@@ -28,6 +28,9 @@ Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arc
   chaotic-aur** (asks first; helper `chaotic-on`, ATT's mechanics, the keyring/mirrorlist packages in
   `usr/share/gaming-tweak-tool/chaotic/` copied from ATT), others open in pamac; **More games in pamac** opens pamac's
   search. Every game package goes on the helper allowlist (a test checks it, and that each game has an icon).
+- **Every technical name gets an i** (`gtt_info.info_button`, Erik, 2026-12-22): three plain answers in `gtt_explain.py`
+  (what it is, when you need it, what if you skip it), no jargon. The i stays faint. `gtt_info.py` and `gtt_explain.py`
+  are byte-identical in both apps.
 - `gtt_cards.py` (card icon, grid, heading, badge, run panel, the chaotic-aur question) is byte-identical in both apps.
 - The top row (title, Steam version, language, ♥ Support, Quit) in `gtt_header.py` is the shared tweak-tool pattern, copied from fish-tweak-tool: keep it in step with the other tools.
 

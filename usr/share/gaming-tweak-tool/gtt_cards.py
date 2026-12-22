@@ -14,6 +14,7 @@ from gi.repository import GLib, Gtk
 
 import gtt_gui
 from gtt_i18n import _
+from gtt_info import info_button
 from gtt_spinner import Spinner
 
 
@@ -144,9 +145,14 @@ def ask_chaotic(widget, on_yes):
     dialog.choose(widget.get_root(), None, done)
 
 
-def badge(text, css):
-    """A small coloured line on a card, e.g. which repository has the package."""
+def badge(text, css, answers=None):
+    """A small coloured line on a card, e.g. which repository has the package, with an i when it has answers."""
     label = Gtk.Label(label=text, xalign=0)
     label.add_css_class("gttp-badge")
     label.add_css_class(css)
-    return label
+    if not answers:
+        return label
+    row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=4)
+    row.append(label)
+    row.append(info_button(text, answers))
+    return row
