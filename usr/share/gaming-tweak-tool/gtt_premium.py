@@ -182,6 +182,12 @@ def feature_points():
             _("See what each mode changes on your computer, and what your computer does not have."),
             _("Revert All puts back everything the app changed."),
         ],
+        "saves": [
+            _("Back up the saves of your games with one click: Steam, Proton, Heroic, Lutris and native games."),
+            _("Keep the last five versions of each save and go back to any of them."),
+            _("Your current save is copied before every restore, so you can go back to it."),
+            _("Let it back up by itself every time you close a game."),
+        ],
         "tweaks": [
             _("Turn off the split-lock slowdown that hurts some games, with Revert."),
             _("A bigger shader cache for fewer stutters."),

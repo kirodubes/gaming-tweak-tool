@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 06:21+0100\n"
+"POT-Creation-Date: 2026-12-22 07:30+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -15,6 +15,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/share/gaming-tweak-tool/gtt_cards.py:43
 #: usr/share/gaming-tweak-tool/gtt_gui.py:191
@@ -877,30 +878,49 @@ msgid "Revert All puts back everything the app changed."
 msgstr "“全部还原”会恢复应用更改过的所有内容。"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:186
+msgid ""
+"Back up the saves of your games with one click: Steam, Proton, Heroic, "
+"Lutris and native games."
+msgstr "一键备份游戏存档:Steam、Proton、Heroic、Lutris 和原生游戏。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+msgid "Keep the last five versions of each save and go back to any of them."
+msgstr "保留每个存档最近的五个版本,可恢复到任意版本。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+msgid ""
+"Your current save is copied before every restore, so you can go back to it."
+msgstr "每次恢复前都会复制当前存档,您可以随时恢复它。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+msgid "Let it back up by itself every time you close a game."
+msgstr "每次关闭游戏时自动备份。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:192
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr "关闭会拖慢部分游戏的 split-lock 减速，可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:193
 msgid "A bigger shader cache for fewer stutters."
 msgstr "更大的着色器缓存，减少卡顿。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "一键从 Steam 库启动基准测试游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:191
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
 msgstr "保存带日期和备注的成绩，并与我们自己测试电脑的成绩对照。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:200
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr "应用和 Steam 的版本、显卡和驱动一目了然。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "每项设置的存放位置，并附有打开其文件夹的按钮。"
 
@@ -968,30 +988,38 @@ msgid ""
 msgstr "将整台电脑调整为适合玩游戏，可手动或随每个游戏启动，并可全部撤销。"
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:54
+msgid "Copy the saves of your games to a safe place, and put them back."
+msgstr "将游戏存档复制到安全的地方,并可随时恢复。"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+msgid "Save games"
+msgstr "游戏存档"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "让游戏更流畅的可选调整,每项都可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Tweaks"
 msgstr "调整"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:60
 msgid "Benchmarks"
 msgstr "基准测试"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:60
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "从Steam游戏库运行基准测试游戏,并保存你的成绩。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:59
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "Status"
 msgstr "状态"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:59
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "What is installed, and where this app keeps its settings."
 msgstr "已安装的内容，以及此应用保存设置的位置。"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:99
+#: usr/share/gaming-tweak-tool/gtt_shell.py:102
 msgid "Search"
 msgstr "搜索"
 

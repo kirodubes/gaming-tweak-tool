@@ -51,6 +51,9 @@ def _pages():
         ("modes", _("Game mode"), _("Set the whole computer for playing, by hand or with every game, and undo it all."),
          "game mode gamemode performance balanced quiet power profile governor energy epp revert all undo silent "
          "battery laptop premium", premium("modes")),
+        ("saves", _("Save games"), _("Copy the saves of your games to a safe place, and put them back."),
+         "save saves savegame backup restore ludusavi proton prefix wine cloud copy progress premium",
+         premium("saves")),
         ("tweaks", _("Tweaks"), _("Optional tweaks for smoother games, each with Revert."),
          "split lock sysctl shader cache mesa nvidia stutter premium",
          premium("tweaks")),

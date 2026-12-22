@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 06:21+0100\n"
+"POT-Creation-Date: 2026-12-22 07:30+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -920,19 +920,42 @@ msgid "Revert All puts back everything the app changed."
 msgstr "Tümünü geri al, uygulamanın değiştirdiği her şeyi geri getirir."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:186
+msgid ""
+"Back up the saves of your games with one click: Steam, Proton, Heroic, "
+"Lutris and native games."
+msgstr ""
+"Oyunlarınızın kayıtlarını tek tıkla yedekleyin: Steam, Proton, Heroic, "
+"Lutris ve yerel oyunlar."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+msgid "Keep the last five versions of each save and go back to any of them."
+msgstr "Her kaydın son beş sürümünü saklayın ve istediğinize dönün."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+msgid ""
+"Your current save is copied before every restore, so you can go back to it."
+msgstr ""
+"Şu anki kaydınız her geri yüklemeden önce kopyalanır, böylece ona "
+"dönebilirsiniz."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+msgid "Let it back up by itself every time you close a game."
+msgstr "Bir oyunu her kapattığınızda kendiliğinden yedeklesin."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:192
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Bazı oyunlara zarar veren split-lock yavaşlamasını kapatın, Geri Al ile."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:193
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Daha az takılma için daha büyük bir gölgelendirici önbelleği."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Steam kitaplığınızdan bir kıyaslama oyununu tek tıkla başlatın."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:191
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -940,14 +963,14 @@ msgstr ""
 "Puanlarınızı tarih ve notla, kendi test bilgisayarlarımızın puanlarının "
 "yanında saklayın."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:200
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr ""
 "Uygulama ve Steam sürümleri, ekran kartınız ve sürücüleriniz bir bakışta."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Her ayarın nerede durduğu, klasörünü açan bir düğmeyle."
 
@@ -1019,32 +1042,41 @@ msgstr ""
 "hepsini geri alın."
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:54
+msgid "Copy the saves of your games to a safe place, and put them back."
+msgstr ""
+"Oyunlarınızın kayıtlarını güvenli bir yere kopyalayın ve geri yükleyin."
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+msgid "Save games"
+msgstr "Oyun kayıtları"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "Daha akıcı oyunlar için isteğe bağlı ayarlar, her birinde Geri al var."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Tweaks"
 msgstr "İnce ayarlar"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:60
 msgid "Benchmarks"
 msgstr "Karşılaştırma testleri"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:60
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr ""
 "Steam kitaplığınızdan bir karşılaştırma oyunu çalıştırın ve puanlarınızı "
 "saklayın."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:59
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "Status"
 msgstr "Durum"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:59
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Nelerin kurulu olduğu ve bu uygulamanın ayarlarını nerede tuttuğu."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:99
+#: usr/share/gaming-tweak-tool/gtt_shell.py:102
 msgid "Search"
 msgstr "Ara"
 

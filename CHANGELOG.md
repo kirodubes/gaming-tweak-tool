@@ -2,6 +2,14 @@
 
 ## 2026.12.22
 
+### Greyed Save games page with its pictures
+
+- **What changed:** Premium's new Save games page (backup and restore of save games, also after each game) is in the
+  sidebar as a greyed page with four bullet points and two pictures.
+- **Technical details:** the Chinese catalog had no `Plural-Forms` line in its header; added.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_shell.py,gtt_premium.py}`,
+  `usr/share/gaming-tweak-tool/previews/premium/saves-{1,2}.png` (new), `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Greyed Game mode page with its pictures
 
 - **What changed:** Premium's new Game mode page (three modes, start with every game, Revert All) is in the sidebar as
