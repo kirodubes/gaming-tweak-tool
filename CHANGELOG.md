@@ -8,7 +8,7 @@
   and Status show their new i; Tweaks shows its new switches; Monitor shows the new switch that opens it by itself when a
   game starts, and its text says so. Goes out with the next real update.
 - **Files Modified:** `usr/share/gaming-tweak-tool/previews/premium/{mangohud,pads,monitor-1,monitor-2,monitor-3,monitor-4,
-  saves-2,tweaks,bench,status}.png`,
+  modes-*,saves-2,tweaks,bench,status}.png`,
   `usr/share/gaming-tweak-tool/gtt_shell.py` (the Tweaks line), `usr/share/gaming-tweak-tool/gtt_premium.py`, `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
 
 ### Benchmarks, Controllers and Status pictures retaken
