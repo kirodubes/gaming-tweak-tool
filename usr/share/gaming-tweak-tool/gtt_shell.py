@@ -48,8 +48,11 @@ def _pages():
         ("monitor", _("Monitor"), _("Processor, graphics card, memory and temperatures, live while you play."),
          "monitor cpu gpu temperature load usage memory ram vram graph chart fps full screen second screen premium",
          premium("monitor")),
+        ("modes", _("Game mode"), _("Set the whole computer for playing, by hand or with every game, and undo it all."),
+         "game mode gamemode performance balanced quiet power profile governor energy epp revert all undo silent "
+         "battery laptop premium", premium("modes")),
         ("tweaks", _("Tweaks"), _("Optional tweaks for smoother games, each with Revert."),
-         "split lock sysctl shader cache mesa nvidia stutter performance power profile balanced premium",
+         "split lock sysctl shader cache mesa nvidia stutter premium",
          premium("tweaks")),
         ("bench", _("Benchmarks"), _("Run a benchmark game from your Steam library and keep your scores."),
          "benchmark score fps resident evil tomb raider results premium", premium("bench")),

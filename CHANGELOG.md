@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.22
+
+### Greyed Game mode page with its pictures
+
+- **What changed:** Premium's new Game mode page (three modes, start with every game, Revert All) is in the sidebar as
+  a greyed page with four bullet points and two pictures. The Tweaks page lost its power-profile bullet and its
+  picture was retaken: that part moved to Game mode in Premium.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_shell.py,gtt_premium.py}`,
+  `usr/share/gaming-tweak-tool/previews/premium/{modes-1,modes-2,tweaks}.png`, `po/*`, `usr/share/locale/*`,
+  `CHANGELOG.md`
+
 ## 2026.12.21
 
 ### Monitor pictures: System, Black, own ring colours and tile order

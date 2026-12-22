@@ -176,10 +176,15 @@ def feature_points():
             _("Sixteen colour looks, dark and light, or the colours of your own desktop theme."),
             _("Give each ring its own colour and drag the tiles into the order you like."),
         ],
+        "modes": [
+            _("Maximum performance, Balanced or Quiet: one click sets the whole computer."),
+            _("Start a mode with every game: your own setting comes back when you close it."),
+            _("See what each mode changes on your computer, and what your computer does not have."),
+            _("Revert All puts back everything the app changed."),
+        ],
         "tweaks": [
             _("Turn off the split-lock slowdown that hurts some games, with Revert."),
             _("A bigger shader cache for fewer stutters."),
-            _("Switch the power profile between Balanced and Performance."),
         ],
         "bench": [
             _("Start a benchmark game from your Steam library with one click."),

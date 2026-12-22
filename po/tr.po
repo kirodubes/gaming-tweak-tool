@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 08:25+0100\n"
+"POT-Creation-Date: 2026-12-22 06:21+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -894,23 +894,45 @@ msgstr ""
 "Her halkaya kendi rengini verin ve kutucukları istediğiniz sıraya sürükleyin."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:180
+msgid ""
+"Maximum performance, Balanced or Quiet: one click sets the whole computer."
+msgstr ""
+"En yüksek performans, Dengeli veya Sessiz: tek tıklama bütün bilgisayarı "
+"ayarlar."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+msgid ""
+"Start a mode with every game: your own setting comes back when you close it."
+msgstr ""
+"Her oyunla birlikte bir mod başlatın: oyunu kapattığınızda kendi ayarınız "
+"geri gelir."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+msgid ""
+"See what each mode changes on your computer, and what your computer does not "
+"have."
+msgstr ""
+"Her modun bilgisayarınızda neyi değiştirdiğini ve bilgisayarınızda neyin "
+"olmadığını görün."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+msgid "Revert All puts back everything the app changed."
+msgstr "Tümünü geri al, uygulamanın değiştirdiği her şeyi geri getirir."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:186
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Bazı oyunlara zarar veren split-lock yavaşlamasını kapatın, Geri Al ile."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Daha az takılma için daha büyük bir gölgelendirici önbelleği."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
-msgid "Switch the power profile between Balanced and Performance."
-msgstr "Güç profilini Dengeli ile Performans arasında değiştirin."
-
-#: usr/share/gaming-tweak-tool/gtt_premium.py:185
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Steam kitaplığınızdan bir kıyaslama oyununu tek tıkla başlatın."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:186
+#: usr/share/gaming-tweak-tool/gtt_premium.py:191
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -918,14 +940,14 @@ msgstr ""
 "Puanlarınızı tarih ve notla, kendi test bilgisayarlarımızın puanlarının "
 "yanında saklayın."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:194
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr ""
 "Uygulama ve Steam sürümleri, ekran kartınız ve sürücüleriniz bir bakışta."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Her ayarın nerede durduğu, klasörünü açan bir düğmeyle."
 
@@ -985,32 +1007,44 @@ msgid "Processor, graphics card, memory and temperatures, live while you play."
 msgstr "Oynarken işlemci, ekran kartı, bellek ve sıcaklıklar canlı olarak."
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:51
+msgid "Game mode"
+msgstr "Oyun modu"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+msgid ""
+"Set the whole computer for playing, by hand or with every game, and undo it "
+"all."
+msgstr ""
+"Bütün bilgisayarı oyun için ayarlayın, elle veya her oyunla birlikte, sonra "
+"hepsini geri alın."
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Optional tweaks for smoother games, each with Revert."
 msgstr "Daha akıcı oyunlar için isteğe bağlı ayarlar, her birinde Geri al var."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Tweaks"
 msgstr "İnce ayarlar"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Benchmarks"
 msgstr "Karşılaştırma testleri"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr ""
 "Steam kitaplığınızdan bir karşılaştırma oyunu çalıştırın ve puanlarınızı "
 "saklayın."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:56
+#: usr/share/gaming-tweak-tool/gtt_shell.py:59
 msgid "Status"
 msgstr "Durum"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:56
+#: usr/share/gaming-tweak-tool/gtt_shell.py:59
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Nelerin kurulu olduğu ve bu uygulamanın ayarlarını nerede tuttuğu."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:96
+#: usr/share/gaming-tweak-tool/gtt_shell.py:99
 msgid "Search"
 msgstr "Ara"
 
@@ -1045,12 +1079,3 @@ msgstr ""
 #: po/gaming-tweak-tool.desktop.in:10
 msgid "steam;gaming;multilib;lib32;gamemode;"
 msgstr "steam;oyun;gaming;multilib;lib32;gamemode;"
-
-#~ msgid "Three presets for the on-screen display, with Revert."
-#~ msgstr "Ekrandaki gösterge için üç hazır ayar, Geri al ile."
-
-#~ msgid "Split-lock, shader cache and the power profile."
-#~ msgstr "Split-lock, gölgelendirici önbelleği ve güç profili."
-
-#~ msgid "Tweaks & performance mode"
-#~ msgstr "Ayarlar ve performans modu"
