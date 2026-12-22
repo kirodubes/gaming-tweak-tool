@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 09:44+0100\n"
+"POT-Creation-Date: 2026-12-22 10:40+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1257,8 +1257,10 @@ msgid "Save games"
 msgstr "Parties sauvegardées"
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:57
-msgid "Optional tweaks for smoother games, each with Revert."
-msgstr "Réglages facultatifs pour des jeux plus fluides, chacun avec Annuler."
+msgid "Optional tweaks for smoother games. Switch them on and off as you like."
+msgstr ""
+"Des réglages facultatifs pour des jeux plus fluides. Activez-les et "
+"désactivez-les à votre guise."
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Tweaks"

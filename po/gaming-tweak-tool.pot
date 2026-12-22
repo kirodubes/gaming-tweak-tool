@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 09:49+0100\n"
+"POT-Creation-Date: 2026-12-22 10:40+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1117,7 +1117,7 @@ msgid "Save games"
 msgstr ""
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:57
-msgid "Optional tweaks for smoother games, each with Revert."
+msgid "Optional tweaks for smoother games. Switch them on and off as you like."
 msgstr ""
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:57

@@ -54,7 +54,7 @@ def _pages():
         ("saves", _("Save games"), _("Copy the saves of your games to a safe place, and put them back."),
          "save saves savegame backup restore ludusavi proton prefix wine cloud copy progress premium",
          premium("saves")),
-        ("tweaks", _("Tweaks"), _("Optional tweaks for smoother games, each with Revert."),
+        ("tweaks", _("Tweaks"), _("Optional tweaks for smoother games. Switch them on and off as you like."),
          "split lock sysctl shader cache mesa nvidia stutter premium",
          premium("tweaks")),
         ("bench", _("Benchmarks"), _("Run a benchmark game from your Steam library and keep your scores."),
