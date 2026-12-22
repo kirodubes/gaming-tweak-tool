@@ -10,7 +10,7 @@ from pathlib import Path
 import gi
 
 gi.require_version("Gtk", "4.0")
-from gi.repository import GLib, Gtk
+from gi.repository import GLib, Gtk, Pango
 
 import gtt_gui
 from gtt_i18n import _
@@ -68,6 +68,7 @@ class RunPanel(Gtk.Box):
         if self._card_line:
             spinner, label = self._card_line
             label.set_text(text)
+            label.set_tooltip_text(text)
             spinner.set_spinning(busy)
         return False
 
@@ -75,11 +76,14 @@ class RunPanel(Gtk.Box):
         """The activity line for the card with this key; None when nothing runs or went wrong there."""
         if self._key is None or key != self._key:
             return None
-        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8, margin_top=4)
+        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6, valign=Gtk.Align.CENTER, margin_start=4)
         row.add_css_class("gtt-activity")
         spinner = Spinner()
-        # capped like the description, or the card grows wider than its neighbour
-        label = Gtk.Label(label=self._activity.get_text(), xalign=0, wrap=True, max_width_chars=34)
+        # next to the button and two lines at most: all cards are as tall as the tallest, so a line below the
+        # button made every card grow and pushed the clicked one out of sight
+        label = Gtk.Label(label=self._activity.get_text(), xalign=0, wrap=True, lines=2,
+                          ellipsize=Pango.EllipsizeMode.END, max_width_chars=26)
+        label.set_tooltip_text(label.get_text())
         spinner.set_spinning(self.busy)
         row.append(spinner)
         row.append(label)

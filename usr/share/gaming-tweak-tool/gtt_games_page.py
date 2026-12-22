@@ -232,10 +232,10 @@ class GamesPage(Gtk.Box):
             else:
                 text.append(muted(_("Install pamac or another AUR helper to build it.")))
         text.append(buttons)
-        self._places[game.key] = text
+        self._places[game.key] = buttons
         line = self._panel.line_for(game.key)
         if line:
-            text.append(line)
+            buttons.append(line)
         box.append(text)
         return box
 
