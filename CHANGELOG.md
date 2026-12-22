@@ -2,6 +2,13 @@
 
 ## 2026.12.22
 
+### Record: a new greyed Premium page
+
+- **What changed:** Premium has a Record page (clips and recordings of games); this app shows it greyed, with a picture and what it
+  does. The menu changed, so all Premium pictures are new.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_shell.py,gtt_premium.py}`, `usr/share/gaming-tweak-tool/previews/premium/*`,
+  `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Games page: Installed games
 
 - **What changed:** a new chip next to All games shows only the installed games of this page (Erik), with a line of text when there

@@ -176,6 +176,13 @@ def feature_points():
             _("Sixteen colour looks, dark and light, or the colours of your own desktop theme."),
             _("Give each ring its own colour and drag the tiles into the order you like."),
         ],
+        "record": [
+            _("Something great happened? Press a key, and the last 15, 30 or 60 seconds are saved as a clip."),
+            _("Record a whole game with another key, or with a button in the full-screen Monitor."),
+            _("Your graphics card does the work, so your game stays fast."),
+            _("With the sound of the game, with your microphone too, or without sound."),
+            _("Every clip gets the name of your game and goes to the folder you choose."),
+        ],
         "modes": [
             _("Maximum performance, Balanced or Quiet: one click sets the whole computer."),
             _("Start a mode with every game: your own setting comes back when you close it."),

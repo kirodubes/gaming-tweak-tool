@@ -48,6 +48,9 @@ def _pages():
         ("monitor", _("Monitor"), _("Processor, graphics card, memory and temperatures, live while you play."),
          "monitor cpu gpu temperature load usage memory ram vram graph chart fps full screen second screen premium",
          premium("monitor")),
+        ("record", _("Record"), _("Save the great moments of your games as a clip, or record a whole game."),
+         "record recording clip clips replay video capture screen obs last seconds shadowplay key premium",
+         premium("record")),
         ("modes", _("Game mode"), _("Set the whole computer for playing, by hand or with every game, and undo it all."),
          "game mode gamemode performance balanced quiet power profile governor energy epp revert all undo silent "
          "battery laptop premium", premium("modes")),
