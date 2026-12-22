@@ -172,7 +172,7 @@ def feature_points():
         "monitor": [
             _("Ring gauges for the processor, graphics card, memory, video memory and both temperatures, live."),
             _("A bar per processor core and a chart of the last two minutes."),
-            _("Full screen with one click: keep it on a second screen while you play."),
+            _("Full screen with one click, or by itself on your second screen when a game starts."),
             _("Sixteen colour looks, dark and light, or the colours of your own desktop theme."),
             _("Give each ring its own colour and drag the tiles into the order you like."),
         ],

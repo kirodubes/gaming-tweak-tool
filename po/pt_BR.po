@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 10:40+0100\n"
+"POT-Creation-Date: 2026-12-22 11:02+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1052,8 +1052,12 @@ msgstr ""
 "Uma barra por núcleo do processador e um gráfico dos últimos dois minutos."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:175
-msgid "Full screen with one click: keep it on a second screen while you play."
-msgstr "Tela cheia com um clique: deixe em uma segunda tela enquanto joga."
+msgid ""
+"Full screen with one click, or by itself on your second screen when a game "
+"starts."
+msgstr ""
+"Tela cheia com um clique, ou sozinho na sua segunda tela quando um jogo "
+"inicia."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:176
 msgid ""

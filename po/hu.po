@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 10:40+0100\n"
+"POT-Creation-Date: 2026-12-22 11:02+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1047,9 +1047,12 @@ msgid "A bar per processor core and a chart of the last two minutes."
 msgstr "Egy sáv processzormagonként és egy grafikon az utolsó két percről."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:175
-msgid "Full screen with one click: keep it on a second screen while you play."
+msgid ""
+"Full screen with one click, or by itself on your second screen when a game "
+"starts."
 msgstr ""
-"Teljes képernyő egy kattintással: hagyd egy második képernyőn játék közben."
+"Teljes képernyő egy kattintással, vagy magától a második képernyőn, amikor "
+"elindul egy játék."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:176
 msgid ""

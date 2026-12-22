@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 10:40+0100\n"
+"POT-Creation-Date: 2026-12-22 11:02+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -994,8 +994,10 @@ msgid "A bar per processor core and a chart of the last two minutes."
 msgstr "每个处理器核心一根条形，以及最近两分钟的图表。"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:175
-msgid "Full screen with one click: keep it on a second screen while you play."
-msgstr "一键全屏：玩游戏时把它放在第二块屏幕上。"
+msgid ""
+"Full screen with one click, or by itself on your second screen when a game "
+"starts."
+msgstr "一键全屏，或在游戏启动时自动显示在您的第二块屏幕上。"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:176
 msgid ""

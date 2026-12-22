@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 10:40+0100\n"
+"POT-Creation-Date: 2026-12-22 11:02+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -964,7 +964,9 @@ msgid "A bar per processor core and a chart of the last two minutes."
 msgstr ""
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:175
-msgid "Full screen with one click: keep it on a second screen while you play."
+msgid ""
+"Full screen with one click, or by itself on your second screen when a game "
+"starts."
 msgstr ""
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:176
