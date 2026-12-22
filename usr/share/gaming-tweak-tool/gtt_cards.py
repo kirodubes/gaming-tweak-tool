@@ -31,6 +31,10 @@ class RunPanel(Gtk.Box):
     def __init__(self, on_done):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         self._on_done = on_done
+        self.busy = False
+        # the card that was clicked, and its own copy of the activity line: the panel is far below it
+        self._key = None
+        self._card_line = None
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
         self._spinner = Spinner()
         self._activity = Gtk.Label(xalign=0, wrap=True)
@@ -61,6 +65,33 @@ class RunPanel(Gtk.Box):
     def _set_activity(self, text, busy=True):
         self._activity.set_text(text)
         self._spinner.set_spinning(busy)
+        if self._card_line:
+            spinner, label = self._card_line
+            label.set_text(text)
+            spinner.set_spinning(busy)
+        return False
+
+    def line_for(self, key):
+        """The activity line for the card with this key; None when nothing runs or went wrong there."""
+        if self._key is None or key != self._key:
+            return None
+        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8, margin_top=4)
+        row.add_css_class("gtt-activity")
+        spinner = Spinner()
+        # capped like the description, or the card grows wider than its neighbour
+        label = Gtk.Label(label=self._activity.get_text(), xalign=0, wrap=True, max_width_chars=34)
+        spinner.set_spinning(self.busy)
+        row.append(spinner)
+        row.append(label)
+        self._card_line = spinner, label
+        return row
+
+    def _finish(self, failed):
+        self.busy = False
+        self._set_activity(_("Stopped: see the details below.") if failed else _("Done."), False)
+        if not failed:
+            self._key = self._card_line = None
+        self._on_done()
         return False
 
     def _append(self, text):
@@ -69,8 +100,11 @@ class RunPanel(Gtk.Box):
         self._output.scroll_to_iter(buf.get_end_iter(), 0, False, 0, 0)
         return False
 
-    def run(self, steps):
-        """Run the plan's steps one after the other off the GTK thread."""
+    def run(self, steps, key=None):
+        """Run the plan's steps one after the other off the GTK thread; key is the card that shows it too."""
+        self.busy = True
+        self._key, self._card_line = key, None
+        self._set_activity(self._head(1, steps))
         listing = "\n".join(f"{n}. {step.text}" for n, step in enumerate(steps, 1))
         self._output.get_buffer().set_text(_("This runs, in order:") + "\n" + listing + "\n")
         self._scroll.set_visible(True)
@@ -78,24 +112,26 @@ class RunPanel(Gtk.Box):
         self.set_visible(True)
         threading.Thread(target=self._run_steps, args=(steps,), daemon=True).start()
 
+    @staticmethod
+    def _head(n, steps, text=""):
+        return _("Step {n} of {total}: {text}").format(n=n, total=len(steps), text=text or steps[n - 1].text)
+
     def _run_steps(self, steps):
         failed = False
         for n, step in enumerate(steps, 1):
-            head = _("Step {n} of {total}: {text}")
-            GLib.idle_add(self._set_activity, head.format(n=n, total=len(steps), text=step.text))
+            GLib.idle_add(self._set_activity, self._head(n, steps))
             GLib.idle_add(self._append, f"\n==> {step.text}\n")
             proc = subprocess.Popen(step.argv, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             for line in proc.stdout:
                 GLib.idle_add(self._append, line)
                 text = gtt_gui.activity_for(line)
                 if text:
-                    GLib.idle_add(self._set_activity, head.format(n=n, total=len(steps), text=text))
+                    GLib.idle_add(self._set_activity, self._head(n, steps, text))
             if proc.wait() != 0:
                 GLib.idle_add(self._append, "\n" + _("Stopped: this step failed or was cancelled.") + "\n")
                 failed = True
                 break
-        GLib.idle_add(self._set_activity, _("Stopped: see the details below.") if failed else _("Done."), False)
-        GLib.idle_add(self._on_done)
+        GLib.idle_add(self._finish, failed)
 
 
 ICONS = Path(__file__).resolve().parent / "icons"

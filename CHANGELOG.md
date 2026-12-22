@@ -2,6 +2,15 @@
 
 ## 2026.12.22
 
+### Games page: the card shows that it is working
+
+- **What changed:** Install, Remove and Turn on chaotic-aur show a spinner and what happens on the card itself. It only showed at the bottom of
+  the page, below all cards (Erik: "there is no spinner next to the install"). A failed install says so on the card. Buttons also stay off
+  when a chip or the search draws the cards again during a run: a second install could be started that way.
+- **Technical details:** `RunPanel.run(steps, key)` and `RunPanel.line_for(key)`; the page keeps the box of every card in `_places`.
+- **Tested:** both pages on a virtual screen with a stand-in for the helper: running, a search during the run, done, failed, German.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_cards.py,gtt_games_page.py}`, `CHANGELOG.md`
+
 ### Record: honest about speed
 
 - **What changed:** the text said your game stays fast while recording; Cyberpunk 2077 loses 5 to 9%. It now says most games stay fast, in all

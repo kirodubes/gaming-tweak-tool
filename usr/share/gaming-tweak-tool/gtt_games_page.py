@@ -37,6 +37,8 @@ class GamesPage(Gtk.Box):
         self._query = ""
         self._states = []
         self._buttons = []
+        # card key -> the box in which its activity line comes
+        self._places = {}
         self.append(self._chips())
         self.append(self._pamac_row())
         self.append(self._gamemode_row())
@@ -137,7 +139,7 @@ class GamesPage(Gtk.Box):
         self._waiting = game
 
         def plan():
-            GLib.idle_add(self._start, gtt_gamemode.install_plan(gtt_status.check()))
+            GLib.idle_add(self._start, gtt_gamemode.install_plan(gtt_status.check()), game.key if game else None)
 
         threading.Thread(target=plan, daemon=True).start()
 
@@ -180,6 +182,7 @@ class GamesPage(Gtk.Box):
         while child := self._list.get_first_child():
             self._list.remove(child)
         self._buttons = []
+        self._places = {}
         for key, heading in gtt_games.CATEGORIES:
             cards = [s for s in states if s.game.category == key and gtt_games.is_shown(s, self._choice, self._query)]
             if not cards:
@@ -214,13 +217,13 @@ class GamesPage(Gtk.Box):
         buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6, margin_top=4)
         if state.installed:
             buttons.append(self._button(_("Play"), lambda: self._play(game), True))
-            buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game))))
+            buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game), game.key)))
         elif state.in_repos:
-            buttons.append(self._button(_("Install"), lambda: self._start(gtt_games.install_plan(game)), True))
+            buttons.append(self._button(_("Install"), lambda: self._start(gtt_games.install_plan(game), game.key), True))
         elif state.needs == gtt_games.CHAOTIC:
             text.append(badge(_("In the chaotic-aur repository"), "gttp-badge-chaotic", gtt_explain.CHAOTIC))
             turn_on = self._button(_("Turn on chaotic-aur"), None, True)
-            turn_on.connect("clicked", lambda w: ask_chaotic(w, lambda: self._start(gtt_games.chaotic_plan())))
+            turn_on.connect("clicked", lambda w: ask_chaotic(w, lambda: self._start(gtt_games.chaotic_plan(), game.key)))
             buttons.append(turn_on)
         else:
             text.append(badge(_("In the AUR"), "gttp-badge-aur", gtt_explain.AUR))
@@ -229,6 +232,10 @@ class GamesPage(Gtk.Box):
             else:
                 text.append(muted(_("Install pamac or another AUR helper to build it.")))
         text.append(buttons)
+        self._places[game.key] = text
+        line = self._panel.line_for(game.key)
+        if line:
+            text.append(line)
         box.append(text)
         return box
 
@@ -252,11 +259,20 @@ class GamesPage(Gtk.Box):
             button.add_css_class("suggested-action")
         if action:
             button.connect("clicked", lambda _w: action())
+        # also when the cards are drawn again during a run, by a chip or the search
+        button.set_sensitive(not self._panel.busy)
         self._buttons.append(button)
         return button
 
-    def _start(self, plan):
+    def _start(self, plan, key=None):
         # One run at a time: refresh() draws the cards again when it is done
         for button in self._buttons:
             button.set_sensitive(False)
-        self._panel.run(plan.steps)
+        self._panel.run(plan.steps, key)
+        line = self._panel.line_for(key)
+        if line and key in self._places:
+            place = self._places[key]
+            # what went wrong the last time makes room
+            if place.get_last_child().has_css_class("gtt-activity"):
+                place.remove(place.get_last_child())
+            place.append(line)
