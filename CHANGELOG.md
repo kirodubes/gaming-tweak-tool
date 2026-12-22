@@ -2,6 +2,12 @@
 
 ## 2026.12.22
 
+### Record: honest about speed
+
+- **What changed:** the text said your game stays fast while recording; Cyberpunk 2077 loses 5 to 9%. It now says most games stay fast, in all
+  13 languages.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_premium.py`, `po/*`, `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Record: a new greyed Premium page
 
 - **What changed:** Premium has a Record page (clips and recordings of games); this app shows it greyed, with a picture and what it

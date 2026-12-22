@@ -179,7 +179,7 @@ def feature_points():
         "record": [
             _("Something great happened? Press a key, and the last 15, 30 or 60 seconds are saved as a clip."),
             _("Record a whole game with another key, or with a button in the full-screen Monitor."),
-            _("Your graphics card does the work, so your game stays fast."),
+            _("Your graphics card does most of the work, so most games stay fast."),
             _("With the sound of the game, with your microphone too, or without sound."),
             _("Every clip gets the name of your game and goes to the folder you choose."),
         ],

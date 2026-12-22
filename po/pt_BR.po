@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:49+0100\n"
+"POT-Creation-Date: 2026-12-22 17:24+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1097,8 +1097,10 @@ msgstr ""
 "tela cheia."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:182
-msgid "Your graphics card does the work, so your game stays fast."
-msgstr "Sua placa de vídeo faz o trabalho, então o jogo continua rápido."
+msgid "Your graphics card does most of the work, so most games stay fast."
+msgstr ""
+"Sua placa de vídeo faz a maior parte do trabalho, então a maioria dos jogos "
+"continua rápida."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid "With the sound of the game, with your microphone too, or without sound."
