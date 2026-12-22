@@ -10,25 +10,35 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import GLib, Gtk
 
+import gtt_gamemode
 import gtt_games
 import gtt_status
 from gtt_cards import RunPanel, ask_chaotic, badge, card_grid, card_icon, muted, section_heading
+from gtt_config import load_prefs, update_prefs
 from gtt_i18n import _
 
 ALL = "all"
+# the saved answer: True, False, or missing as long as the user was never asked
+GAMEMODE_PREF = "games_gamemode"
 
 
 class GamesPage(Gtk.Box):
     """Category chips on top, then the games of the chosen category as cards with Install, Play and Remove."""
 
-    def __init__(self):
+    def __init__(self, gamemode_note=""):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=10)
+        self._gamemode_note = gamemode_note
+        self._gamemode = False
+        self._filling = False
+        # the game that waits for GameMode to be installed
+        self._waiting = None
         self._category = ALL
         self._query = ""
         self._states = []
         self._buttons = []
         self.append(self._chips())
         self.append(self._pamac_row())
+        self.append(self._gamemode_row())
         self._list = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
         self.append(self._list)
         self._panel = RunPanel(self.refresh)
@@ -63,6 +73,71 @@ class GamesPage(Gtk.Box):
             row.append(more)
         return row
 
+    def _gamemode_row(self):
+        self._gamemode_box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=10)
+        self._gamemode_box.append(Gtk.Label(label=_("Start the games on this page with GameMode"), xalign=0, wrap=True,
+                                            hexpand=True))
+        self._gamemode_switch = Gtk.Switch(valign=Gtk.Align.CENTER)
+        self._gamemode_switch.connect("notify::active", self._on_gamemode)
+        self._gamemode_box.append(self._gamemode_switch)
+        return self._gamemode_box
+
+    def _on_gamemode(self, switch, _pspec):
+        if self._filling:
+            return
+        if switch.get_active() and not self._gamemode:
+            self._ask_gamemode(None)
+        else:
+            update_prefs({GAMEMODE_PREF: switch.get_active()})
+
+    def _show_gamemode(self):
+        self._filling = True
+        self._gamemode_switch.set_active(self._gamemode and bool(load_prefs().get(GAMEMODE_PREF)))
+        self._filling = False
+
+    def _play(self, game):
+        """Start a game; ask about GameMode the first time, and again when the user wants it but it is gone."""
+        wanted = load_prefs().get(GAMEMODE_PREF)
+        if wanted is False or (wanted and self._gamemode):
+            gtt_games.play(game, wanted)
+        else:
+            self._ask_gamemode(game)
+
+    def _ask_gamemode(self, game):
+        """Explain GameMode, remember yes or no, install it when it is missing, then start the game (if any)."""
+        parts = [_("GameMode is a small free program that puts your computer at full speed while you play, and puts "
+                   "everything back when you quit. You can change this later with the switch on this page."),
+                 self._gamemode_note]
+        if not self._gamemode:
+            parts.append(_("GameMode is not installed yet. If you choose Yes, your system is updated and GameMode is "
+                           "installed first."))
+        dialog = Gtk.AlertDialog(message=_("Start games with GameMode?"), detail="\n\n".join(p for p in parts if p),
+                                 buttons=[_("No"), _("Yes")], cancel_button=-1, default_button=1)
+
+        def done(dlg, result):
+            try:
+                answer = dlg.choose_finish(result) == 1
+            except GLib.Error:
+                # closed without an answer: start nothing, ask again next time
+                self._show_gamemode()
+                return
+            update_prefs({GAMEMODE_PREF: answer})
+            self._show_gamemode()
+            if answer and not self._gamemode:
+                self._install_gamemode(game)
+            elif game:
+                gtt_games.play(game, answer)
+
+        dialog.choose(self.get_root(), None, done)
+
+    def _install_gamemode(self, game):
+        self._waiting = game
+
+        def plan():
+            GLib.idle_add(self._start, gtt_gamemode.install_plan(gtt_status.check()))
+
+        threading.Thread(target=plan, daemon=True).start()
+
     def _on_chip(self, chip, key):
         if chip.get_active():
             self._category = key
@@ -85,7 +160,17 @@ class GamesPage(Gtk.Box):
         except OSError:
             chaotic = False
         states = [gtt_games.game_state(g, installed, in_repo, chaotic) for g in gtt_games.GAMES]
-        GLib.idle_add(self._show, states)
+        GLib.idle_add(self._collected, states, "gamemode" in installed)
+
+    def _collected(self, states, gamemode):
+        self._gamemode = gamemode
+        self._show_gamemode()
+        self._show(states)
+        # not installed after all (password refused, no network): the panel tells why, and nothing starts
+        game, self._waiting = self._waiting, None
+        if game and gamemode:
+            gtt_games.play(game, True)
+        return False
 
     def _show(self, states):
         self._states = states
@@ -126,7 +211,7 @@ class GamesPage(Gtk.Box):
             text.append(self._files_row(game))
         buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6, margin_top=4)
         if state.installed:
-            buttons.append(self._button(_("Play"), lambda: gtt_games.play(game), True))
+            buttons.append(self._button(_("Play"), lambda: self._play(game), True))
             buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game))))
         elif state.in_repos:
             buttons.append(self._button(_("Install"), lambda: self._start(gtt_games.install_plan(game)), True))

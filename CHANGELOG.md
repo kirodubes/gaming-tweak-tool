@@ -2,6 +2,17 @@
 
 ## 2026.12.22
 
+### Games page asks whether games start with GameMode
+
+- **What changed:** the first **Play** explains GameMode and asks yes or no; the answer is kept, and a switch on the page
+  changes it. When GameMode is missing, **Yes** installs it the way the Steam page does and then starts the game. Games
+  from this page used to start without GameMode (found with SuperTuxKart on riker;
+  Erik: ask the user, install it when it is missing, explain what it is).
+- **Technical details:** pref `games_gamemode` (missing = never asked). Closing the question starts nothing and asks
+  again next time; a refused install starts nothing either. `gtt_games.play_argv` puts `gamemoderun` in front.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py}`, `tests/test_gtt.py`, `po/*`,
+  `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Own spinner, visible on every theme
 
 - **What changed:** while something is installed the spinner next to the text can be seen again on Cinnamon. Linux

@@ -2,6 +2,7 @@
 
 import sys
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "usr/share/gaming-tweak-tool"))
@@ -201,6 +202,16 @@ class Theme(unittest.TestCase):
         self.assertTrue(th.plasma_dark("[Colors:Window]\nBackgroundNormal=32,35,38\n"))
         self.assertFalse(th.plasma_dark("[Colors:Window]\nBackgroundNormal=239,240,241\n"))
         self.assertTrue(th.plasma_dark("[General]\nColorScheme=BreezeDark\n"))
+
+
+class PlayWithGameMode(unittest.TestCase):
+    def test_only_when_wanted_and_installed(self):
+        game = next(g for g in gg.GAMES if g.key == "supertuxkart")
+        with mock.patch.object(gg.shutil, "which", lambda _name: "/usr/bin/gamemoderun"):
+            self.assertEqual(gg.play_argv(game, True), ["gamemoderun", "supertuxkart"])
+            self.assertEqual(gg.play_argv(game, False), ["supertuxkart"])
+        with mock.patch.object(gg.shutil, "which", lambda _name: None):
+            self.assertEqual(gg.play_argv(game, True), ["supertuxkart"])
 
 
 if __name__ == "__main__":

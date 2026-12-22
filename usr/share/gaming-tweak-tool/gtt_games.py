@@ -417,9 +417,15 @@ def chaotic_plan():
     return Plan([Step(_("Turn on the chaotic-aur repository"), _helper("chaotic-on"))])
 
 
-def play(game):
+def play_argv(game, gamemode):
+    """The command that starts a game, through GameMode when the user wants that and it is installed."""
+    argv = [game.command or game.package]
+    return ["gamemoderun", *argv] if gamemode and shutil.which("gamemoderun") else argv
+
+
+def play(game, gamemode=False):
     """Start an installed game in its own session, so closing this app does not close the game."""
-    subprocess.Popen([game.command or game.package], start_new_session=True)
+    subprocess.Popen(play_argv(game, gamemode), start_new_session=True)
 
 
 def pamac_available():
