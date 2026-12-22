@@ -2,6 +2,11 @@
 
 ## 2026.12.22
 
+### Save games picture retaken
+
+- **What changed:** the second picture of the greyed Save games page shows Premium's clearer Steam Cloud note.
+- **Files Modified:** `usr/share/gaming-tweak-tool/previews/premium/saves-2.png`, `CHANGELOG.md`
+
 ### Greyed Save games page with its pictures
 
 - **What changed:** Premium's new Save games page (backup and restore of save games, also after each game) is in the
