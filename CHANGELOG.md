@@ -2,6 +2,12 @@
 
 ## 2026.12.22
 
+### MangoHud picture retaken
+
+- **What changed:** the greyed MangoHud page shows Premium's new choice of place on the screen. Goes out with the next
+  real update.
+- **Files Modified:** `usr/share/gaming-tweak-tool/previews/premium/mangohud.png`, `CHANGELOG.md`
+
 ### Benchmarks, Controllers and Status pictures retaken
 
 - **What changed:** these three still showed an older menu, without Monitor, Game mode and Save games.
