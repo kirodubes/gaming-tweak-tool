@@ -14,6 +14,7 @@ from gi.repository import GLib, Gtk
 
 import gtt_gui
 from gtt_i18n import _
+from gtt_spinner import Spinner
 
 
 def muted(text):
@@ -30,7 +31,7 @@ class RunPanel(Gtk.Box):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         self._on_done = on_done
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
-        self._spinner = Gtk.Spinner()
+        self._spinner = Spinner()
         self._activity = Gtk.Label(xalign=0, wrap=True)
         row.append(self._spinner)
         row.append(self._activity)

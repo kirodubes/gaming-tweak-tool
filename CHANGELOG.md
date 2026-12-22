@@ -2,6 +2,14 @@
 
 ## 2026.12.22
 
+### Own spinner, visible on every theme
+
+- **What changed:** while something is installed the spinner next to the text can be seen again on Cinnamon. Linux
+  Mint's Mint-Y icon theme has a spinner that is as good as invisible (seen on riker).
+- **Technical details:** new `gtt_spinner.py` draws a turning arc in the text colour; same API as `Gtk.Spinner`, hidden
+  when it rests. Byte-identical in Premium.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_spinner.py (new),gtt_cards.py,gtt_gui.py}`, `CHANGELOG.md`
+
 ### Save games picture retaken
 
 - **What changed:** the second picture of the greyed Save games page shows Premium's clearer Steam Cloud note.

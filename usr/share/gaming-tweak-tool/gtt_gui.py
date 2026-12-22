@@ -15,6 +15,7 @@ import gtt_header
 import gtt_status
 import gtt_steam
 from gtt_i18n import N_, _
+from gtt_spinner import Spinner
 
 
 _PACMAN_ACTION = re.compile(r"^\((\d+)/(\d+)\) (installing|upgrading|reinstalling|removing|downgrading) (\S+)")
@@ -150,7 +151,7 @@ class SteamPage(Gtk.Box):
         update_note.add_css_class("dim-label")
         self.append(update_note)
         activity = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
-        self._spinner = Gtk.Spinner()
+        self._spinner = Spinner()
         self._activity = Gtk.Label(xalign=0, wrap=True)
         activity.append(self._spinner)
         activity.append(self._activity)
