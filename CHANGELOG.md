@@ -2,6 +2,11 @@
 
 ## 2026.12.22
 
+### Benchmarks, Controllers and Status pictures retaken
+
+- **What changed:** these three still showed an older menu, without Monitor, Game mode and Save games.
+- **Files Modified:** `usr/share/gaming-tweak-tool/previews/premium/{bench,pads,status}.png`, `CHANGELOG.md`
+
 ### An i that explains every technical name
 
 - **What changed:** a faint i in a thin circle next to the technical names; a click opens a bubble with three plain
