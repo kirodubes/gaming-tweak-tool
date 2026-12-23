@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.23
+
+### Keyboard: a new Premium page in the menu
+
+- **What Changed:** the greyed page **Keyboard** shows what Premium adds: QWERTY for your games and your own layout back after them.
+- **Technical Details:** entry in `gtt_shell.py`, points in `gtt_premium.py`; every picture with the menu is retaken; 13 languages.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_shell.py,gtt_premium.py}`, `usr/share/gaming-tweak-tool/previews/premium/*`, `po/*`,
+  `usr/share/locale/*`, `CHANGELOG.md`
+
 ## 2026.12.22
 
 ### Games page: the card shows that it is working

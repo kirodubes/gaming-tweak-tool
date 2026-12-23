@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 17:24+0100\n"
+"POT-Creation-Date: 2026-12-23 07:31+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -18,55 +18,55 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:45
+#: usr/share/gaming-tweak-tool/gtt_cards.py:49
 #: usr/share/gaming-tweak-tool/gtt_gui.py:206
 msgid "Details"
 msgstr "Szczegóły"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:46
-#: usr/share/gaming-tweak-tool/gtt_cards.py:59
-#: usr/share/gaming-tweak-tool/gtt_cards.py:77
+#: usr/share/gaming-tweak-tool/gtt_cards.py:50
+#: usr/share/gaming-tweak-tool/gtt_cards.py:63
+#: usr/share/gaming-tweak-tool/gtt_cards.py:115
 #: usr/share/gaming-tweak-tool/gtt_gui.py:207
 #: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Hide"
 msgstr "Ukryj"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:59
+#: usr/share/gaming-tweak-tool/gtt_cards.py:63
 #: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Show"
 msgstr "Pokaż"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:75
+#: usr/share/gaming-tweak-tool/gtt_cards.py:95
+#: usr/share/gaming-tweak-tool/gtt_gui.py:351
+msgid "Done."
+msgstr "Gotowe."
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:95
+#: usr/share/gaming-tweak-tool/gtt_gui.py:351
+msgid "Stopped: see the details below."
+msgstr "Zatrzymano: zobacz szczegóły poniżej."
+
+#: usr/share/gaming-tweak-tool/gtt_cards.py:113
 #: usr/share/gaming-tweak-tool/gtt_gui.py:324
 msgid "This runs, in order:"
 msgstr "Zostanie wykonane, po kolei:"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:84
+#: usr/share/gaming-tweak-tool/gtt_cards.py:121
 #: usr/share/gaming-tweak-tool/gtt_gui.py:334
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "Krok {n} z {total}: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:94
+#: usr/share/gaming-tweak-tool/gtt_cards.py:135
 #: usr/share/gaming-tweak-tool/gtt_gui.py:348
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Zatrzymano: ten krok się nie powiódł lub został anulowany."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:97
-#: usr/share/gaming-tweak-tool/gtt_gui.py:351
-msgid "Done."
-msgstr "Gotowe."
-
-#: usr/share/gaming-tweak-tool/gtt_cards.py:97
-#: usr/share/gaming-tweak-tool/gtt_gui.py:351
-msgid "Stopped: see the details below."
-msgstr "Zatrzymano: zobacz szczegóły poniżej."
-
-#: usr/share/gaming-tweak-tool/gtt_cards.py:132
+#: usr/share/gaming-tweak-tool/gtt_cards.py:172
 msgid "Turn on the chaotic-aur repository?"
 msgstr "Włączyć repozytorium chaotic-aur?"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:133
+#: usr/share/gaming-tweak-tool/gtt_cards.py:173
 msgid ""
 "chaotic-aur is a community repository with ready-built packages from the "
 "AUR, used by many Arch users. Kiro and Arch Linux do not check its packages. "
@@ -78,11 +78,11 @@ msgstr ""
 "pakietów. Zostanie dodane do /etc/pacman.conf; możesz je znowu wyłączyć w "
 "archlinux-tweak-tool."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:136
+#: usr/share/gaming-tweak-tool/gtt_cards.py:176
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:136
+#: usr/share/gaming-tweak-tool/gtt_cards.py:176
 msgid "Turn on"
 msgstr "Włącz"
 
@@ -513,15 +513,15 @@ msgstr ""
 msgid "Turn on the chaotic-aur repository"
 msgstr "Włącz repozytorium chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
 msgid "All games"
 msgstr "Wszystkie gry"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:53
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
 msgid "Installed games"
 msgstr "Zainstalowane gry"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:69
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:71
 msgid ""
 "These are games we picked from Arch's repositories and chaotic-aur. Many "
 "more are a search away."
@@ -529,15 +529,15 @@ msgstr ""
 "Te gry wybraliśmy z repozytoriów Archa i chaotic-aur. Wiele innych jest o "
 "jedno wyszukiwanie dalej."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:74
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:76
 msgid "More games in pamac"
 msgstr "Więcej gier w pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:83
 msgid "Start the games on this page with GameMode"
 msgstr "Uruchamiaj gry z tej strony z GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:111
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:113
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -547,7 +547,7 @@ msgstr ""
 "pełną szybkość, a po wyjściu przywraca wszystko. Możesz to później zmienić "
 "przełącznikiem na tej stronie."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:115
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -555,59 +555,59 @@ msgstr ""
 "GameMode nie jest jeszcze zainstalowany. Jeśli wybierzesz Tak, najpierw "
 "zostanie zaktualizowany system i zainstalowany GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:119
 msgid "Start games with GameMode?"
 msgstr "Uruchamiać gry z GameMode?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:120
 msgid "No"
 msgstr "Nie"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:118
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:120
 msgid "Yes"
 msgstr "Tak"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:194
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:197
 msgid "You have not installed any of the games on this page yet."
 msgstr "Nie masz jeszcze zainstalowanej żadnej gry z tej strony."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:216
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
 msgid "Play"
 msgstr "Graj"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:217
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:220
 msgid "Remove"
 msgstr "Usuń"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:222
 msgid "Install"
 msgstr "Zainstaluj"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:221
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:224
 msgid "In the chaotic-aur repository"
 msgstr "W repozytorium chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:222
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:225
 msgid "Turn on chaotic-aur"
 msgstr "Włącz chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:226
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:229
 msgid "In the AUR"
 msgstr "W AUR"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:228
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:231
 msgid "Open in pamac"
 msgstr "Otwórz w pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:230
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:233
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Zainstaluj pamac lub inny pomocnik AUR, aby to zbudować."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:239
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:246
 msgid "Needs files from the original game"
 msgstr "Wymaga plików z oryginalnej gry"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:243
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:250
 msgid "Where to get them?"
 msgstr "Gdzie je zdobyć?"
 
@@ -1041,17 +1041,37 @@ msgstr "Podłącz kontroler lub sparuj go przez Bluetooth: pojawi się sam."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:173
 msgid ""
+"One click switches your keyboard to QWERTY, and one click brings your own "
+"layout back. No password."
+msgstr ""
+"Jedno kliknięcie przełącza klawiaturę na QWERTY, a jedno przywraca twój "
+"własny układ. Bez hasła."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:174
+msgid ""
+"Or let it switch by itself: QWERTY when a game opens, your own layout when "
+"you close it."
+msgstr ""
+"Albo niech przełącza się sama: QWERTY, gdy otwiera się gra, twój własny "
+"układ, gdy ją zamykasz."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:175
+msgid "Tick the games that should keep your own layout."
+msgstr "Zaznacz gry, które mają zachować twój własny układ."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+msgid ""
 "Ring gauges for the processor, graphics card, memory, video memory and both "
 "temperatures, live."
 msgstr ""
 "Okrągłe wskaźniki procesora, karty graficznej, pamięci, pamięci wideo i obu "
 "temperatur, na żywo."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:174
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid "A bar per processor core and a chart of the last two minutes."
 msgstr "Słupek na każdy rdzeń procesora i wykres ostatnich dwóch minut."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:175
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid ""
 "Full screen with one click, or by itself on your second screen when a game "
 "starts."
@@ -1059,7 +1079,7 @@ msgstr ""
 "Pełny ekran jednym kliknięciem albo sam na drugim ekranie, gdy uruchamia się "
 "gra."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:176
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid ""
 "Sixteen colour looks, dark and light, or the colours of your own desktop "
 "theme."
@@ -1067,14 +1087,14 @@ msgstr ""
 "Szesnaście stylów kolorów, ciemnych i jasnych, albo kolory motywu twojego "
 "pulpitu."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:177
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
 msgid ""
 "Give each ring its own colour and drag the tiles into the order you like."
 msgstr ""
 "Nadaj każdemu pierścieniowi własny kolor i przeciągnij kafelki w wybranej "
 "kolejności."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid ""
 "Something great happened? Press a key, and the last 15, 30 or 60 seconds are "
 "saved as a clip."
@@ -1082,7 +1102,7 @@ msgstr ""
 "Wydarzyło się coś świetnego? Naciśnij klawisz, a ostatnie 15, 30 lub 60 "
 "sekund zostanie zapisane jako klip."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+#: usr/share/gaming-tweak-tool/gtt_premium.py:186
 msgid ""
 "Record a whole game with another key, or with a button in the full-screen "
 "Monitor."
@@ -1090,36 +1110,36 @@ msgstr ""
 "Nagraj całą grę innym klawiszem albo przyciskiem w Monitorze na pełnym "
 "ekranie."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
 msgid "Your graphics card does most of the work, so most games stay fast."
 msgstr ""
 "Większość pracy wykonuje karta graficzna, więc większość gier pozostaje "
 "szybka."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid "With the sound of the game, with your microphone too, or without sound."
 msgstr "Z dźwiękiem gry, także z mikrofonem albo bez dźwięku."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid ""
 "Every clip gets the name of your game and goes to the folder you choose."
 msgstr ""
 "Każdy klip dostaje nazwę gry i trafia do wybranego przez ciebie folderu."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:192
 msgid ""
 "Maximum performance, Balanced or Quiet: one click sets the whole computer."
 msgstr ""
 "Maksymalna wydajność, Zrównoważony lub Cichy: jedno kliknięcie ustawia cały "
 "komputer."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:193
 msgid ""
 "Start a mode with every game: your own setting comes back when you close it."
 msgstr ""
 "Uruchamiaj tryb z każdą grą: twoje własne ustawienie wraca, gdy ją zamkniesz."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:194
 msgid ""
 "See what each mode changes on your computer, and what your computer does not "
 "have."
@@ -1127,11 +1147,11 @@ msgstr ""
 "Zobacz, co każdy tryb zmienia na twoim komputerze i czego twój komputer nie "
 "ma."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid "Revert All puts back everything the app changed."
 msgstr "Przywróć wszystko cofa wszystko, co zmieniła aplikacja."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:193
+#: usr/share/gaming-tweak-tool/gtt_premium.py:198
 msgid ""
 "Back up the saves of your games with one click: Steam, Proton, Heroic, "
 "Lutris and native games."
@@ -1139,37 +1159,37 @@ msgstr ""
 "Kopiuj zapisy swoich gier jednym kliknięciem: Steam, Proton, Heroic, Lutris "
 "i gry natywne."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:199
 msgid "Keep the last five versions of each save and go back to any of them."
 msgstr ""
 "Zachowaj pięć ostatnich wersji każdego zapisu i wróć do dowolnej z nich."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:200
 msgid ""
 "Your current save is copied before every restore, so you can go back to it."
 msgstr ""
 "Obecny zapis jest kopiowany przed każdym przywróceniem, więc możesz do niego "
 "wrócić."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:196
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid "Let it back up by itself every time you close a game."
 msgstr "Niech kopia robi się sama za każdym razem, gdy zamykasz grę."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:199
+#: usr/share/gaming-tweak-tool/gtt_premium.py:204
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Wyłącz spowolnienie split-lock, które szkodzi niektórym grom, z możliwością "
 "przywrócenia."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:200
+#: usr/share/gaming-tweak-tool/gtt_premium.py:205
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Większa pamięć podręczna shaderów, mniej przycięć."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:203
+#: usr/share/gaming-tweak-tool/gtt_premium.py:208
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Uruchom grę testową ze swojej biblioteki Steam jednym kliknięciem."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:204
+#: usr/share/gaming-tweak-tool/gtt_premium.py:209
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -1177,7 +1197,7 @@ msgstr ""
 "Zachowaj wyniki z datą i notatką, obok wyników z naszych testowych "
 "komputerów."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:207
+#: usr/share/gaming-tweak-tool/gtt_premium.py:212
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -1185,7 +1205,7 @@ msgstr ""
 "Wersje aplikacji i Steam, twoja karta graficzna i sterowniki w jednym "
 "miejscu."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:208
+#: usr/share/gaming-tweak-tool/gtt_premium.py:213
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Gdzie jest każde ustawienie, z przyciskiem otwierającym jego folder."
 
@@ -1237,67 +1257,75 @@ msgstr ""
 "gałki."
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:48
+msgid "Keyboard"
+msgstr "Klawiatura"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+msgid "Switch to QWERTY for your games, and back to your own keys after them."
+msgstr "Przełącz na QWERTY do gier, a potem wróć do własnych klawiszy."
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Monitor"
 msgstr "Monitor"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:51
 msgid "Processor, graphics card, memory and temperatures, live while you play."
 msgstr "Procesor, karta graficzna, pamięć i temperatury na żywo podczas gry."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Record"
 msgstr "Nagrywanie"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:54
 msgid "Save the great moments of your games as a clip, or record a whole game."
 msgstr "Zapisuj świetne momenty z gier jako klipy albo nagraj całą grę."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid "Game mode"
 msgstr "Tryb gry"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:57
 msgid ""
 "Set the whole computer for playing, by hand or with every game, and undo it "
 "all."
 msgstr ""
 "Ustaw cały komputer do grania, ręcznie lub z każdą grą, i cofnij wszystko."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:60
 msgid "Copy the saves of your games to a safe place, and put them back."
 msgstr "Skopiuj zapisy swoich gier w bezpieczne miejsce i przywracaj je."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:60
 msgid "Save games"
 msgstr "Zapisy gier"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:60
+#: usr/share/gaming-tweak-tool/gtt_shell.py:63
 msgid "Optional tweaks for smoother games. Switch them on and off as you like."
 msgstr ""
 "Opcjonalne usprawnienia dla płynniejszych gier. Włączaj je i wyłączaj, jak "
 "chcesz."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:60
+#: usr/share/gaming-tweak-tool/gtt_shell.py:63
 msgid "Tweaks"
 msgstr "Ulepszenia"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:63
+#: usr/share/gaming-tweak-tool/gtt_shell.py:66
 msgid "Benchmarks"
 msgstr "Testy wydajności"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:63
+#: usr/share/gaming-tweak-tool/gtt_shell.py:66
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "Uruchom grę testową z biblioteki Steam i zachowaj swoje wyniki."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:65
+#: usr/share/gaming-tweak-tool/gtt_shell.py:68
 msgid "Status"
 msgstr "Stan"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:65
+#: usr/share/gaming-tweak-tool/gtt_shell.py:68
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Co jest zainstalowane i gdzie ta aplikacja trzyma swoje ustawienia."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:105
+#: usr/share/gaming-tweak-tool/gtt_shell.py:108
 msgid "Search"
 msgstr "Szukaj"
 

@@ -169,6 +169,11 @@ def feature_points():
             _("Every controller your system finds, with its buttons and sticks shown live."),
             _("Plug a controller in or pair it over Bluetooth: it shows up by itself."),
         ],
+        "keyboard": [
+            _("One click switches your keyboard to QWERTY, and one click brings your own layout back. No password."),
+            _("Or let it switch by itself: QWERTY when a game opens, your own layout when you close it."),
+            _("Tick the games that should keep your own layout."),
+        ],
         "monitor": [
             _("Ring gauges for the processor, graphics card, memory, video memory and both temperatures, live."),
             _("A bar per processor core and a chart of the last two minutes."),
