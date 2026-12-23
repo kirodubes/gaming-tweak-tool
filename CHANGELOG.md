@@ -2,6 +2,14 @@
 
 ## 2026.12.23
 
+### Monitor: the Premium page shows the new looks
+
+- **What Changed:** the greyed page **Monitor** tells about the eleven looks and shows four of them. The number of colour palettes is corrected
+  from sixteen to fifteen.
+- **Technical Details:** points in `gtt_premium.py`; the page's picture series grows from four to eight; 13 languages.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_premium.py`, `usr/share/gaming-tweak-tool/previews/premium/monitor-*.png`, `po/*`,
+  `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Keyboard: a new Premium page in the menu
 
 - **What Changed:** the greyed page **Keyboard** shows what Premium adds: QWERTY for your games and your own layout back after them.

@@ -178,7 +178,8 @@ def feature_points():
             _("Ring gauges for the processor, graphics card, memory, video memory and both temperatures, live."),
             _("A bar per processor core and a chart of the last two minutes."),
             _("Full screen with one click, or by itself on your second screen when a game starts."),
-            _("Sixteen colour looks, dark and light, or the colours of your own desktop theme."),
+            _("Eleven looks: rings, big numbers, a car dashboard, a terminal, a starship, neon and more."),
+            _("Fifteen colour palettes, dark and light, or the colours of your own desktop theme."),
             _("Give each ring its own colour and drag the tiles into the order you like."),
         ],
         "record": [
