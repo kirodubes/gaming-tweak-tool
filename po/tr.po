@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 08:23+0100\n"
+"POT-Creation-Date: 2026-12-23 08:43+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1093,12 +1093,16 @@ msgid ""
 msgstr "Koyu ve açık on beş renk paleti ya da masaüstü temanızın renkleri."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:183
+msgid "A small window to keep beside your game or your work."
+msgstr "Oyununun veya işinin yanında duracak küçük bir pencere."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid ""
 "Give each ring its own colour and drag the tiles into the order you like."
 msgstr ""
 "Her halkaya kendi rengini verin ve kutucukları istediğiniz sıraya sürükleyin."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:186
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
 msgid ""
 "Something great happened? Press a key, and the last 15, 30 or 60 seconds are "
 "saved as a clip."
@@ -1106,7 +1110,7 @@ msgstr ""
 "Harika bir şey mi oldu? Bir tuşa basın, son 15, 30 veya 60 saniye klip "
 "olarak kaydedilir."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "Record a whole game with another key, or with a button in the full-screen "
 "Monitor."
@@ -1114,34 +1118,34 @@ msgstr ""
 "Bütün bir oyunu başka bir tuşla veya tam ekran Monitör'deki bir düğmeyle "
 "kaydedin."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid "Your graphics card does most of the work, so most games stay fast."
 msgstr "İşin çoğunu ekran kartınız yapar, bu yüzden çoğu oyun hızlı kalır."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "With the sound of the game, with your microphone too, or without sound."
 msgstr "Oyunun sesiyle, mikrofonunuzla birlikte veya sessiz."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:191
 msgid ""
 "Every clip gets the name of your game and goes to the folder you choose."
 msgstr "Her klip oyununuzun adını alır ve seçtiğiniz klasöre gider."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:193
+#: usr/share/gaming-tweak-tool/gtt_premium.py:194
 msgid ""
 "Maximum performance, Balanced or Quiet: one click sets the whole computer."
 msgstr ""
 "En yüksek performans, Dengeli veya Sessiz: tek tıklama bütün bilgisayarı "
 "ayarlar."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid ""
 "Start a mode with every game: your own setting comes back when you close it."
 msgstr ""
 "Her oyunla birlikte bir mod başlatın: oyunu kapattığınızda kendi ayarınız "
 "geri gelir."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid ""
 "See what each mode changes on your computer, and what your computer does not "
 "have."
@@ -1149,11 +1153,11 @@ msgstr ""
 "Her modun bilgisayarınızda neyi değiştirdiğini ve bilgisayarınızda neyin "
 "olmadığını görün."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:196
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid "Revert All puts back everything the app changed."
 msgstr "Tümünü geri al, uygulamanın değiştirdiği her şeyi geri getirir."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:199
+#: usr/share/gaming-tweak-tool/gtt_premium.py:200
 msgid ""
 "Back up the saves of your games with one click: Steam, Proton, Heroic, "
 "Lutris and native games."
@@ -1161,35 +1165,35 @@ msgstr ""
 "Oyunlarınızın kayıtlarını tek tıkla yedekleyin: Steam, Proton, Heroic, "
 "Lutris ve yerel oyunlar."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:200
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid "Keep the last five versions of each save and go back to any of them."
 msgstr "Her kaydın son beş sürümünü saklayın ve istediğinize dönün."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:201
+#: usr/share/gaming-tweak-tool/gtt_premium.py:202
 msgid ""
 "Your current save is copied before every restore, so you can go back to it."
 msgstr ""
 "Şu anki kaydınız her geri yüklemeden önce kopyalanır, böylece ona "
 "dönebilirsiniz."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:202
+#: usr/share/gaming-tweak-tool/gtt_premium.py:203
 msgid "Let it back up by itself every time you close a game."
 msgstr "Bir oyunu her kapattığınızda kendiliğinden yedeklesin."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:205
+#: usr/share/gaming-tweak-tool/gtt_premium.py:206
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Bazı oyunlara zarar veren split-lock yavaşlamasını kapatın, Geri Al ile."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:206
+#: usr/share/gaming-tweak-tool/gtt_premium.py:207
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Daha az takılma için daha büyük bir gölgelendirici önbelleği."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:209
+#: usr/share/gaming-tweak-tool/gtt_premium.py:210
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Steam kitaplığınızdan bir kıyaslama oyununu tek tıkla başlatın."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:210
+#: usr/share/gaming-tweak-tool/gtt_premium.py:211
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -1197,14 +1201,14 @@ msgstr ""
 "Puanlarınızı tarih ve notla, kendi test bilgisayarlarımızın puanlarının "
 "yanında saklayın."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:213
+#: usr/share/gaming-tweak-tool/gtt_premium.py:214
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr ""
 "Uygulama ve Steam sürümleri, ekran kartınız ve sürücüleriniz bir bakışta."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:214
+#: usr/share/gaming-tweak-tool/gtt_premium.py:215
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Her ayarın nerede durduğu, klasörünü açan bir düğmeyle."
 

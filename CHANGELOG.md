@@ -2,6 +2,13 @@
 
 ## 2026.12.23
 
+### Monitor: the Premium page shows the small window
+
+- **What Changed:** the greyed page **Monitor** tells about the small window and shows it; the pictures with buttons are retaken.
+- **Technical Details:** a point in `gtt_premium.py`; the picture series grows from eight to nine; 13 languages.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_premium.py`, `usr/share/gaming-tweak-tool/previews/premium/monitor-*.png`, `po/*`,
+  `usr/share/locale/*`, `CHANGELOG.md`
+
 ### Monitor: the Premium page shows the new looks
 
 - **What Changed:** the greyed page **Monitor** tells about the eleven looks and shows four of them. The number of colour palettes is corrected

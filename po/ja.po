@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 08:23+0100\n"
+"POT-Creation-Date: 2026-12-23 08:43+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1096,11 +1096,15 @@ msgid ""
 msgstr "暗い・明るい 15 種類の配色、またはデスクトップのテーマの色。"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:183
+msgid "A small window to keep beside your game or your work."
+msgstr "ゲームや作業の横に置ける小さなウィンドウ。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid ""
 "Give each ring its own colour and drag the tiles into the order you like."
 msgstr "リングごとに色を選び、タイルを好きな順にドラッグして並べ替えられます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:186
+#: usr/share/gaming-tweak-tool/gtt_premium.py:187
 msgid ""
 "Something great happened? Press a key, and the last 15, 30 or 60 seconds are "
 "saved as a clip."
@@ -1108,51 +1112,51 @@ msgstr ""
 "すばらしいことが起きましたか？キーを押すと、直前の 15、30、60 秒がクリップと"
 "して保存されます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "Record a whole game with another key, or with a button in the full-screen "
 "Monitor."
 msgstr "別のキー、または全画面のモニターのボタンで、ゲーム全体を録画できます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid "Your graphics card does most of the work, so most games stay fast."
 msgstr ""
 "処理の大部分はグラフィックカードが行うので、ほとんどのゲームは快適なままで"
 "す。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "With the sound of the game, with your microphone too, or without sound."
 msgstr "ゲームの音だけ、マイクも一緒に、または音なしを選べます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:191
 msgid ""
 "Every clip gets the name of your game and goes to the folder you choose."
 msgstr "どのクリップにもゲームの名前が付き、選んだフォルダーに入ります。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:193
+#: usr/share/gaming-tweak-tool/gtt_premium.py:194
 msgid ""
 "Maximum performance, Balanced or Quiet: one click sets the whole computer."
 msgstr ""
 "最大パフォーマンス、バランス、静音: ワンクリックでコンピューター全体を設定し"
 "ます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid ""
 "Start a mode with every game: your own setting comes back when you close it."
 msgstr "ゲームごとにモードを開始: 閉じると元の設定に戻ります。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid ""
 "See what each mode changes on your computer, and what your computer does not "
 "have."
 msgstr ""
 "各モードがコンピューターの何を変えるか、何が備わっていないかを確認できます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:196
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid "Revert All puts back everything the app changed."
 msgstr "「すべて元に戻す」で、アプリが変更したものをすべて戻します。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:199
+#: usr/share/gaming-tweak-tool/gtt_premium.py:200
 msgid ""
 "Back up the saves of your games with one click: Steam, Proton, Heroic, "
 "Lutris and native games."
@@ -1160,48 +1164,48 @@ msgstr ""
 "ゲームのセーブデータをワンクリックでバックアップ: Steam、Proton、Heroic、"
 "Lutris、ネイティブゲーム。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:200
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid "Keep the last five versions of each save and go back to any of them."
 msgstr "各セーブデータの最新 5 バージョンを保存し、どれにでも戻せます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:201
+#: usr/share/gaming-tweak-tool/gtt_premium.py:202
 msgid ""
 "Your current save is copied before every restore, so you can go back to it."
 msgstr "復元の前に必ず現在のセーブデータをコピーするので、元に戻せます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:202
+#: usr/share/gaming-tweak-tool/gtt_premium.py:203
 msgid "Let it back up by itself every time you close a game."
 msgstr "ゲームを閉じるたびに自動でバックアップできます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:205
+#: usr/share/gaming-tweak-tool/gtt_premium.py:206
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "一部のゲームを遅くする split-lock による速度低下をオフにします(元に戻すことも"
 "できます)。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:206
+#: usr/share/gaming-tweak-tool/gtt_premium.py:207
 msgid "A bigger shader cache for fewer stutters."
 msgstr "シェーダーキャッシュを大きくしてカクつきを減らします。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:209
+#: usr/share/gaming-tweak-tool/gtt_premium.py:210
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Steam ライブラリのベンチマークゲームをワンクリックで起動。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:210
+#: usr/share/gaming-tweak-tool/gtt_premium.py:211
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
 msgstr ""
 "スコアを日付とメモ付きで保存し、私たちのテスト PC のスコアと比べられます。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:213
+#: usr/share/gaming-tweak-tool/gtt_premium.py:214
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr ""
 "アプリと Steam のバージョン、グラフィックカード、ドライバーをひと目で確認。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:214
+#: usr/share/gaming-tweak-tool/gtt_premium.py:215
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "各設定の保存場所と、そのフォルダーを開くボタン。"
 
