@@ -13,6 +13,7 @@ from gi.repository import GLib, Gtk
 import gtt_explain
 import gtt_gamemode
 import gtt_games
+import gtt_gui
 import gtt_status
 from gtt_cards import RunPanel, ask_chaotic, badge, card_grid, card_icon, muted, section_heading
 from gtt_config import load_prefs, update_prefs
@@ -22,6 +23,8 @@ from gtt_info import info_button
 # the saved answer: True, False, or missing as long as the user was never asked
 GAMEMODE_PREF = "games_gamemode"
 STEAM_SECONDS = 10
+# the first start of Steam downloads its own update first
+STEAM_FIRST_SECONDS = 600
 
 
 class GamesPage(Gtk.Box):
@@ -32,7 +35,7 @@ class GamesPage(Gtk.Box):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=10)
         self._gamemode_note = gamemode_note
         self._get_premium = get_premium
-        self._on_steam = None
+        self._steam_seen = None
         self._window = None
         self._gamemode = False
         self._filling = False
@@ -163,15 +166,21 @@ class GamesPage(Gtk.Box):
         if self._window is None:
             self._window = self.get_root()
             self._window.connect("notify::is-active", self._on_active)
+        # Steam can come or go on the Steam page of this app, while this page is hidden
+        self._look_again()
 
     def _on_active(self, window, _pspec):
         """Steam installs and removes in its own window: look again when the user comes back from there."""
-        if window.is_active() and self._on_steam is not None and not self._panel.busy:
+        if window.is_active() and self.get_mapped():
+            self._look_again()
+
+    def _look_again(self):
+        if self._steam_seen is not None and not self._panel.busy:
             threading.Thread(target=self._look_at_steam, daemon=True).start()
 
     def _look_at_steam(self):
         # only when something changed: new cards put the page back at its top
-        if gtt_games.steam_games() != self._on_steam:
+        if gtt_games.steam_state() != self._steam_seen:
             GLib.idle_add(self.refresh)
 
     def refresh(self):
@@ -185,8 +194,8 @@ class GamesPage(Gtk.Box):
             chaotic = gtt_games.chaotic_enabled(gtt_status.PACMAN_CONF.read_text())
         except OSError:
             chaotic = False
-        self._on_steam = gtt_games.steam_games()
-        states = [gtt_games.game_state(g, installed, in_repo, chaotic, self._on_steam) for g in gtt_games.GAMES]
+        self._steam_seen = gtt_games.steam_state()
+        states = [gtt_games.game_state(g, installed, in_repo, chaotic, self._steam_seen[1]) for g in gtt_games.GAMES]
         GLib.idle_add(self._collected, states, "gamemode" in installed)
 
     def _collected(self, states, gamemode):
@@ -290,12 +299,21 @@ class GamesPage(Gtk.Box):
         """A button that says that Steam is coming: its window can take a while."""
         button = self._button(label, None, suggested)
 
+        waited = 0
+
         def back():
+            nonlocal waited
+            waited += STEAM_SECONDS
+            running = gtt_gui._running_commands()
+            if "steam" in running and "steamwebhelper" not in running and waited < STEAM_FIRST_SECONDS:
+                return True
             button.set_label(label)
             button.set_sensitive(not self._panel.busy)
             return False
 
         def clicked(_widget):
+            nonlocal waited
+            waited = 0
             button.set_label(_("Steam is opening…"))
             button.set_sensitive(False)
             GLib.timeout_add_seconds(STEAM_SECONDS, back)

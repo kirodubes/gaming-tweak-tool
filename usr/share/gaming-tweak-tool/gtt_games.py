@@ -608,6 +608,11 @@ def steam_games(roots=STEAM_ROOTS):
     return found
 
 
+def steam_state():
+    """What the Steam cards depend on: is Steam there, and which games does it have."""
+    return shutil.which("steam") is not None, steam_games()
+
+
 def steam_ask(action, game):
     """Let Steam install, start (rungameid) or uninstall a game; Steam asks its own questions."""
     process = subprocess.Popen(["steam", f"steam://{action}/{game.steam_id}"], start_new_session=True,

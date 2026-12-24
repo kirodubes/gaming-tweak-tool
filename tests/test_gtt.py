@@ -212,6 +212,13 @@ class Games(unittest.TestCase):
             self.assertEqual(gg.steam_games([root]), {"1", "11020"})
             self.assertEqual(gg.steam_games([Path(tmp, "nowhere")]), set())
 
+    def test_steam_itself_counts_as_a_change(self):
+        with mock.patch.object(gg, "steam_games", return_value=set()):
+            with mock.patch.object(gg.shutil, "which", return_value=None):
+                before = gg.steam_state()
+            with mock.patch.object(gg.shutil, "which", return_value="/usr/bin/steam"):
+                self.assertNotEqual(gg.steam_state(), before)
+
     def test_a_steam_game_starts_without_gamemode(self):
         with mock.patch.object(gg.subprocess, "Popen") as popen:
             gg.play(self._steam_game(), True)

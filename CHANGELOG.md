@@ -2,6 +2,17 @@
 
 ## 2026.12.24
 
+### Games: the TrackMania card follows Steam
+
+- **What Changed:** after **Set up Steam**, the card shows **Install with Steam** at once; it kept asking to set up Steam until the app
+  was started again. And the button says "Steam is opening…" until Steam is there: the first start of Steam downloads its own update,
+  which took two minutes in the test, and the button was back after ten seconds.
+- **Technical Details:** the page compares `gtt_games.steam_state()` (is Steam installed, and its games) each time it is shown, not only when
+  the window becomes active. The button waits while `steam` runs without `steamwebhelper`, ten minutes at most.
+- **Tested** in a virtual machine (KiroTux XFCE) with the installed free app and these files: Steam set up from the app, the card, and its button up to
+  Steam's sign-in window. **Not tested:** installing, playing and removing TrackMania, which needs a Steam account.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py}`, `tests/test_gtt.py`, `CHANGELOG.md`
+
 ### Games: TrackMania and seventeen more
 
 - **What Changed:** new cards on the **Games** page: TrackMania Nations Forever, Mindustry, SRB2Kart, Kobo Deluxe, Flare, Veloren, PokerTH,
