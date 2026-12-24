@@ -28,6 +28,8 @@ _FUNDING = [
 _BROWSERS = ("firefox", "chromium", "brave", "librewolf", "vivaldi", "opera", "google-chrome-stable", "falkon",
              "qutebrowser", "epiphany", "thorium-browser")
 
+_PACKAGES = "/var/lib/pacman/local"
+
 
 def _open_url(_parent, url):
     # Not Gtk.UriLauncher: it asks the xdg-desktop-portal, which in a bare X11 WM session often has no working
@@ -141,6 +143,29 @@ def _steam_version():
     return f"Steam {out[1]}" if len(out) == 2 else _("Steam not installed")
 
 
+def _follow_steam(label):
+    """Keep the version right when Steam is installed, updated or removed, in this app or outside it."""
+    monitor = Gio.File.new_for_path(_PACKAGES).monitor_directory(Gio.FileMonitorFlags.NONE, None)
+    waiting = 0
+
+    def look():
+        nonlocal waiting
+        waiting = 0
+        threading.Thread(target=lambda: GLib.idle_add(label.set_label, _steam_version()), daemon=True).start()
+        return False
+
+    def changed(_monitor, file, _other, _event):
+        nonlocal waiting
+        if file.get_basename().startswith("steam-"):
+            if waiting:
+                GLib.source_remove(waiting)
+            # pacman makes the folder first and fills it after that
+            waiting = GLib.timeout_add_seconds(2, look)
+
+    monitor.connect("changed", changed)
+    label.steam_monitor = monitor  # without a reference the monitor stops
+
+
 def build_header(window):
     """The top row and the language note under it, as one box."""
     outer = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
@@ -153,6 +178,7 @@ def build_header(window):
     title.set_name("title")
     title.set_hexpand(True)
     lbl_version = Gtk.Label(label=_steam_version())
+    _follow_steam(lbl_version)
     lbl_version.add_css_class("info-label")
     lbl_version.set_valign(Gtk.Align.CENTER)
     btn_support = Gtk.Button(label=_("♥ Support"))

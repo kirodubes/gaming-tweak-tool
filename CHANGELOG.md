@@ -2,6 +2,15 @@
 
 ## 2026.12.24
 
+### Header: the Steam version stays right
+
+- **What Changed:** the top of the window follows Steam when it is installed, updated or removed, in this app or outside it. It kept saying
+  "Steam not installed" after **Set up Steam**, until the app was started again.
+- **Technical Details:** `_follow_steam()` watches pacman's folder of installed packages for `steam-*` and asks pacman two seconds after the
+  last change, because pacman makes the folder before it fills it.
+- **Tested** in a virtual machine (KiroTux XFCE): Set up Steam in the free app, Steam removed with pacman while Premium was open.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_header.py`, `CHANGELOG.md`
+
 ### Games: the TrackMania card follows Steam
 
 - **What Changed:** after **Set up Steam**, the card shows **Install with Steam** at once; it kept asking to set up Steam until the app
