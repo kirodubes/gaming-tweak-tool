@@ -34,8 +34,8 @@ class Game:
     command: str = ""
     # Where to get those files, shown from the badge's "Where to get them?" button
     files_hint: str = ""
-    # The button that downloads free files for it (gtt_shareware.py)
-    free_files: str = ""
+    # Free games come with it: downloaded after the install (gtt_shareware.py)
+    free_files: bool = False
     # Extra English search words (the sidebar search finds cards by name, description, package and these)
     keywords: str = ""
     # A free game on Steam: its number there. It has no package ("") and Steam itself installs, starts and removes it
@@ -544,10 +544,11 @@ GAMES = (
         source=CHAOTIC,
         premium=True,
         files_hint=N_(
-            "Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and Blood are for sale there. Copy the game's "
-            "files to a folder in ~/.config/raze."
+            "Raze comes with the free first episodes of Duke Nukem 3D and Shadow Warrior. The full Shadow Warrior (1997) is "
+            "free on GOG and Steam; Duke Nukem 3D and Blood are for sale there. Copy the game's files to a folder in "
+            "~/.config/raze."
         ),
-        free_files=N_("Get the free Duke Nukem 3D episode"),
+        free_files=True,
         keywords="duke nukem blood shadow warrior build engine",
     ),
 )
@@ -646,15 +647,12 @@ def is_shown(state, choice, query=""):
 
 
 def install_plan(game):
-    """One helper call that installs the game (the helper updates the system first, as Arch requires)."""
-    return Plan(
-        [
-            Step(
-                _("Update the whole system, then install: {pkgs}").format(pkgs=game.package),
-                _helper("install", game.package),
-            )
-        ]
+    """One helper call that installs the game (the helper updates the system first, as Arch requires), then its free files."""
+    install = Step(
+        _("Update the whole system, then install: {pkgs}").format(pkgs=game.package),
+        _helper("install", game.package),
     )
+    return Plan([install, *(free_files_plan().steps if game.free_files and gtt_shareware.missing() else [])])
 
 
 def remove_plan(game):
@@ -663,8 +661,9 @@ def remove_plan(game):
 
 
 def free_files_plan():
-    """Download the free Duke Nukem 3D episode as the user, without a password."""
-    return Plan([Step(_("Download the free first episode of Duke Nukem 3D (6 MB) from the Internet Archive"),
+    """Download the free episodes for Raze as the user, without a password."""
+    return Plan([Step(_("Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) from the Internet "
+                        "Archive"),
                       [sys.executable, gtt_shareware.__file__])])
 
 

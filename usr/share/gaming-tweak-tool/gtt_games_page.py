@@ -260,9 +260,10 @@ class GamesPage(Gtk.Box):
         elif state.installed:
             buttons.append(self._button(_("Play"), lambda: self._play(game), True))
             buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game), game.key)))
-            if game.free_files and not gtt_shareware.present():
-                # above Play: the game starts only when it has files
-                text.append(self._button(_(game.free_files), lambda: self._start(gtt_games.free_files_plan(), game.key)))
+            if game.free_files and gtt_shareware.missing():
+                # above Play: installed outside this app, or the download did not work
+                text.append(self._button(_("Get the free games"),
+                                         lambda: self._start(gtt_games.free_files_plan(), game.key)))
         elif state.in_repos:
             buttons.append(self._button(_("Install"), lambda: self._start(gtt_games.install_plan(game), game.key), True))
         elif state.needs == gtt_games.CHAOTIC:
@@ -328,13 +329,17 @@ class GamesPage(Gtk.Box):
 
     @staticmethod
     def _files_row(game):
-        """The yellow badge, with a button that tells where to get the files."""
+        """The badge that a game needs files or brings free ones, with a button that tells where to get (more of) them."""
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6)
-        row.append(badge(_("Needs files from the original game"), "gttp-badge-files"))
+        if game.free_files:
+            row.append(badge(_("Comes with two free games"), "gttp-badge-steam"))
+        else:
+            row.append(badge(_("Needs files from the original game"), "gttp-badge-files"))
         hint = Gtk.Label(label=_(game.files_hint), wrap=True, max_width_chars=40, xalign=0)
         for side in ("top", "bottom", "start", "end"):
             getattr(hint, f"set_margin_{side}")(8)
-        where = Gtk.MenuButton(label=_("Where to get them?"), popover=Gtk.Popover(child=hint))
+        where = Gtk.MenuButton(label=_("How to add more?") if game.free_files else _("Where to get them?"),
+                               popover=Gtk.Popover(child=hint))
         where.add_css_class("flat")
         where.add_css_class("gtt-where")
         row.append(where)

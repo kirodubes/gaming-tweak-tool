@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 15:48+0100\n"
+"POT-Creation-Date: 2026-12-24 16:10+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -202,7 +202,7 @@ msgid ""
 msgstr "关闭 ananicy-cpp：它和 GameMode 都会修改进程优先级，会相互冲突"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:653
+#: usr/share/gaming-tweak-tool/gtt_games.py:652
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -221,7 +221,7 @@ msgid "Turn off the GameMode service"
 msgstr "关闭 GameMode 服务"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:662
+#: usr/share/gaming-tweak-tool/gtt_games.py:660
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -600,21 +600,19 @@ msgstr "用现代引擎玩 Duke Nukem 3D、Blood 和 Shadow Warrior。"
 
 #: usr/share/gaming-tweak-tool/gtt_games.py:547
 msgid ""
-"Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and Blood are "
-"for sale there. Copy the game's files to a folder in ~/.config/raze."
-msgstr "Shadow Warrior（1997）在 GOG 和 Steam 上免费；Duke Nukem 3D 和 Blood 则在这两个平台上出售。将游戏文件复制到 ~/.config/raze 中的某个文件夹。"
+"Raze comes with the free first episodes of Duke Nukem 3D and Shadow Warrior. "
+"The full Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and "
+"Blood are for sale there. Copy the game's files to a folder in ~/.config/"
+"raze."
+msgstr "Raze 附带 Duke Nukem 3D 和 Shadow Warrior 的免费首集。完整的 Shadow Warrior（1997）可在 GOG 和 Steam 免费获取；Duke Nukem 3D 和 Blood 则需付费购买。将游戏文件复制到 ~/.config/raze 中的某个文件夹。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:550
-msgid "Get the free Duke Nukem 3D episode"
-msgstr "获取免费的 Duke Nukem 3D 章节"
-
-#: usr/share/gaming-tweak-tool/gtt_games.py:667
+#: usr/share/gaming-tweak-tool/gtt_games.py:665
 msgid ""
-"Download the free first episode of Duke Nukem 3D (6 MB) from the Internet "
-"Archive"
-msgstr "从 Internet Archive 下载免费的 Duke Nukem 3D 第一章（6 MB）"
+"Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) "
+"from the Internet Archive"
+msgstr "从 Internet Archive 下载 Duke Nukem 3D 和 Shadow Warrior 的免费首集（19 MB）"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:673
+#: usr/share/gaming-tweak-tool/gtt_games.py:672
 msgid "Turn on the chaotic-aur repository"
 msgstr "启用 chaotic-aur 软件仓库"
 
@@ -684,60 +682,72 @@ msgid "Get Premium on Ko-fi"
 msgstr "在Ko-fi获取Premium"
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:261
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:296
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:297
 msgid "Play"
 msgstr "开始游戏"
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:262
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:297
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:298
 msgid "Remove"
 msgstr "移除"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:267
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:265
+msgid "Get the free games"
+msgstr "获取免费游戏"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:268
 msgid "Install"
 msgstr "安装"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:269
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:270
 msgid "In the chaotic-aur repository"
 msgstr "在 chaotic-aur 软件仓库中"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:270
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:271
 msgid "Turn on chaotic-aur"
 msgstr "启用 chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:274
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
 msgid "In the AUR"
 msgstr "在 AUR 中"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:276
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:277
 msgid "Open in pamac"
 msgstr "在 pamac 中打开"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:279
 msgid "Install pamac or another AUR helper to build it."
 msgstr "安装 pamac 或其他 AUR 助手来构建它。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:290
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:291
 msgid "On Steam, free"
 msgstr "Steam 上免费"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:292
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:293
 msgid "Set up Steam first, on the Steam page of this app."
 msgstr "请先在此应用的 Steam 页面设置 Steam。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:299
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:300
 msgid "Install with Steam"
 msgstr "使用 Steam 安装"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:321
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:322
 msgid "Steam is opening…"
 msgstr "Steam 正在打开…"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:333
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:335
+msgid "Comes with two free games"
+msgstr "附带两款免费游戏"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:337
 msgid "Needs files from the original game"
 msgstr "需要原版游戏的文件"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:337
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:341
+msgid "How to add more?"
+msgstr "如何添加更多游戏？"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:341
 msgid "Where to get them?"
 msgstr "在哪里获取？"
 
@@ -1296,19 +1306,19 @@ msgstr "应用和 Steam 的版本、显卡和驱动一目了然。"
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "每项设置的存放位置，并附有打开其文件夹的按钮。"
 
-#: usr/share/gaming-tweak-tool/gtt_shareware.py:51
-msgid "The downloaded file is not the one we know, so nothing was installed."
-msgstr "下载的文件不是我们认识的那个，因此没有安装任何内容。"
+#: usr/share/gaming-tweak-tool/gtt_shareware.py:74
+msgid "The downloaded file is not the one we know, so it was not used."
+msgstr "下载的文件不是我们已知的版本，因此未使用。"
 
-#: usr/share/gaming-tweak-tool/gtt_shareware.py:54
+#: usr/share/gaming-tweak-tool/gtt_shareware.py:77
 #, python-brace-format
 msgid "The download did not work: {reason}"
 msgstr "下载失败：{reason}"
 
-#: usr/share/gaming-tweak-tool/gtt_shareware.py:56
+#: usr/share/gaming-tweak-tool/gtt_shareware.py:80
 #, python-brace-format
-msgid "Duke Nukem 3D is ready. Its files and their licence are in {folder}."
-msgstr "Duke Nukem 3D 已准备就绪。它的文件和许可证位于 {folder}。"
+msgid "{title} is ready. Its files and their licence are in {folder}."
+msgstr "{title} 已准备就绪。游戏文件及其许可证位于 {folder}。"
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:31
 msgid "Get Steam working: 32-bit repository, matching drivers, GameMode."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 15:48+0100\n"
+"POT-Creation-Date: 2026-12-24 16:10+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -226,7 +226,7 @@ msgstr ""
 "processi e si ostacolano"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:653
+#: usr/share/gaming-tweak-tool/gtt_games.py:652
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -245,7 +245,7 @@ msgid "Turn off the GameMode service"
 msgstr "Disattiva il servizio GameMode"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:662
+#: usr/share/gaming-tweak-tool/gtt_games.py:660
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -644,21 +644,19 @@ msgstr "Gioca a Duke Nukem 3D, Blood e Shadow Warrior con un motore moderno."
 
 #: usr/share/gaming-tweak-tool/gtt_games.py:547
 msgid ""
-"Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and Blood are "
-"for sale there. Copy the game's files to a folder in ~/.config/raze."
-msgstr "Shadow Warrior (1997) è gratis su GOG e Steam; Duke Nukem 3D e Blood sono in vendita lì. Copia i file del gioco in una cartella in ~/.config/raze."
+"Raze comes with the free first episodes of Duke Nukem 3D and Shadow Warrior. "
+"The full Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and "
+"Blood are for sale there. Copy the game's files to a folder in ~/.config/"
+"raze."
+msgstr "Raze include gli episodi iniziali gratuiti di Duke Nukem 3D e Shadow Warrior. Shadow Warrior (1997) completo è gratuito su GOG e Steam; Duke Nukem 3D e Blood sono in vendita su entrambe le piattaforme. Copia i file del gioco in una cartella in ~/.config/raze."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:550
-msgid "Get the free Duke Nukem 3D episode"
-msgstr "Ottieni l’episodio gratuito di Duke Nukem 3D"
-
-#: usr/share/gaming-tweak-tool/gtt_games.py:667
+#: usr/share/gaming-tweak-tool/gtt_games.py:665
 msgid ""
-"Download the free first episode of Duke Nukem 3D (6 MB) from the Internet "
-"Archive"
-msgstr "Scarica da Internet Archive il primo episodio gratuito di Duke Nukem 3D (6 MB)"
+"Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) "
+"from the Internet Archive"
+msgstr "Scarica gli episodi iniziali gratuiti di Duke Nukem 3D e Shadow Warrior (19 MB) da Internet Archive"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:673
+#: usr/share/gaming-tweak-tool/gtt_games.py:672
 msgid "Turn on the chaotic-aur repository"
 msgstr "Attiva il repository chaotic-aur"
 
@@ -731,60 +729,72 @@ msgid "Get Premium on Ko-fi"
 msgstr "Ottieni Premium su Ko-fi"
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:261
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:296
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:297
 msgid "Play"
 msgstr "Gioca"
 
 #: usr/share/gaming-tweak-tool/gtt_games_page.py:262
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:297
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:298
 msgid "Remove"
 msgstr "Rimuovi"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:267
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:265
+msgid "Get the free games"
+msgstr "Ottieni i giochi gratuiti"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:268
 msgid "Install"
 msgstr "Installa"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:269
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:270
 msgid "In the chaotic-aur repository"
 msgstr "Nel repository chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:270
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:271
 msgid "Turn on chaotic-aur"
 msgstr "Attiva chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:274
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
 msgid "In the AUR"
 msgstr "Nell'AUR"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:276
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:277
 msgid "Open in pamac"
 msgstr "Apri in pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:279
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Installa pamac o un altro helper AUR per compilarlo."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:290
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:291
 msgid "On Steam, free"
 msgstr "Su Steam, gratis"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:292
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:293
 msgid "Set up Steam first, on the Steam page of this app."
 msgstr "Configura prima Steam dalla pagina Steam di questa app."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:299
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:300
 msgid "Install with Steam"
 msgstr "Installa con Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:321
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:322
 msgid "Steam is opening…"
 msgstr "Steam si sta aprendo…"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:333
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:335
+msgid "Comes with two free games"
+msgstr "Include due giochi gratuiti"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:337
 msgid "Needs files from the original game"
 msgstr "Richiede i file del gioco originale"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:337
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:341
+msgid "How to add more?"
+msgstr "Come aggiungerne altri?"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:341
 msgid "Where to get them?"
 msgstr "Dove trovarli?"
 
@@ -1399,19 +1409,19 @@ msgid "Where every setting lives, with a button that opens its folder."
 msgstr ""
 "Dove si trova ogni impostazione, con un pulsante che ne apre la cartella."
 
-#: usr/share/gaming-tweak-tool/gtt_shareware.py:51
-msgid "The downloaded file is not the one we know, so nothing was installed."
-msgstr "Il file scaricato non è quello previsto, quindi non è stato installato nulla."
+#: usr/share/gaming-tweak-tool/gtt_shareware.py:74
+msgid "The downloaded file is not the one we know, so it was not used."
+msgstr "Il file scaricato non corrisponde a quello che conosciamo, quindi non è stato utilizzato."
 
-#: usr/share/gaming-tweak-tool/gtt_shareware.py:54
+#: usr/share/gaming-tweak-tool/gtt_shareware.py:77
 #, python-brace-format
 msgid "The download did not work: {reason}"
 msgstr "Il download non è riuscito: {reason}"
 
-#: usr/share/gaming-tweak-tool/gtt_shareware.py:56
+#: usr/share/gaming-tweak-tool/gtt_shareware.py:80
 #, python-brace-format
-msgid "Duke Nukem 3D is ready. Its files and their licence are in {folder}."
-msgstr "Duke Nukem 3D è pronto. I suoi file e la relativa licenza si trovano in {folder}."
+msgid "{title} is ready. Its files and their licence are in {folder}."
+msgstr "{title} è pronto. I suoi file e la relativa licenza si trovano in {folder}."
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:31
 msgid "Get Steam working: 32-bit repository, matching drivers, GameMode."

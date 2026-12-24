@@ -2,17 +2,16 @@
 
 ## 2026.12.24
 
-### Games: shared code for a free Duke Nukem 3D in Raze
+### Games: Raze comes with two free games
 
-- **What Changed:** the Raze card, which works in Premium, gets a button that downloads the free first episode of Duke Nukem 3D. Here the card
-  stays greyed; only the shared code and the text of the card change.
-- **Where to get them?** now says that Shadow Warrior (1997) is free on GOG and Steam.
-- **Technical Details:** `gtt_shareware.py` runs as a normal step of the page, as the user. It unpacks only the archive with the known SHA-256;
-  with another file or no network nothing is written, and the details tell why. The files are never in a package: the licence lets free websites
-  offer them, while selling them needs permission from 3D Realms. Raze does not look in Steam's folder by itself, so the text says to copy
-  the files. 6 texts, 13 languages.
-- **Tested** on a virtual screen: the button in Premium with the real download, and Raze up to the title screen with the file in that folder; the same
-  file in Raze on a PC with KDE Plasma. **Not tested:** Shadow Warrior in Raze.
+- **What Changed:** the Raze card, greyed here because it works in Premium, says **Comes with two free games**. The code is shared, so it changes here too.
+- **How to add more?** on the card says that the full Shadow Warrior (1997) is free on GOG and Steam, and where to copy files.
+- **Technical Details:** `gtt_shareware.py` runs as the second step of the install, as the user, without a password. It gets only the episodes that
+  Raze does not have yet, free or bought, and unpacks only an archive with the known SHA-256 into its own folder in `~/.config/raze`. No network:
+  Raze is installed, the details tell why, and the button tries again. The files are never in a package: the licences allow giving them away, while
+  selling them needs permission from 3D Realms. Raze does not look in Steam's folder by itself. 7 texts, 13 languages.
+- **Tested:** one click on Install in Premium on a clean virtual machine (KiroTux XFCE) without Raze; on a virtual screen, Duke Nukem 3D up to its title
+  screen and Shadow Warrior in its first level.
 - **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt_shareware.py}`, `tests/test_gtt.py`, `po/*`, `usr/share/locale/*`,
   `CLAUDE.md`, `CHANGELOG.md`
 

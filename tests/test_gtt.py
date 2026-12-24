@@ -1,5 +1,6 @@
 """Tests for the status rules and the Steam plans; no system access."""
 
+import dataclasses
 import hashlib
 import io
 from pathlib import Path
@@ -234,27 +235,40 @@ class Games(unittest.TestCase):
         self.assertFalse({g.package for g in gg.GAMES if g.package and not g.premium} - allowed)
         self.assertFalse({g.package for g in gg.GAMES if g.premium} & allowed)
 
-    def test_free_duke_only_from_the_known_archive(self):
+    def test_free_episodes_only_from_the_known_archives(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp, "raze")
-            self.assertFalse(sw.present(root))
-            with self.assertRaises(ValueError):
-                sw.unpack(b"something else", root / "duke")
-            self.assertFalse(root.exists())
-            inner, outer = io.BytesIO(), io.BytesIO()
-            with zipfile.ZipFile(inner, "w") as z:
-                for name in sw.FILES:
-                    z.writestr(name, name)
-            with zipfile.ZipFile(outer, "w") as z:
-                z.writestr(sw.INNER, inner.getvalue())
-            with mock.patch.object(sw, "SHA256", hashlib.sha256(outer.getvalue()).hexdigest()):
-                sw.unpack(outer.getvalue(), root / "duke")
-            self.assertEqual({p.name for p in (root / "duke").iterdir()}, set(sw.FILES))
-            self.assertTrue(sw.present(root))
+            self.assertEqual(sw.missing(root), list(sw.EPISODES))
+            for n, episode in enumerate(sw.EPISODES, 1):
+                with self.assertRaises(ValueError):
+                    sw.unpack(episode, b"something else", root)
+                self.assertFalse((root / episode.folder).exists())
+                inner, outer = io.BytesIO(), io.BytesIO()
+                with zipfile.ZipFile(inner, "w") as z:
+                    for name in episode.files:
+                        z.writestr(name, name)
+                with zipfile.ZipFile(outer, "w") as z:
+                    z.writestr(episode.inner, inner.getvalue())
+                known = dataclasses.replace(episode, sha256=hashlib.sha256(outer.getvalue()).hexdigest())
+                sw.unpack(known, outer.getvalue(), root)
+                self.assertEqual({p.name for p in (root / episode.folder).iterdir()}, set(episode.files))
+                self.assertEqual(sw.missing(root), list(sw.EPISODES[n:]))
 
-    def test_free_files_need_no_password(self):
-        self.assertNotIn("pkexec", gg.free_files_plan().steps[0].argv)
-        self.assertEqual([g.key for g in gg.GAMES if g.free_files], ["raze"])
+    def test_a_bought_game_counts_too(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "bought").mkdir()
+            Path(tmp, "bought/sw.grp").touch()
+            self.assertEqual([e.title for e in sw.missing(Path(tmp))], ["Duke Nukem 3D"])
+
+    def test_raze_is_installed_with_its_free_games(self):
+        raze = next(g for g in gg.GAMES if g.free_files)
+        self.assertEqual(raze.key, "raze")
+        with mock.patch.object(gg.gtt_shareware, "missing", return_value=list(sw.EPISODES)):
+            install, download = gg.install_plan(raze).steps
+        self.assertIn("pkexec", install.argv)
+        self.assertNotIn("pkexec", download.argv)
+        with mock.patch.object(gg.gtt_shareware, "missing", return_value=[]):
+            self.assertEqual(len(gg.install_plan(raze).steps), 1)
 
     def test_needs_files_always_says_where(self):
         for game in gg.GAMES:
