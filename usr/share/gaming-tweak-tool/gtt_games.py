@@ -7,7 +7,7 @@ import subprocess
 import sys
 import threading
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 import gtt_shareware
@@ -32,6 +32,7 @@ class Game:
     needs_files: bool = False
     source: str = ""
     command: str = ""
+    arguments: tuple = ()
     # Where to get those files, shown from the badge's "Where to get them?" button
     files_hint: str = ""
     # Free games come with it: downloaded after the install (gtt_shareware.py)
@@ -546,7 +547,7 @@ GAMES = (
         files_hint=N_(
             "Raze comes with the free first episodes of Duke Nukem 3D and Shadow Warrior. The full Shadow Warrior (1997) is "
             "free on GOG and Steam; Duke Nukem 3D and Blood are for sale there. Copy the game's files to a folder in "
-            "~/.config/raze."
+            "~/.config/raze, and start Raze from your app menu."
         ),
         free_files=True,
         keywords="duke nukem blood shadow warrior build engine",
@@ -660,6 +661,15 @@ def remove_plan(game):
     return Plan([Step(_("Remove: {pkgs}").format(pkgs=game.package), _helper("remove", game.package))])
 
 
+def free_games(game):
+    """(title, game) for each free game that is there; each starts by itself: Raze's own menu can stay empty."""
+    if not game.free_files:
+        return []
+    missing = gtt_shareware.missing()
+    return [(episode.title, replace(game, arguments=("-gamegrp", episode.files[-1])))
+            for episode in gtt_shareware.EPISODES if episode not in missing]
+
+
 def free_files_plan():
     """Download the free episodes for Raze as the user, without a password."""
     return Plan([Step(_("Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) from the Internet "
@@ -678,7 +688,7 @@ played_at = None
 
 def play_argv(game, gamemode):
     """The command that starts a game, through GameMode when the user wants that and it is installed."""
-    argv = [game.command or game.package]
+    argv = [game.command or game.package, *game.arguments]
     return ["gamemoderun", *argv] if gamemode and shutil.which("gamemoderun") else argv
 
 

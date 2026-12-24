@@ -9,9 +9,11 @@
 - **Technical Details:** `gtt_shareware.py` runs as the second step of the install, as the user, without a password. It gets only the episodes that
   Raze does not have yet, free or bought, and unpacks only an archive with the known SHA-256 into its own folder in `~/.config/raze`. No network:
   Raze is installed, the details tell why, and the button tries again. The files are never in a package: the licences allow giving them away, while
-  selling them needs permission from 3D Realms. Raze does not look in Steam's folder by itself. 7 texts, 13 languages.
-- **Tested:** one click on Install in Premium on a clean virtual machine (KiroTux XFCE) without Raze; on a virtual screen, Duke Nukem 3D up to its title
-  screen and Shadow Warrior in its first level.
+  selling them needs permission from 3D Realms. Raze does not look in Steam's folder by itself. With two games
+  Raze first shows its own menu to choose one, and that window stayed empty on Plasma (Wayland) and in a virtual machine with XFCE; the buttons start
+  Raze with `-gamegrp`, which skips it. 8 texts, 13 languages.
+- **Tested:** one click on Install in Premium on a clean virtual machine (KiroTux XFCE) without Raze; on a virtual screen, both buttons, and Shadow
+  Warrior in its first level. **Not tested:** the two buttons on a real desktop.
 - **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt_shareware.py}`, `tests/test_gtt.py`, `po/*`, `usr/share/locale/*`,
   `CLAUDE.md`, `CHANGELOG.md`
 

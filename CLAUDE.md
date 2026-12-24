@@ -33,6 +33,7 @@ Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arc
 - **Raze comes with two free games** (`gtt_shareware.py`, byte-identical in both apps; Erik, 2026-12-24: users must not have to find files themselves):
   the shareware of Duke Nukem 3D and Shadow Warrior, downloaded as part of Install, never shipped in a package or hosted by us (selling it needs
   permission from 3D Realms). The SHA-256 is fixed; when the Internet Archive changes a file, look at the new one first.
+  Each game has its own button (`-gamegrp`): Raze's own menu stayed empty on real desktops.
 - **A game on Steam** (`steam_id`, Erik, 2026-12-24, TrackMania): no package (`""`), never on the allowlist; `steam://` links let Steam install,
   start and remove it, and never through GameMode. **A Premium game** (`premium=True`: Minecraft, Raze): greyed here with the Ko-fi button, only
   its title and description are public, and its package is on Premium's allowlist only (a test checks it).

@@ -258,10 +258,20 @@ class GamesPage(Gtk.Box):
         elif game.steam_id:
             self._steam_buttons(state, text, buttons)
         elif state.installed:
-            buttons.append(self._button(_("Play"), lambda: self._play(game), True))
+            free = gtt_games.free_games(game)
+            if free:
+                row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6, margin_top=4)
+                for title, one in free:
+                    # short: a wide row would put the cards of the whole page in one column
+                    play = self._button(f"▶ {title}", lambda g=one: self._play(g), True)
+                    play.set_tooltip_text(_("Play {title}").format(title=title))
+                    row.append(play)
+                text.append(row)
+            else:
+                buttons.append(self._button(_("Play"), lambda: self._play(game), True))
             buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game), game.key)))
             if game.free_files and gtt_shareware.missing():
-                # above Play: installed outside this app, or the download did not work
+                # installed outside this app, or the download did not work
                 text.append(self._button(_("Get the free games"),
                                          lambda: self._start(gtt_games.free_files_plan(), game.key)))
         elif state.in_repos:

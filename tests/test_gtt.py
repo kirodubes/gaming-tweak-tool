@@ -260,6 +260,16 @@ class Games(unittest.TestCase):
             Path(tmp, "bought/sw.grp").touch()
             self.assertEqual([e.title for e in sw.missing(Path(tmp))], ["Duke Nukem 3D"])
 
+    def test_each_free_game_has_its_own_start(self):
+        raze = next(g for g in gg.GAMES if g.free_files)
+        with mock.patch.object(gg.gtt_shareware, "missing", return_value=[]):
+            games = gg.free_games(raze)
+        self.assertEqual([gg.play_argv(g, False) for _title, g in games],
+                         [["raze", "-gamegrp", "DUKE3D.GRP"], ["raze", "-gamegrp", "SW.GRP"]])
+        with mock.patch.object(gg.gtt_shareware, "missing", return_value=list(sw.EPISODES)):
+            self.assertEqual(gg.free_games(raze), [])
+        self.assertEqual(gg.free_games(gg.GAMES[0]), [])
+
     def test_raze_is_installed_with_its_free_games(self):
         raze = next(g for g in gg.GAMES if g.free_files)
         self.assertEqual(raze.key, "raze")
