@@ -1,6 +1,7 @@
 """Tests for the status rules and the Steam plans; no system access."""
 
 import sys
+import tempfile
 import unittest
 from unittest import mock
 from pathlib import Path
@@ -182,9 +183,45 @@ class Games(unittest.TestCase):
         for game in gg.GAMES:
             self.assertTrue((self.APP / "icons" / f"{game.key}.svg").is_file(), game.key)
 
+    @staticmethod
+    def _steam_game():
+        return next(g for g in gg.GAMES if g.steam_id)
+
+    def test_a_steam_game_is_no_package(self):
+        game = self._steam_game()
+        self.assertEqual((game.package, game.source), ("", ""))
+        self.assertNotIn("", gg.all_packages())
+
+    def test_steam_card_states(self):
+        game = self._steam_game()
+        self.assertEqual(gg.game_state(game, {}, set(), True).needs, gg.STEAM)
+        ready = gg.game_state(game, {"steam": "1"}, set(), True)
+        self.assertEqual((ready.installed, ready.needs), (False, ""))
+        self.assertTrue(gg.game_state(game, {"steam": "1"}, set(), True, {game.steam_id}).installed)
+        self.assertFalse(gg.game_state(game, {}, set(), True, {game.steam_id}).installed)
+
+    def test_steam_games_in_every_library_once_complete(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root, extra = Path(tmp, "Steam"), Path(tmp, "disk")
+            for folder in (root, extra):
+                (folder / "steamapps").mkdir(parents=True)
+            (root / "steamapps/libraryfolders.vdf").write_text(f'"0" {{ "path"\t\t"{extra}" }}')
+            (root / "steamapps/appmanifest_1.acf").write_text('"StateFlags"\t\t"4"')
+            (root / "steamapps/appmanifest_2.acf").write_text('"StateFlags"\t\t"1026"')
+            (extra / "steamapps/appmanifest_11020.acf").write_text('"StateFlags"\t\t"6"')
+            self.assertEqual(gg.steam_games([root]), {"1", "11020"})
+            self.assertEqual(gg.steam_games([Path(tmp, "nowhere")]), set())
+
+    def test_a_steam_game_starts_without_gamemode(self):
+        with mock.patch.object(gg.subprocess, "Popen") as popen:
+            gg.play(self._steam_game(), True)
+        self.assertEqual(popen.call_args.args[0], ["steam", "steam://rungameid/11020"])
+
     def test_every_game_is_on_the_allowlist(self):
         allowlist = Path(__file__).resolve().parents[1] / "usr/lib" / 'gaming-tweak-tool' / "allowlist"
-        self.assertFalse(set(gg.all_packages()) - set(allowlist.read_text().split()))
+        allowed = set(allowlist.read_text().split())
+        self.assertFalse({g.package for g in gg.GAMES if g.package and not g.premium} - allowed)
+        self.assertFalse({g.package for g in gg.GAMES if g.premium} & allowed)
 
     def test_needs_files_always_says_where(self):
         for game in gg.GAMES:

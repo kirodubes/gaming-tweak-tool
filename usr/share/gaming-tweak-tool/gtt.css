@@ -35,6 +35,8 @@ label.info-label {
 .gttp-badge { font-size: 0.85em; font-weight: bold; }
 .gttp-badge-chaotic { color: #e0567a; }
 .gttp-badge-aur { color: #3daee9; }
+.gttp-badge-steam { color: #3daee9; }
+.gttp-badge-premium { color: #e0567a; }
 .gttp-badge-files { color: #e5a50a; }
 .gtt-chip { border-radius: 16px; padding: 4px 14px; font-weight: bold; }
 .gtt-chip:checked { color: #ffffff; }

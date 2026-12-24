@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 11:32+0100\n"
+"POT-Creation-Date: 2026-12-24 13:41+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -176,11 +176,25 @@ msgstr ""
 "набор."
 
 #: usr/share/gaming-tweak-tool/gtt_explain.py:32
-#: usr/share/gaming-tweak-tool/gtt_explain.py:35
+#: usr/share/gaming-tweak-tool/gtt_explain.py:38
 msgid "You cannot install the programs with this label. Everything else works."
 msgstr "Программы с этой пометкой нельзя установить. Всё остальное работает."
 
 #: usr/share/gaming-tweak-tool/gtt_explain.py:33
+msgid "Steam is a shop and a player for games. This game costs nothing there."
+msgstr ""
+"Steam — это магазин и программа для запуска игр. Эта игра там бесплатна."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:34
+msgid "You want to play this game. Steam asks you to make a free account."
+msgstr ""
+"Вы хотите играть в эту игру. Steam просит создать бесплатную учётную запись."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:35
+msgid "You cannot play this game. Everything else works."
+msgstr "В эту игру нельзя играть. Всё остальное работает."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:36
 msgid ""
 "A collection of recipes by Arch users. Your computer builds the program "
 "itself from such a recipe."
@@ -188,7 +202,7 @@ msgstr ""
 "Набор рецептов от пользователей Arch. Компьютер сам собирает программу по "
 "такому рецепту."
 
-#: usr/share/gaming-tweak-tool/gtt_explain.py:34
+#: usr/share/gaming-tweak-tool/gtt_explain.py:37
 msgid ""
 "You want a program with this label. Building can take a while, and nobody "
 "checks every recipe."
@@ -205,7 +219,7 @@ msgstr ""
 "мешают друг другу"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:415
+#: usr/share/gaming-tweak-tool/gtt_games.py:642
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -224,7 +238,7 @@ msgid "Turn off the GameMode service"
 msgstr "Отключить службу GameMode"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:424
+#: usr/share/gaming-tweak-tool/gtt_games.py:651
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -234,64 +248,64 @@ msgstr "Удалить: {pkgs}"
 msgid "Turn ananicy-cpp back on"
 msgstr "Снова включить ananicy-cpp"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:38
+#: usr/share/gaming-tweak-tool/gtt_games.py:45
 msgid "Strategy"
 msgstr "Стратегии"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:39
+#: usr/share/gaming-tweak-tool/gtt_games.py:46
 msgid "Racing & sports"
 msgstr "Гонки и спорт"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:40
+#: usr/share/gaming-tweak-tool/gtt_games.py:47
 msgid "Shooters"
 msgstr "Шутеры"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:41
+#: usr/share/gaming-tweak-tool/gtt_games.py:48
 msgid "Adventure & RPG"
 msgstr "Приключения и RPG"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:42
+#: usr/share/gaming-tweak-tool/gtt_games.py:49
 msgid "Puzzle & casual"
 msgstr "Головоломки и казуальные"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:43
+#: usr/share/gaming-tweak-tool/gtt_games.py:50
 msgid "Building & simulation"
 msgstr "Строительство и симуляторы"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:44
+#: usr/share/gaming-tweak-tool/gtt_games.py:51
 msgid "Retro & emulators"
 msgstr "Ретро и эмуляторы"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:45
+#: usr/share/gaming-tweak-tool/gtt_games.py:52
 msgid "Classic game engines"
 msgstr "Движки классических игр"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:50
+#: usr/share/gaming-tweak-tool/gtt_games.py:57
 msgid "Build an ancient civilization and lead it in real-time battles."
 msgstr ""
 "Постройте древнюю цивилизацию и ведите её в сражения в реальном времени."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:56
+#: usr/share/gaming-tweak-tool/gtt_games.py:63
 msgid "Command fantasy armies in turn-based tactical battles."
 msgstr "Командуйте фэнтезийными армиями в пошаговых тактических боях."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:59
+#: usr/share/gaming-tweak-tool/gtt_games.py:66
 msgid "Lead a team of hedgehogs in turn-based artillery duels."
 msgstr "Ведите команду ежей в пошаговых артиллерийских дуэлях."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:66
+#: usr/share/gaming-tweak-tool/gtt_games.py:73
 msgid "Gather resources and command armies in a 3D fantasy realm."
 msgstr "Собирайте ресурсы и командуйте армиями в 3D-мире фэнтези."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:73
+#: usr/share/gaming-tweak-tool/gtt_games.py:80
 msgid "Play remade classic real-time strategy games."
 msgstr "Играйте в обновлённые классические стратегии в реальном времени."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:82
+#: usr/share/gaming-tweak-tool/gtt_games.py:89
 msgid "Play an open-source engine for Heroes of Might and Magic III."
 msgstr "Играйте на открытом движке для Heroes of Might and Magic III."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:87
+#: usr/share/gaming-tweak-tool/gtt_games.py:94
 msgid ""
 "Buy Heroes of Might and Magic III Complete on GOG; vcmibuilder copies the "
 "files from its installer."
@@ -299,106 +313,142 @@ msgstr ""
 "Купите Heroes of Might and Magic III Complete в GOG; vcmibuilder скопирует "
 "файлы из его установщика."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:96
+#: usr/share/gaming-tweak-tool/gtt_games.py:103
 msgid "Build a base and fight in a post-apocalyptic real-time war."
 msgstr ""
 "Постройте базу и сражайтесь в постапокалиптической войне в реальном времени."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:103
+#: usr/share/gaming-tweak-tool/gtt_games.py:110
 msgid "Build up a settlement and its economy, in the style of Settlers."
 msgstr "Развивайте поселение и его экономику в стиле The Settlers."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:112
+#: usr/share/gaming-tweak-tool/gtt_games.py:118
+msgid "Defend your base with towers, factories and conveyor belts."
+msgstr "Защищайте свою базу с помощью башен, фабрик и конвейерных лент."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:128
 msgid "Race light cycles and trap your rivals behind your trail."
 msgstr "Гоняйте на светоциклах и запирайте соперников за своим следом."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:119
+#: usr/share/gaming-tweak-tool/gtt_games.py:135
 msgid "Race karts and grab items on colorful tracks."
 msgstr "Гоняйте на картах и собирайте предметы на ярких трассах."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:128
+#: usr/share/gaming-tweak-tool/gtt_games.py:143
+msgid "Race Sonic characters in karts, alone or online."
+msgstr "Гоняйте на картах за персонажей Sonic в одиночку или по сети."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:152
+msgid "Race against the clock on tracks full of loops and jumps."
+msgstr "Соревнуйтесь со временем на трассах с петлями и трамплинами."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:162
 msgid "Pilot a spaceship in a fast vertical shooter."
 msgstr "Управляйте кораблём в быстром вертикальном шутере."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:135
+#: usr/share/gaming-tweak-tool/gtt_games.py:169
 msgid "Solve cooperative platform maps with hook and gun."
 msgstr "Проходите кооперативные карты-платформеры с крюком и оружием."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:144
+#: usr/share/gaming-tweak-tool/gtt_games.py:178
+msgid "Destroy enemy bases in space in a fast arcade shooter."
+msgstr "Уничтожайте вражеские базы в космосе в динамичном аркадном шутере."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:187
 msgid "Fight in fast 2D multiplayer matches with a hook and guns."
 msgstr ""
 "Сражайтесь в быстрых 2D-матчах для нескольких игроков с крюком и оружием."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:151
+#: usr/share/gaming-tweak-tool/gtt_games.py:194
 msgid "Play a fast arena shooter with many game modes."
 msgstr "Играйте в быстрый аренный шутер с множеством режимов."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:161
+#: usr/share/gaming-tweak-tool/gtt_games.py:204
 msgid "Survive in a post-apocalyptic world full of zombies."
 msgstr "Выживайте в постапокалиптическом мире, полном зомби."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:165
+#: usr/share/gaming-tweak-tool/gtt_games.py:208
 msgid "Explore deep dungeons in a classic roguelike."
 msgstr "Исследуйте глубокие подземелья в классическом рогалике."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:167
+#: usr/share/gaming-tweak-tool/gtt_games.py:210
 msgid "Fly a spaceship, trade and fight across a 2D galaxy."
 msgstr "Управляйте кораблём, торгуйте и сражайтесь в 2D-галактике."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:173
+#: usr/share/gaming-tweak-tool/gtt_games.py:216
+msgid "Fight monsters and collect loot in a fantasy action RPG."
+msgstr "Сражайтесь с монстрами и собирайте добычу в фэнтезийной экшен-RPG."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:226
 msgid "Fight rogue robots in a sci-fi role-playing game."
 msgstr ""
 "Сражайтесь с вышедшими из-под контроля роботами в научно-фантастической RPG."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:176
+#: usr/share/gaming-tweak-tool/gtt_games.py:229
 msgid "Explore space, trade and fight in a 2D space adventure."
 msgstr "Исследуйте космос, торгуйте и сражайтесь в 2D-космическом приключении."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:177
+#: usr/share/gaming-tweak-tool/gtt_games.py:230
 msgid "Descend through a dungeon in the classic text roguelike."
 msgstr "Спускайтесь в подземелье в классическом текстовом рогалике."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:178
+#: usr/share/gaming-tweak-tool/gtt_games.py:231
 msgid "Fly and trade across a full galaxy in a space adventure."
 msgstr "Летайте и торгуйте по всей галактике в космическом приключении."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:184
+#: usr/share/gaming-tweak-tool/gtt_games.py:237
 msgid "Fight through a pixel-art roguelike dungeon."
 msgstr "Пробивайтесь через пиксельное подземелье-рогалик."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:187
+#: usr/share/gaming-tweak-tool/gtt_games.py:244
+msgid "Explore a large open world of blocks with other players."
+msgstr "Исследуйте огромный открытый мир из блоков вместе с другими игроками."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:254
+msgid "Fit falling blocks together in a 3D pit."
+msgstr "Укладывайте падающие блоки в 3D-колодце."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:258
 msgid "Play trading card games online with friends."
 msgstr "Играйте в коллекционные карточные игры онлайн с друзьями."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:193
+#: usr/share/gaming-tweak-tool/gtt_games.py:264
 msgid "Guide penguins to safety in a Lemmings-like puzzle game."
 msgstr "Приведите пингвинов в безопасное место в головоломке в духе Lemmings."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:201
+#: usr/share/gaming-tweak-tool/gtt_games.py:272
+msgid "Play Texas Hold'em poker against the computer or online."
+msgstr "Играйте в покер Texas Hold'em против компьютера или по сети."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:282
+msgid "Steer a snake of heroes that attack by themselves."
+msgstr "Направляйте цепочку героев, которые атакуют самостоятельно."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:292
 msgid "Run through 3D platform levels in a Sonic fan game."
 msgstr "Пробегайте 3D-уровни платформера в фанатской игре о Сонике."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:210
+#: usr/share/gaming-tweak-tool/gtt_games.py:301
 msgid "Jump and run through 2D levels in a classic platformer."
 msgstr "Прыгайте и бегите по 2D-уровням в классическом платформере."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:214
+#: usr/share/gaming-tweak-tool/gtt_games.py:305
 msgid "Build and manage a dwarven fortress."
 msgstr "Постройте крепость дварфов и управляйте ею."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:216
+#: usr/share/gaming-tweak-tool/gtt_games.py:307
 msgid "Plan and grow a city while keeping its economy alive."
 msgstr "Планируйте и развивайте город, поддерживая его экономику."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:223
+#: usr/share/gaming-tweak-tool/gtt_games.py:314
 msgid "Build and explore blocky worlds, with mods and servers."
 msgstr "Стройте и исследуйте миры из блоков, с модами и серверами."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:231
+#: usr/share/gaming-tweak-tool/gtt_games.py:322
 msgid "Build and run a theme park, in an open RollerCoaster Tycoon 2."
 msgstr "Постройте и ведите парк развлечений в открытом RollerCoaster Tycoon 2."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:233
+#: usr/share/gaming-tweak-tool/gtt_games.py:324
 msgid ""
 "Buy RollerCoaster Tycoon 2 on GOG or Steam; OpenRCT2 asks for its folder the "
 "first time."
@@ -406,34 +456,52 @@ msgstr ""
 "Купите RollerCoaster Tycoon 2 в GOG или Steam; при первом запуске OpenRCT2 "
 "спросит его папку."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:241
+#: usr/share/gaming-tweak-tool/gtt_games.py:332
 msgid "Run a transport company with trains, buses, ships and planes."
 msgstr ""
 "Управляйте транспортной компанией с поездами, автобусами, кораблями и "
 "самолётами."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:250
+#: usr/share/gaming-tweak-tool/gtt_games.py:340
+msgid ""
+"Build and survive in a world of blocks, with the official launcher and your "
+"own account."
+msgstr ""
+"Стройте и выживайте в мире из блоков с официальным лаунчером и своей учётной "
+"записью."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:350
+msgid "Keep a space station running with other players, each with a job."
+msgstr ""
+"Поддерживайте работу космической станции вместе с другими игроками, у "
+"каждого из которых своя роль."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:359
+msgid "Dig, build and explore a world of blocks."
+msgstr "Копайте, стройте и исследуйте мир из блоков."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:369
 msgid "Play Nintendo DS games from your own ROMs."
 msgstr "Играйте в игры Nintendo DS с ваших ROM."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:252
+#: usr/share/gaming-tweak-tool/gtt_games.py:371
 msgid "Make copies of your own Nintendo DS cartridges."
 msgstr "Сделайте копии своих картриджей Nintendo DS."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:260
+#: usr/share/gaming-tweak-tool/gtt_games.py:379
 msgid "Play GameCube and Wii games from your own discs."
 msgstr "Играйте в игры GameCube и Wii с ваших дисков."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:262
+#: usr/share/gaming-tweak-tool/gtt_games.py:381
 msgid "Make copies of your own GameCube and Wii discs."
 msgstr "Сделайте копии своих дисков GameCube и Wii."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:270
+#: usr/share/gaming-tweak-tool/gtt_games.py:389
 msgid "Run classic DOS games and programs."
 msgstr "Запускайте классические игры и программы для DOS."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:272
-#: usr/share/gaming-tweak-tool/gtt_games.py:283
+#: usr/share/gaming-tweak-tool/gtt_games.py:391
+#: usr/share/gaming-tweak-tool/gtt_games.py:402
 msgid ""
 "Use DOS games you own, for example from GOG; many old games are free as "
 "shareware."
@@ -441,31 +509,63 @@ msgstr ""
 "Используйте свои игры для DOS, например из GOG; многие старые игры бесплатны "
 "как shareware."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:279
+#: usr/share/gaming-tweak-tool/gtt_games.py:398
 msgid "Run classic DOS games with a modern DOSBox."
 msgstr "Запускайте классические игры для DOS в современном DOSBox."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:290
+#: usr/share/gaming-tweak-tool/gtt_games.py:409
+msgid "Play PlayStation 1 games from your own discs."
+msgstr "Играйте в игры PlayStation 1 со своих дисков."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:413
+msgid ""
+"Make copies of your own PlayStation discs, with the BIOS from your own "
+"console."
+msgstr "Сделайте копии своих дисков PlayStation вместе с BIOS своей консоли."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:421
 msgid "Play Sega Dreamcast games from your own discs."
 msgstr "Играйте в игры Sega Dreamcast с ваших дисков."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:293
+#: usr/share/gaming-tweak-tool/gtt_games.py:424
 msgid "Make copies of your own Dreamcast discs."
 msgstr "Сделайте копии своих дисков Dreamcast."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:301
+#: usr/share/gaming-tweak-tool/gtt_games.py:432
 msgid "Play Nintendo 64 games from your own ROMs."
 msgstr "Играйте в игры Nintendo 64 с ваших ROM."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:303
+#: usr/share/gaming-tweak-tool/gtt_games.py:434
 msgid "Make copies of your own Nintendo 64 cartridges."
 msgstr "Сделайте копии своих картриджей Nintendo 64."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:311
+#: usr/share/gaming-tweak-tool/gtt_games.py:442
+msgid "Play PlayStation 2 games from your own discs."
+msgstr "Играйте в игры PlayStation 2 со своих дисков."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:446
+msgid ""
+"Make copies of your own PlayStation 2 discs, with the BIOS from your own "
+"console."
+msgstr "Сделайте копии своих дисков PlayStation 2 вместе с BIOS своей консоли."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:454
+msgid "Play PlayStation 3 games from your own discs."
+msgstr "Играйте в игры PlayStation 3 со своих дисков."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:459
+msgid ""
+"Make copies of your own PlayStation 3 discs. Sony offers the PlayStation 3 "
+"system software on its website."
+msgstr ""
+"Сделайте копии своих дисков PlayStation 3. Sony предлагает системное ПО "
+"PlayStation 3 на своём сайте."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:468
 msgid "Play Nintendo Switch games from your own files."
 msgstr "Играйте в игры Nintendo Switch из ваших файлов."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:314
+#: usr/share/gaming-tweak-tool/gtt_games.py:471
 msgid ""
 "Make copies of your own Switch games, with the keys and firmware from your "
 "own console."
@@ -473,11 +573,11 @@ msgstr ""
 "Сделайте копии своих игр для Switch вместе с ключами и прошивкой своей "
 "консоли."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:322
+#: usr/share/gaming-tweak-tool/gtt_games.py:479
 msgid "Play classic point-and-click adventures with your game files."
 msgstr "Играйте в классические квесты с вашими файлами игры."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:325
+#: usr/share/gaming-tweak-tool/gtt_games.py:482
 msgid ""
 "Use adventure games you own, or the free ones, like Beneath a Steel Sky, "
 "from scummvm.org/games."
@@ -485,11 +585,30 @@ msgstr ""
 "Используйте свои квесты или бесплатные, например Beneath a Steel Sky, с "
 "scummvm.org/games."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:335
+#: usr/share/gaming-tweak-tool/gtt_games.py:491
+msgid "Play PlayStation 4 games from your own copies."
+msgstr "Играйте в игры PlayStation 4 со своих копий."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:495
+msgid "Make copies of your own PlayStation 4 games from your own console."
+msgstr "Сделайте копии своих игр для PlayStation 4 со своей консоли."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:503
+msgid "Play games of the first Xbox from your own discs."
+msgstr "Играйте в игры для первой Xbox со своих дисков."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:507
+msgid ""
+"Make copies of your own Xbox discs, with the system files from your own "
+"console."
+msgstr ""
+"Сделайте копии своих дисков Xbox вместе с системными файлами своей консоли."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:516
 msgid "Play Doom and its mods with a modern engine."
 msgstr "Играйте в Doom и его моды на современном движке."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:338
+#: usr/share/gaming-tweak-tool/gtt_games.py:519
 msgid ""
 "Use Doom from Steam or GOG, or the free Freedoom game files from "
 "freedoom.github.io."
@@ -497,11 +616,11 @@ msgstr ""
 "Используйте Doom из Steam или GOG либо бесплатные файлы Freedoom с "
 "freedoom.github.io."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:346
+#: usr/share/gaming-tweak-tool/gtt_games.py:527
 msgid "Play The Elder Scrolls III: Morrowind on an open engine."
 msgstr "Играйте в The Elder Scrolls III: Morrowind на открытом движке."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:349
+#: usr/share/gaming-tweak-tool/gtt_games.py:530
 msgid ""
 "Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds "
 "the game folder."
@@ -509,35 +628,47 @@ msgstr ""
 "Купите Morrowind в GOG или Steam и установите; лаунчер OpenMW сам найдёт "
 "папку игры."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:429
+#: usr/share/gaming-tweak-tool/gtt_games.py:538
+msgid "Play Duke Nukem 3D, Blood and Shadow Warrior with a modern engine."
+msgstr "Играйте в Duke Nukem 3D, Blood и Shadow Warrior на современном движке."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:543
+msgid ""
+"Buy Duke Nukem 3D, Blood or Shadow Warrior on GOG or Steam, and copy its "
+"files to a folder in ~/.config/raze."
+msgstr ""
+"Купите Duke Nukem 3D, Blood или Shadow Warrior в GOG или Steam и скопируйте "
+"файлы игры в папку внутри ~/.config/raze."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:656
 msgid "Turn on the chaotic-aur repository"
 msgstr "Включить репозиторий chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:61
 msgid "All games"
 msgstr "Все игры"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:61
 msgid "Installed games"
 msgstr "Установленные игры"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:71
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:77
 msgid ""
-"These are games we picked from Arch's repositories and chaotic-aur. Many "
-"more are a search away."
+"These are games we picked from Arch's repositories, chaotic-aur and Steam. "
+"Many more are a search away."
 msgstr ""
-"Эти игры мы выбрали из репозиториев Arch и chaotic-aur. Многие другие — "
-"всего в одном поиске."
+"Эти игры мы выбрали из репозиториев Arch, chaotic-aur и Steam. Многие другие "
+"— всего в одном поиске."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:76
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:82
 msgid "More games in pamac"
 msgstr "Больше игр в pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:83
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:89
 msgid "Start the games on this page with GameMode"
 msgstr "Запускать игры с этой страницы через GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:113
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:119
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -547,7 +678,7 @@ msgstr ""
 "компьютера, пока вы играете, и возвращает всё обратно после выхода. Это "
 "можно изменить позже переключателем на этой странице."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:123
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -555,59 +686,87 @@ msgstr ""
 "GameMode ещё не установлен. Если выбрать «Да», сначала обновится система и "
 "установится GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:119
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:125
 msgid "Start games with GameMode?"
 msgstr "Запускать игры через GameMode?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:120
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:126
 msgid "No"
 msgstr "Нет"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:120
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:126
 msgid "Yes"
 msgstr "Да"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:197
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
 msgid "You have not installed any of the games on this page yet."
 msgstr "Вы ещё не установили ни одной игры с этой страницы."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:243
+#: usr/share/gaming-tweak-tool/gtt_premium.py:41
+msgid "Premium"
+msgstr "Premium"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:244
+#: usr/share/gaming-tweak-tool/gtt_premium.py:144
+msgid "Get Premium on Ko-fi"
+msgstr "Получить Premium на Ko-fi"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:251
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:283
 msgid "Play"
 msgstr "Играть"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:220
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:252
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:284
 msgid "Remove"
 msgstr "Удалить"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:222
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:254
 msgid "Install"
 msgstr "Установить"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:224
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:256
 msgid "In the chaotic-aur repository"
 msgstr "В репозитории chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:225
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:257
 msgid "Turn on chaotic-aur"
 msgstr "Включить chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:229
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:261
 msgid "In the AUR"
 msgstr "В AUR"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:231
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:263
 msgid "Open in pamac"
 msgstr "Открыть в pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:233
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:265
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Установите pamac или другой помощник AUR, чтобы собрать его."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:246
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:277
+msgid "On Steam, free"
+msgstr "В Steam бесплатно"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:279
+msgid "Set up Steam first, on the Steam page of this app."
+msgstr "Сначала настройте Steam на странице Steam этого приложения."
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:286
+msgid "Install with Steam"
+msgstr "Установить через Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:299
+msgid "Steam is opening…"
+msgstr "Steam открывается…"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:311
 msgid "Needs files from the original game"
 msgstr "Нужны файлы оригинальной игры"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:250
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:315
 msgid "Where to get them?"
 msgstr "Где их взять?"
 
@@ -942,10 +1101,6 @@ msgstr "Когда это нужно?"
 msgid "What is this?"
 msgstr "Что это такое?"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:41
-msgid "Premium"
-msgstr "Premium"
-
 #: usr/share/gaming-tweak-tool/gtt_premium.py:46
 #, python-brace-format
 msgid "A picture of {app}. Click to get it on Ko-fi."
@@ -972,10 +1127,6 @@ msgstr "Эта страница работает в {app}."
 #: usr/share/gaming-tweak-tool/gtt_premium.py:142
 msgid "This free tool only shows what it adds."
 msgstr "Этот бесплатный инструмент только показывает, что добавляет Premium."
-
-#: usr/share/gaming-tweak-tool/gtt_premium.py:144
-msgid "Get Premium on Ko-fi"
-msgstr "Получить Premium на Ko-fi"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:154
 msgid ""
@@ -1065,7 +1216,9 @@ msgstr "Отметьте игры, которые должны сохранят�
 msgid ""
 "Works on X11 desktops, and with Wayland on Cinnamon, Hyprland, niri and "
 "Wayfire."
-msgstr "Работает на рабочих столах X11, а с Wayland — в Cinnamon, Hyprland, niri и Wayfire."
+msgstr ""
+"Работает на рабочих столах X11, а с Wayland — в Cinnamon, Hyprland, niri и "
+"Wayfire."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid ""
@@ -1235,75 +1388,75 @@ msgid "Games"
 msgstr "Игры"
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:33
-msgid "Native Linux games, ready to install and play."
-msgstr "Нативные игры для Linux, готовые к установке и игре."
+msgid "Games for Linux, ready to install and play."
+msgstr "Игры для Linux, готовые к установке и игре."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:36
+#: usr/share/gaming-tweak-tool/gtt_shell.py:37
 msgid "Install or remove the launchers and tools gamers use."
 msgstr "Установите или удалите лаунчеры и инструменты для игр."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:36
+#: usr/share/gaming-tweak-tool/gtt_shell.py:37
 msgid "Launchers & tools"
 msgstr "Лаунчеры и инструменты"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:41
+#: usr/share/gaming-tweak-tool/gtt_shell.py:42
 msgid "Build the Launch options line for one of your Steam games."
 msgstr "Составьте строку параметров запуска для одной из ваших игр Steam."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:41
+#: usr/share/gaming-tweak-tool/gtt_shell.py:42
 msgid "Launch options"
 msgstr "Параметры запуска"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:43
+#: usr/share/gaming-tweak-tool/gtt_shell.py:44
 msgid "MangoHud"
 msgstr "MangoHud"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:43
+#: usr/share/gaming-tweak-tool/gtt_shell.py:44
 msgid "Pick how much MangoHud shows over your games."
 msgstr "Выберите, сколько MangoHud показывает поверх игр."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:45
+#: usr/share/gaming-tweak-tool/gtt_shell.py:46
 msgid "Controllers"
 msgstr "Контроллеры"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:45
+#: usr/share/gaming-tweak-tool/gtt_shell.py:46
 msgid ""
 "See which controllers this system finds and test their buttons and sticks."
 msgstr ""
 "Посмотрите, какие контроллеры видит система, и проверьте их кнопки и стики."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:49
 msgid "Keyboard"
 msgstr "Клавиатура"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:49
 msgid "Switch to QWERTY for your games, and back to your own keys after them."
 msgstr ""
 "Переключайтесь на QWERTY для игр, а после них — обратно на свои клавиши."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:52
 msgid "Monitor"
 msgstr "Монитор"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:52
 msgid "Processor, graphics card, memory and temperatures, live while you play."
 msgstr ""
 "Процессор, видеокарта, память и температуры в реальном времени во время игры."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:55
 msgid "Record"
 msgstr "Запись"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:55
 msgid "Save the great moments of your games as a clip, or record a whole game."
 msgstr ""
 "Сохраняйте классные моменты игр как клипы или записывайте игру целиком."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:58
 msgid "Game mode"
 msgstr "Игровой режим"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:58
 msgid ""
 "Set the whole computer for playing, by hand or with every game, and undo it "
 "all."
@@ -1311,41 +1464,41 @@ msgstr ""
 "Настройте весь компьютер для игры, вручную или с каждой игрой, и отмените "
 "всё."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:60
+#: usr/share/gaming-tweak-tool/gtt_shell.py:61
 msgid "Copy the saves of your games to a safe place, and put them back."
 msgstr "Копируйте сохранения игр в надёжное место и возвращайте их."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:60
+#: usr/share/gaming-tweak-tool/gtt_shell.py:61
 msgid "Save games"
 msgstr "Сохранения"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:63
+#: usr/share/gaming-tweak-tool/gtt_shell.py:64
 msgid "Optional tweaks for smoother games. Switch them on and off as you like."
 msgstr ""
 "Дополнительные настройки для более плавных игр. Включайте и выключайте их по "
 "желанию."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:63
+#: usr/share/gaming-tweak-tool/gtt_shell.py:64
 msgid "Tweaks"
 msgstr "Настройки"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:66
+#: usr/share/gaming-tweak-tool/gtt_shell.py:67
 msgid "Benchmarks"
 msgstr "Бенчмарки"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:66
+#: usr/share/gaming-tweak-tool/gtt_shell.py:67
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "Запустите бенчмарк из своей библиотеки Steam и сохраняйте результаты."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:68
+#: usr/share/gaming-tweak-tool/gtt_shell.py:69
 msgid "Status"
 msgstr "Состояние"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:68
+#: usr/share/gaming-tweak-tool/gtt_shell.py:69
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Что установлено и где это приложение хранит свои настройки."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:108
+#: usr/share/gaming-tweak-tool/gtt_shell.py:109
 msgid "Search"
 msgstr "Поиск"
 

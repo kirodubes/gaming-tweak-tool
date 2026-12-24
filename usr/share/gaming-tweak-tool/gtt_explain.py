@@ -30,6 +30,9 @@ CHAOTIC = (N_("An extra program collection for Arch Linux, run by volunteers. It
               "itself does not offer."),
            N_("You want a program with this label. The app asks before it turns the collection on."),
            N_("You cannot install the programs with this label. Everything else works."))
+STEAM_GAME = (N_("Steam is a shop and a player for games. This game costs nothing there."),
+              N_("You want to play this game. Steam asks you to make a free account."),
+              N_("You cannot play this game. Everything else works."))
 AUR = (N_("A collection of recipes by Arch users. Your computer builds the program itself from such a recipe."),
        N_("You want a program with this label. Building can take a while, and nobody checks every recipe."),
        N_("You cannot install the programs with this label. Everything else works."))

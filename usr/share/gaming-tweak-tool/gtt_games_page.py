@@ -1,4 +1,4 @@
-"""Games page: native Linux games as colourful cards by category, installed with one click.
+"""Games page: games for Linux as colourful cards by category, installed with one click.
 
 Byte-identical in Gaming Tweak Tool and Gaming Tweak Tool Premium (the Games page is free).
 """
@@ -21,14 +21,19 @@ from gtt_info import info_button
 
 # the saved answer: True, False, or missing as long as the user was never asked
 GAMEMODE_PREF = "games_gamemode"
+STEAM_SECONDS = 10
 
 
 class GamesPage(Gtk.Box):
     """Category chips on top, then the games of the chosen category as cards with Install, Play and Remove."""
 
-    def __init__(self, gamemode_note=""):
+    def __init__(self, gamemode_note="", get_premium=None):
+        """get_premium (free app only) opens the Premium page of a widget; without it the Premium games just work."""
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=10)
         self._gamemode_note = gamemode_note
+        self._get_premium = get_premium
+        self._on_steam = None
+        self._window = None
         self._gamemode = False
         self._filling = False
         # the game that waits for GameMode to be installed
@@ -46,6 +51,7 @@ class GamesPage(Gtk.Box):
         self.append(self._list)
         self._panel = RunPanel(self.refresh)
         self.append(self._panel)
+        self.connect("map", self._on_map)
         self.refresh()
 
     def _chips(self):
@@ -68,8 +74,8 @@ class GamesPage(Gtk.Box):
 
     def _pamac_row(self):
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=10)
-        text = muted(_("These are games we picked from Arch's repositories and chaotic-aur. Many more are a search "
-                       "away."))
+        text = muted(_("These are games we picked from Arch's repositories, chaotic-aur and Steam. Many more are "
+                       "a search away."))
         text.set_hexpand(True)
         row.append(text)
         if gtt_games.pamac_available():
@@ -103,7 +109,7 @@ class GamesPage(Gtk.Box):
     def _play(self, game):
         """Start a game; ask about GameMode the first time, and again when the user wants it but it is gone."""
         wanted = load_prefs().get(GAMEMODE_PREF)
-        if wanted is False or (wanted and self._gamemode):
+        if game.steam_id or wanted is False or (wanted and self._gamemode):
             gtt_games.play(game, wanted)
         else:
             self._ask_gamemode(game)
@@ -153,6 +159,21 @@ class GamesPage(Gtk.Box):
         self._query = query.strip().lower()
         self._show(self._states)
 
+    def _on_map(self, _widget):
+        if self._window is None:
+            self._window = self.get_root()
+            self._window.connect("notify::is-active", self._on_active)
+
+    def _on_active(self, window, _pspec):
+        """Steam installs and removes in its own window: look again when the user comes back from there."""
+        if window.is_active() and self._on_steam is not None and not self._panel.busy:
+            threading.Thread(target=self._look_at_steam, daemon=True).start()
+
+    def _look_at_steam(self):
+        # only when something changed: new cards put the page back at its top
+        if gtt_games.steam_games() != self._on_steam:
+            GLib.idle_add(self.refresh)
+
     def refresh(self):
         """Ask pacman off the GTK thread, then redraw the cards."""
         threading.Thread(target=self._collect, daemon=True).start()
@@ -164,7 +185,8 @@ class GamesPage(Gtk.Box):
             chaotic = gtt_games.chaotic_enabled(gtt_status.PACMAN_CONF.read_text())
         except OSError:
             chaotic = False
-        states = [gtt_games.game_state(g, installed, in_repo, chaotic) for g in gtt_games.GAMES]
+        self._on_steam = gtt_games.steam_games()
+        states = [gtt_games.game_state(g, installed, in_repo, chaotic, self._on_steam) for g in gtt_games.GAMES]
         GLib.idle_add(self._collected, states, "gamemode" in installed)
 
     def _collected(self, states, gamemode):
@@ -215,7 +237,17 @@ class GamesPage(Gtk.Box):
         if game.needs_files:
             text.append(self._files_row(game))
         buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6, margin_top=4)
-        if state.installed:
+        if game.premium and self._get_premium:
+            for part in (box.get_first_child(), head, description):
+                part.set_sensitive(False)
+            text.append(badge(_("Premium"), "gttp-badge-premium"))
+            get = Gtk.Button(label=_("Get Premium on Ko-fi"), halign=Gtk.Align.START)
+            get.add_css_class("support-button")
+            get.connect("clicked", self._get_premium)
+            buttons.append(get)
+        elif game.steam_id:
+            self._steam_buttons(state, text, buttons)
+        elif state.installed:
             buttons.append(self._button(_("Play"), lambda: self._play(game), True))
             buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game), game.key)))
         elif state.in_repos:
@@ -238,6 +270,39 @@ class GamesPage(Gtk.Box):
             buttons.append(line)
         box.append(text)
         return box
+
+    def _steam_buttons(self, state, text, buttons):
+        """The buttons of a game that Steam installs, starts and removes."""
+        game = state.game
+        text.append(badge(_("On Steam, free"), "gttp-badge-steam", gtt_explain.STEAM_GAME))
+        if state.needs == gtt_games.STEAM:
+            hint = muted(_("Set up Steam first, on the Steam page of this app."))
+            hint.set_max_width_chars(34)
+            text.append(hint)
+        elif state.installed:
+            buttons.append(self._steam_button(_("Play"), lambda: self._play(game), True))
+            buttons.append(self._steam_button(_("Remove"), lambda: gtt_games.steam_ask("uninstall", game)))
+        else:
+            buttons.append(self._steam_button(_("Install with Steam"), lambda: gtt_games.steam_ask("install", game),
+                                              True))
+
+    def _steam_button(self, label, action, suggested=False):
+        """A button that says that Steam is coming: its window can take a while."""
+        button = self._button(label, None, suggested)
+
+        def back():
+            button.set_label(label)
+            button.set_sensitive(not self._panel.busy)
+            return False
+
+        def clicked(_widget):
+            button.set_label(_("Steam is opening…"))
+            button.set_sensitive(False)
+            GLib.timeout_add_seconds(STEAM_SECONDS, back)
+            action()
+
+        button.connect("clicked", clicked)
+        return button
 
     @staticmethod
     def _files_row(game):

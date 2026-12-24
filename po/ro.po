@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 11:32+0100\n"
+"POT-Creation-Date: 2026-12-24 13:41+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -183,11 +183,25 @@ msgstr ""
 "colecția."
 
 #: usr/share/gaming-tweak-tool/gtt_explain.py:32
-#: usr/share/gaming-tweak-tool/gtt_explain.py:35
+#: usr/share/gaming-tweak-tool/gtt_explain.py:38
 msgid "You cannot install the programs with this label. Everything else works."
 msgstr "Nu poți instala programele cu această etichetă. Restul funcționează."
 
 #: usr/share/gaming-tweak-tool/gtt_explain.py:33
+msgid "Steam is a shop and a player for games. This game costs nothing there."
+msgstr ""
+"Steam este un magazin de jocuri și programul cu care le joci. Acest joc este "
+"gratuit acolo."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:34
+msgid "You want to play this game. Steam asks you to make a free account."
+msgstr "Vrei să joci acest joc. Steam îți cere să-ți faci un cont gratuit."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:35
+msgid "You cannot play this game. Everything else works."
+msgstr "Nu poți juca acest joc. Restul funcționează."
+
+#: usr/share/gaming-tweak-tool/gtt_explain.py:36
 msgid ""
 "A collection of recipes by Arch users. Your computer builds the program "
 "itself from such a recipe."
@@ -195,7 +209,7 @@ msgstr ""
 "O colecție de rețete de la utilizatorii Arch. Calculatorul tău construiește "
 "singur programul după o astfel de rețetă."
 
-#: usr/share/gaming-tweak-tool/gtt_explain.py:34
+#: usr/share/gaming-tweak-tool/gtt_explain.py:37
 msgid ""
 "You want a program with this label. Building can take a while, and nobody "
 "checks every recipe."
@@ -212,7 +226,7 @@ msgstr ""
 "și se încurcă reciproc"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:415
+#: usr/share/gaming-tweak-tool/gtt_games.py:642
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -231,7 +245,7 @@ msgid "Turn off the GameMode service"
 msgstr "Oprește serviciul GameMode"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:424
+#: usr/share/gaming-tweak-tool/gtt_games.py:651
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -241,63 +255,63 @@ msgstr "Elimină: {pkgs}"
 msgid "Turn ananicy-cpp back on"
 msgstr "Pornește din nou ananicy-cpp"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:38
+#: usr/share/gaming-tweak-tool/gtt_games.py:45
 msgid "Strategy"
 msgstr "Strategie"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:39
+#: usr/share/gaming-tweak-tool/gtt_games.py:46
 msgid "Racing & sports"
 msgstr "Curse și sport"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:40
+#: usr/share/gaming-tweak-tool/gtt_games.py:47
 msgid "Shooters"
 msgstr "Shootere"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:41
+#: usr/share/gaming-tweak-tool/gtt_games.py:48
 msgid "Adventure & RPG"
 msgstr "Aventură și RPG"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:42
+#: usr/share/gaming-tweak-tool/gtt_games.py:49
 msgid "Puzzle & casual"
 msgstr "Logică și relaxare"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:43
+#: usr/share/gaming-tweak-tool/gtt_games.py:50
 msgid "Building & simulation"
 msgstr "Construcție și simulare"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:44
+#: usr/share/gaming-tweak-tool/gtt_games.py:51
 msgid "Retro & emulators"
 msgstr "Retro și emulatoare"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:45
+#: usr/share/gaming-tweak-tool/gtt_games.py:52
 msgid "Classic game engines"
 msgstr "Motoare de jocuri clasice"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:50
+#: usr/share/gaming-tweak-tool/gtt_games.py:57
 msgid "Build an ancient civilization and lead it in real-time battles."
 msgstr "Construiește o civilizație antică și condu-o în bătălii în timp real."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:56
+#: usr/share/gaming-tweak-tool/gtt_games.py:63
 msgid "Command fantasy armies in turn-based tactical battles."
 msgstr "Comandă armate fantasy în bătălii tactice pe ture."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:59
+#: usr/share/gaming-tweak-tool/gtt_games.py:66
 msgid "Lead a team of hedgehogs in turn-based artillery duels."
 msgstr "Condu o echipă de arici în dueluri de artilerie pe ture."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:66
+#: usr/share/gaming-tweak-tool/gtt_games.py:73
 msgid "Gather resources and command armies in a 3D fantasy realm."
 msgstr "Adună resurse și comandă armate într-o lume fantasy 3D."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:73
+#: usr/share/gaming-tweak-tool/gtt_games.py:80
 msgid "Play remade classic real-time strategy games."
 msgstr "Joacă clasice de strategie în timp real refăcute."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:82
+#: usr/share/gaming-tweak-tool/gtt_games.py:89
 msgid "Play an open-source engine for Heroes of Might and Magic III."
 msgstr "Joacă cu un motor open-source pentru Heroes of Might and Magic III."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:87
+#: usr/share/gaming-tweak-tool/gtt_games.py:94
 msgid ""
 "Buy Heroes of Might and Magic III Complete on GOG; vcmibuilder copies the "
 "files from its installer."
@@ -305,106 +319,144 @@ msgstr ""
 "Cumpără Heroes of Might and Magic III Complete de pe GOG; vcmibuilder "
 "copiază fișierele din instalatorul lui."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:96
+#: usr/share/gaming-tweak-tool/gtt_games.py:103
 msgid "Build a base and fight in a post-apocalyptic real-time war."
 msgstr ""
 "Construiește o bază și luptă într-un război postapocaliptic în timp real."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:103
+#: usr/share/gaming-tweak-tool/gtt_games.py:110
 msgid "Build up a settlement and its economy, in the style of Settlers."
 msgstr "Dezvoltă o așezare și economia ei, în stilul The Settlers."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:112
+#: usr/share/gaming-tweak-tool/gtt_games.py:118
+msgid "Defend your base with towers, factories and conveyor belts."
+msgstr "Apără-ți baza cu turnuri, fabrici și benzi transportoare."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:128
 msgid "Race light cycles and trap your rivals behind your trail."
 msgstr "Concurează cu motociclete de lumină și prinde-ți rivalii în urma ta."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:119
+#: usr/share/gaming-tweak-tool/gtt_games.py:135
 msgid "Race karts and grab items on colorful tracks."
 msgstr "Concurează cu karturi și adună obiecte pe piste colorate."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:128
+#: usr/share/gaming-tweak-tool/gtt_games.py:143
+msgid "Race Sonic characters in karts, alone or online."
+msgstr "Concurează cu personajele Sonic în karturi, singur sau online."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:152
+msgid "Race against the clock on tracks full of loops and jumps."
+msgstr "Întrece-te cu timpul pe piste pline de bucle și sărituri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:162
 msgid "Pilot a spaceship in a fast vertical shooter."
 msgstr "Pilotează o navă într-un shooter vertical rapid."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:135
+#: usr/share/gaming-tweak-tool/gtt_games.py:169
 msgid "Solve cooperative platform maps with hook and gun."
 msgstr "Rezolvă hărți de platformă cooperative cu cârlig și armă."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:144
+#: usr/share/gaming-tweak-tool/gtt_games.py:178
+msgid "Destroy enemy bases in space in a fast arcade shooter."
+msgstr ""
+"Distruge bazele inamice din spațiu într-un joc arcade de acțiune rapid."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:187
 msgid "Fight in fast 2D multiplayer matches with a hook and guns."
 msgstr "Luptă în meciuri multiplayer 2D rapide cu cârlig și arme."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:151
+#: usr/share/gaming-tweak-tool/gtt_games.py:194
 msgid "Play a fast arena shooter with many game modes."
 msgstr "Joacă un shooter de arenă rapid cu multe moduri de joc."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:161
+#: usr/share/gaming-tweak-tool/gtt_games.py:204
 msgid "Survive in a post-apocalyptic world full of zombies."
 msgstr "Supraviețuiește într-o lume postapocaliptică plină de zombi."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:165
+#: usr/share/gaming-tweak-tool/gtt_games.py:208
 msgid "Explore deep dungeons in a classic roguelike."
 msgstr "Explorează temnițe adânci într-un roguelike clasic."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:167
+#: usr/share/gaming-tweak-tool/gtt_games.py:210
 msgid "Fly a spaceship, trade and fight across a 2D galaxy."
 msgstr "Pilotează o navă, fă comerț și luptă într-o galaxie 2D."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:173
+#: usr/share/gaming-tweak-tool/gtt_games.py:216
+msgid "Fight monsters and collect loot in a fantasy action RPG."
+msgstr "Luptă cu monștri și adună pradă într-un RPG fantasy de acțiune."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:226
 msgid "Fight rogue robots in a sci-fi role-playing game."
 msgstr "Luptă cu roboți scăpați de sub control într-un RPG science-fiction."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:176
+#: usr/share/gaming-tweak-tool/gtt_games.py:229
 msgid "Explore space, trade and fight in a 2D space adventure."
 msgstr "Explorează spațiul, fă comerț și luptă într-o aventură spațială 2D."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:177
+#: usr/share/gaming-tweak-tool/gtt_games.py:230
 msgid "Descend through a dungeon in the classic text roguelike."
 msgstr "Coboară într-o temniță în clasicul roguelike text."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:178
+#: usr/share/gaming-tweak-tool/gtt_games.py:231
 msgid "Fly and trade across a full galaxy in a space adventure."
 msgstr "Zboară și fă comerț într-o galaxie întreagă într-o aventură spațială."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:184
+#: usr/share/gaming-tweak-tool/gtt_games.py:237
 msgid "Fight through a pixel-art roguelike dungeon."
 msgstr "Croiește-ți drum printr-o temniță roguelike pixel art."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:187
+#: usr/share/gaming-tweak-tool/gtt_games.py:244
+msgid "Explore a large open world of blocks with other players."
+msgstr ""
+"Explorează o lume mare, deschisă, din blocuri, alături de alți jucători."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:254
+msgid "Fit falling blocks together in a 3D pit."
+msgstr "Potrivește blocurile care cad într-un spațiu 3D."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:258
 msgid "Play trading card games online with friends."
 msgstr "Joacă jocuri de cărți de colecție online cu prietenii."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:193
+#: usr/share/gaming-tweak-tool/gtt_games.py:264
 msgid "Guide penguins to safety in a Lemmings-like puzzle game."
 msgstr "Du pinguinii la adăpost într-un joc de logică precum Lemmings."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:201
+#: usr/share/gaming-tweak-tool/gtt_games.py:272
+msgid "Play Texas Hold'em poker against the computer or online."
+msgstr "Joacă poker Texas Hold'em împotriva calculatorului sau online."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:282
+msgid "Steer a snake of heroes that attack by themselves."
+msgstr "Condu un șarpe format din eroi care atacă singuri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:292
 msgid "Run through 3D platform levels in a Sonic fan game."
 msgstr "Aleargă prin niveluri de platformă 3D într-un joc de fani Sonic."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:210
+#: usr/share/gaming-tweak-tool/gtt_games.py:301
 msgid "Jump and run through 2D levels in a classic platformer."
 msgstr "Sari și aleargă prin niveluri 2D într-un platformer clasic."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:214
+#: usr/share/gaming-tweak-tool/gtt_games.py:305
 msgid "Build and manage a dwarven fortress."
 msgstr "Construiește și administrează o fortăreață de pitici."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:216
+#: usr/share/gaming-tweak-tool/gtt_games.py:307
 msgid "Plan and grow a city while keeping its economy alive."
 msgstr "Planifică și dezvoltă un oraș ținându-i economia în viață."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:223
+#: usr/share/gaming-tweak-tool/gtt_games.py:314
 msgid "Build and explore blocky worlds, with mods and servers."
 msgstr "Construiește și explorează lumi din blocuri, cu moduri și servere."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:231
+#: usr/share/gaming-tweak-tool/gtt_games.py:322
 msgid "Build and run a theme park, in an open RollerCoaster Tycoon 2."
 msgstr ""
 "Construiește și administrează un parc de distracții, într-un RollerCoaster "
 "Tycoon 2 deschis."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:233
+#: usr/share/gaming-tweak-tool/gtt_games.py:324
 msgid ""
 "Buy RollerCoaster Tycoon 2 on GOG or Steam; OpenRCT2 asks for its folder the "
 "first time."
@@ -412,32 +464,50 @@ msgstr ""
 "Cumpără RollerCoaster Tycoon 2 de pe GOG sau Steam; OpenRCT2 îți cere "
 "dosarul la prima pornire."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:241
+#: usr/share/gaming-tweak-tool/gtt_games.py:332
 msgid "Run a transport company with trains, buses, ships and planes."
 msgstr "Condu o firmă de transport cu trenuri, autobuze, nave și avioane."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:250
+#: usr/share/gaming-tweak-tool/gtt_games.py:340
+msgid ""
+"Build and survive in a world of blocks, with the official launcher and your "
+"own account."
+msgstr ""
+"Construiește și supraviețuiește într-o lume din blocuri, cu lansatorul "
+"oficial și propriul cont."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:350
+msgid "Keep a space station running with other players, each with a job."
+msgstr ""
+"Menține funcțională o stație spațială alături de alți jucători, fiecare cu "
+"rolul său."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:359
+msgid "Dig, build and explore a world of blocks."
+msgstr "Sapă, construiește și explorează o lume din blocuri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:369
 msgid "Play Nintendo DS games from your own ROMs."
 msgstr "Joacă jocuri Nintendo DS din propriile ROM-uri."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:252
+#: usr/share/gaming-tweak-tool/gtt_games.py:371
 msgid "Make copies of your own Nintendo DS cartridges."
 msgstr "Fă copii ale propriilor cartușe Nintendo DS."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:260
+#: usr/share/gaming-tweak-tool/gtt_games.py:379
 msgid "Play GameCube and Wii games from your own discs."
 msgstr "Joacă jocuri GameCube și Wii de pe propriile discuri."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:262
+#: usr/share/gaming-tweak-tool/gtt_games.py:381
 msgid "Make copies of your own GameCube and Wii discs."
 msgstr "Fă copii ale propriilor discuri GameCube și Wii."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:270
+#: usr/share/gaming-tweak-tool/gtt_games.py:389
 msgid "Run classic DOS games and programs."
 msgstr "Rulează jocuri și programe DOS clasice."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:272
-#: usr/share/gaming-tweak-tool/gtt_games.py:283
+#: usr/share/gaming-tweak-tool/gtt_games.py:391
+#: usr/share/gaming-tweak-tool/gtt_games.py:402
 msgid ""
 "Use DOS games you own, for example from GOG; many old games are free as "
 "shareware."
@@ -445,31 +515,64 @@ msgstr ""
 "Folosește jocuri DOS pe care le deții, de exemplu de pe GOG; multe jocuri "
 "vechi sunt gratuite ca shareware."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:279
+#: usr/share/gaming-tweak-tool/gtt_games.py:398
 msgid "Run classic DOS games with a modern DOSBox."
 msgstr "Rulează jocuri DOS clasice cu un DOSBox modern."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:290
+#: usr/share/gaming-tweak-tool/gtt_games.py:409
+msgid "Play PlayStation 1 games from your own discs."
+msgstr "Joacă jocuri PlayStation 1 de pe propriile discuri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:413
+msgid ""
+"Make copies of your own PlayStation discs, with the BIOS from your own "
+"console."
+msgstr "Fă copii ale propriilor discuri PlayStation, cu BIOS-ul consolei tale."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:421
 msgid "Play Sega Dreamcast games from your own discs."
 msgstr "Joacă jocuri Sega Dreamcast de pe propriile discuri."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:293
+#: usr/share/gaming-tweak-tool/gtt_games.py:424
 msgid "Make copies of your own Dreamcast discs."
 msgstr "Fă copii ale propriilor discuri Dreamcast."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:301
+#: usr/share/gaming-tweak-tool/gtt_games.py:432
 msgid "Play Nintendo 64 games from your own ROMs."
 msgstr "Joacă jocuri Nintendo 64 din propriile ROM-uri."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:303
+#: usr/share/gaming-tweak-tool/gtt_games.py:434
 msgid "Make copies of your own Nintendo 64 cartridges."
 msgstr "Fă copii ale propriilor cartușe Nintendo 64."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:311
+#: usr/share/gaming-tweak-tool/gtt_games.py:442
+msgid "Play PlayStation 2 games from your own discs."
+msgstr "Joacă jocuri PlayStation 2 de pe propriile discuri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:446
+msgid ""
+"Make copies of your own PlayStation 2 discs, with the BIOS from your own "
+"console."
+msgstr ""
+"Fă copii ale propriilor discuri PlayStation 2, cu BIOS-ul consolei tale."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:454
+msgid "Play PlayStation 3 games from your own discs."
+msgstr "Joacă jocuri PlayStation 3 de pe propriile discuri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:459
+msgid ""
+"Make copies of your own PlayStation 3 discs. Sony offers the PlayStation 3 "
+"system software on its website."
+msgstr ""
+"Fă copii ale propriilor discuri PlayStation 3. Sony oferă software-ul de "
+"sistem PlayStation 3 pe site-ul său."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:468
 msgid "Play Nintendo Switch games from your own files."
 msgstr "Joacă jocuri Nintendo Switch din propriile fișiere."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:314
+#: usr/share/gaming-tweak-tool/gtt_games.py:471
 msgid ""
 "Make copies of your own Switch games, with the keys and firmware from your "
 "own console."
@@ -477,11 +580,11 @@ msgstr ""
 "Fă copii ale propriilor jocuri Switch, cu cheile și firmware-ul consolei "
 "tale."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:322
+#: usr/share/gaming-tweak-tool/gtt_games.py:479
 msgid "Play classic point-and-click adventures with your game files."
 msgstr "Joacă aventuri point-and-click clasice cu fișierele tale de joc."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:325
+#: usr/share/gaming-tweak-tool/gtt_games.py:482
 msgid ""
 "Use adventure games you own, or the free ones, like Beneath a Steel Sky, "
 "from scummvm.org/games."
@@ -489,11 +592,31 @@ msgstr ""
 "Folosește jocuri de aventură pe care le deții sau pe cele gratuite, ca "
 "Beneath a Steel Sky, de pe scummvm.org/games."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:335
+#: usr/share/gaming-tweak-tool/gtt_games.py:491
+msgid "Play PlayStation 4 games from your own copies."
+msgstr "Joacă jocuri PlayStation 4 de pe propriile copii."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:495
+msgid "Make copies of your own PlayStation 4 games from your own console."
+msgstr "Fă copii ale propriilor jocuri PlayStation 4 de pe consola ta."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:503
+msgid "Play games of the first Xbox from your own discs."
+msgstr "Joacă jocuri pentru primul Xbox de pe propriile discuri."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:507
+msgid ""
+"Make copies of your own Xbox discs, with the system files from your own "
+"console."
+msgstr ""
+"Fă copii ale propriilor discuri Xbox, cu fișierele de sistem ale consolei "
+"tale."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:516
 msgid "Play Doom and its mods with a modern engine."
 msgstr "Joacă Doom și modurile lui cu un motor modern."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:338
+#: usr/share/gaming-tweak-tool/gtt_games.py:519
 msgid ""
 "Use Doom from Steam or GOG, or the free Freedoom game files from "
 "freedoom.github.io."
@@ -501,11 +624,11 @@ msgstr ""
 "Folosește Doom de pe Steam sau GOG, sau fișierele gratuite Freedoom de pe "
 "freedoom.github.io."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:346
+#: usr/share/gaming-tweak-tool/gtt_games.py:527
 msgid "Play The Elder Scrolls III: Morrowind on an open engine."
 msgstr "Joacă The Elder Scrolls III: Morrowind pe un motor deschis."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:349
+#: usr/share/gaming-tweak-tool/gtt_games.py:530
 msgid ""
 "Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds "
 "the game folder."
@@ -513,35 +636,47 @@ msgstr ""
 "Cumpără Morrowind de pe GOG sau Steam și instalează-l; lansatorul OpenMW "
 "găsește apoi dosarul jocului."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:429
+#: usr/share/gaming-tweak-tool/gtt_games.py:538
+msgid "Play Duke Nukem 3D, Blood and Shadow Warrior with a modern engine."
+msgstr "Joacă Duke Nukem 3D, Blood și Shadow Warrior cu un motor modern."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:543
+msgid ""
+"Buy Duke Nukem 3D, Blood or Shadow Warrior on GOG or Steam, and copy its "
+"files to a folder in ~/.config/raze."
+msgstr ""
+"Cumpără Duke Nukem 3D, Blood sau Shadow Warrior de pe GOG ori Steam și "
+"copiază fișierele jocului într-un folder din ~/.config/raze."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:656
 msgid "Turn on the chaotic-aur repository"
 msgstr "Activează depozitul chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:61
 msgid "All games"
 msgstr "Toate jocurile"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:55
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:61
 msgid "Installed games"
 msgstr "Jocuri instalate"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:71
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:77
 msgid ""
-"These are games we picked from Arch's repositories and chaotic-aur. Many "
-"more are a search away."
+"These are games we picked from Arch's repositories, chaotic-aur and Steam. "
+"Many more are a search away."
 msgstr ""
-"Aceste jocuri le-am ales din depozitele Arch și din chaotic-aur. Multe "
-"altele sunt la o căutare distanță."
+"Aceste jocuri le-am ales din depozitele Arch, chaotic-aur și Steam. Multe "
+"altele sunt la doar o căutare distanță."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:76
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:82
 msgid "More games in pamac"
 msgstr "Mai multe jocuri în pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:83
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:89
 msgid "Start the games on this page with GameMode"
 msgstr "Pornește jocurile de pe această pagină cu GameMode"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:113
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:119
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -551,7 +686,7 @@ msgstr ""
 "cât timp joci și pune totul la loc când ieși. Poți schimba asta mai târziu "
 "cu comutatorul de pe această pagină."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:117
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:123
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -559,59 +694,87 @@ msgstr ""
 "GameMode nu este instalat încă. Dacă alegi Da, mai întâi se actualizează "
 "sistemul și se instalează GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:119
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:125
 msgid "Start games with GameMode?"
 msgstr "Pornești jocurile cu GameMode?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:120
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:126
 msgid "No"
 msgstr "Nu"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:120
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:126
 msgid "Yes"
 msgstr "Da"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:197
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
 msgid "You have not installed any of the games on this page yet."
 msgstr "Încă nu ai instalat niciunul dintre jocurile de pe această pagină."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:219
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:243
+#: usr/share/gaming-tweak-tool/gtt_premium.py:41
+msgid "Premium"
+msgstr "Premium"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:244
+#: usr/share/gaming-tweak-tool/gtt_premium.py:144
+msgid "Get Premium on Ko-fi"
+msgstr "Obține Premium pe Ko-fi"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:251
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:283
 msgid "Play"
 msgstr "Joacă"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:220
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:252
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:284
 msgid "Remove"
 msgstr "Elimină"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:222
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:254
 msgid "Install"
 msgstr "Instalează"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:224
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:256
 msgid "In the chaotic-aur repository"
 msgstr "În depozitul chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:225
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:257
 msgid "Turn on chaotic-aur"
 msgstr "Activează chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:229
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:261
 msgid "In the AUR"
 msgstr "În AUR"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:231
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:263
 msgid "Open in pamac"
 msgstr "Deschide în pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:233
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:265
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Instalează pamac sau alt ajutor AUR ca să-l compilezi."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:246
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:277
+msgid "On Steam, free"
+msgstr "Pe Steam, gratuit"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:279
+msgid "Set up Steam first, on the Steam page of this app."
+msgstr "Configurează mai întâi Steam, pe pagina Steam a acestei aplicații."
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:286
+msgid "Install with Steam"
+msgstr "Instalează cu Steam"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:299
+msgid "Steam is opening…"
+msgstr "Steam se deschide…"
+
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:311
 msgid "Needs files from the original game"
 msgstr "Are nevoie de fișiere din jocul original"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:250
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:315
 msgid "Where to get them?"
 msgstr "De unde le iau?"
 
@@ -945,10 +1108,6 @@ msgstr "Când ai nevoie de el?"
 msgid "What is this?"
 msgstr "Ce este asta?"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:41
-msgid "Premium"
-msgstr "Premium"
-
 #: usr/share/gaming-tweak-tool/gtt_premium.py:46
 #, python-brace-format
 msgid "A picture of {app}. Click to get it on Ko-fi."
@@ -975,10 +1134,6 @@ msgstr "Această pagină funcționează în {app}."
 #: usr/share/gaming-tweak-tool/gtt_premium.py:142
 msgid "This free tool only shows what it adds."
 msgstr "Această unealtă gratuită doar arată ce adaugă."
-
-#: usr/share/gaming-tweak-tool/gtt_premium.py:144
-msgid "Get Premium on Ko-fi"
-msgstr "Obține Premium pe Ko-fi"
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:154
 msgid ""
@@ -1066,7 +1221,9 @@ msgstr "Bifează jocurile care trebuie să păstreze aranjamentul tău."
 msgid ""
 "Works on X11 desktops, and with Wayland on Cinnamon, Hyprland, niri and "
 "Wayfire."
-msgstr "Funcționează pe desktopuri X11 și, cu Wayland, pe Cinnamon, Hyprland, niri și Wayfire."
+msgstr ""
+"Funcționează pe desktopuri X11 și, cu Wayland, pe Cinnamon, Hyprland, niri "
+"și Wayfire."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid ""
@@ -1238,76 +1395,76 @@ msgid "Games"
 msgstr "Jocuri"
 
 #: usr/share/gaming-tweak-tool/gtt_shell.py:33
-msgid "Native Linux games, ready to install and play."
-msgstr "Jocuri native pentru Linux, gata de instalat și de jucat."
+msgid "Games for Linux, ready to install and play."
+msgstr "Jocuri pentru Linux, gata de instalat și de jucat."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:36
+#: usr/share/gaming-tweak-tool/gtt_shell.py:37
 msgid "Install or remove the launchers and tools gamers use."
 msgstr "Instalează sau elimină lansatoarele și uneltele folosite de jucători."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:36
+#: usr/share/gaming-tweak-tool/gtt_shell.py:37
 msgid "Launchers & tools"
 msgstr "Lansatoare și unelte"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:41
+#: usr/share/gaming-tweak-tool/gtt_shell.py:42
 msgid "Build the Launch options line for one of your Steam games."
 msgstr ""
 "Construiește linia Opțiunilor de lansare pentru unul dintre jocurile tale "
 "Steam."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:41
+#: usr/share/gaming-tweak-tool/gtt_shell.py:42
 msgid "Launch options"
 msgstr "Opțiuni de lansare"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:43
+#: usr/share/gaming-tweak-tool/gtt_shell.py:44
 msgid "MangoHud"
 msgstr "MangoHud"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:43
+#: usr/share/gaming-tweak-tool/gtt_shell.py:44
 msgid "Pick how much MangoHud shows over your games."
 msgstr "Alege cât afișează MangoHud peste jocurile tale."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:45
+#: usr/share/gaming-tweak-tool/gtt_shell.py:46
 msgid "Controllers"
 msgstr "Controlere"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:45
+#: usr/share/gaming-tweak-tool/gtt_shell.py:46
 msgid ""
 "See which controllers this system finds and test their buttons and sticks."
 msgstr ""
 "Vezi ce controlere găsește acest sistem și testează-le butoanele și manetele."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:49
 msgid "Keyboard"
 msgstr "Tastatură"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:48
+#: usr/share/gaming-tweak-tool/gtt_shell.py:49
 msgid "Switch to QWERTY for your games, and back to your own keys after them."
 msgstr "Comută pe QWERTY pentru jocuri, apoi înapoi la tastele tale."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:52
 msgid "Monitor"
 msgstr "Monitor"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:51
+#: usr/share/gaming-tweak-tool/gtt_shell.py:52
 msgid "Processor, graphics card, memory and temperatures, live while you play."
 msgstr "Procesor, placă video, memorie și temperaturi, live cât joci."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:55
 msgid "Record"
 msgstr "Înregistrare"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:54
+#: usr/share/gaming-tweak-tool/gtt_shell.py:55
 msgid "Save the great moments of your games as a clip, or record a whole game."
 msgstr ""
 "Salvează momentele grozave din jocurile tale ca clip sau înregistrează un "
 "joc întreg."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:58
 msgid "Game mode"
 msgstr "Mod de joc"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:57
+#: usr/share/gaming-tweak-tool/gtt_shell.py:58
 msgid ""
 "Set the whole computer for playing, by hand or with every game, and undo it "
 "all."
@@ -1315,43 +1472,43 @@ msgstr ""
 "Pregătește întregul calculator pentru joc, manual sau cu fiecare joc, și "
 "anulează totul."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:60
+#: usr/share/gaming-tweak-tool/gtt_shell.py:61
 msgid "Copy the saves of your games to a safe place, and put them back."
 msgstr "Copiază salvările jocurilor tale într-un loc sigur și pune-le înapoi."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:60
+#: usr/share/gaming-tweak-tool/gtt_shell.py:61
 msgid "Save games"
 msgstr "Salvări"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:63
+#: usr/share/gaming-tweak-tool/gtt_shell.py:64
 msgid "Optional tweaks for smoother games. Switch them on and off as you like."
 msgstr ""
 "Ajustări opționale pentru jocuri mai fluide. Pornește-le și oprește-le după "
 "dorință."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:63
+#: usr/share/gaming-tweak-tool/gtt_shell.py:64
 msgid "Tweaks"
 msgstr "Optimizări"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:66
+#: usr/share/gaming-tweak-tool/gtt_shell.py:67
 msgid "Benchmarks"
 msgstr "Teste de performanță"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:66
+#: usr/share/gaming-tweak-tool/gtt_shell.py:67
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr ""
 "Rulează un joc de benchmark din biblioteca ta Steam și păstrează-ți "
 "scorurile."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:68
+#: usr/share/gaming-tweak-tool/gtt_shell.py:69
 msgid "Status"
 msgstr "Stare"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:68
+#: usr/share/gaming-tweak-tool/gtt_shell.py:69
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Ce este instalat și unde își păstrează această aplicație setările."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:108
+#: usr/share/gaming-tweak-tool/gtt_shell.py:109
 msgid "Search"
 msgstr "Căutare"
 

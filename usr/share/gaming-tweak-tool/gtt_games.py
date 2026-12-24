@@ -1,4 +1,4 @@
-"""Games page catalog: native Linux games from Arch's repos and chaotic-aur, by category."""
+"""Games page catalog: games from Arch's repos, chaotic-aur and Steam, by category."""
 
 import os
 import re
@@ -7,11 +7,14 @@ import subprocess
 import threading
 import time
 from dataclasses import dataclass
+from pathlib import Path
 
 from gtt_i18n import N_, _
 from gtt_steam import Plan, Step, _helper
 
 CHAOTIC = "chaotic-aur"
+STEAM = "steam"
+STEAM_ROOTS = (Path.home() / ".local/share/Steam", Path.home() / ".steam/steam")
 
 
 @dataclass(frozen=True)
@@ -31,6 +34,10 @@ class Game:
     files_hint: str = ""
     # Extra English search words (the sidebar search finds cards by name, description, package and these)
     keywords: str = ""
+    # A free game on Steam: its number there. It has no package ("") and Steam itself installs, starts and removes it
+    steam_id: str = ""
+    # Works in Premium only; the free app shows the card greyed
+    premium: bool = False
 
 
 # (category key, heading) in page order
@@ -103,6 +110,15 @@ GAMES = (
         N_("Build up a settlement and its economy, in the style of Settlers."),
         keywords="settlers",
     ),
+    Game(
+        "mindustry",
+        "Mindustry",
+        "mindustry",
+        "strategy",
+        N_("Defend your base with towers, factories and conveyor belts."),
+        source=CHAOTIC,
+        keywords="tower defense factorio",
+    ),
     # ── Racing & sports ──
     Game(
         "armagetronad",
@@ -118,6 +134,24 @@ GAMES = (
         "racing",
         N_("Race karts and grab items on colorful tracks."),
         keywords="mario kart",
+    ),
+    Game(
+        "srb2kart",
+        "SRB2Kart",
+        "srb2kart",
+        "racing",
+        N_("Race Sonic characters in karts, alone or online."),
+        source=CHAOTIC,
+        keywords="sonic mario kart",
+    ),
+    Game(
+        "trackmania",
+        "TrackMania Nations Forever",
+        "",
+        "racing",
+        N_("Race against the clock on tracks full of loops and jumps."),
+        steam_id="11020",
+        keywords="tmnf stunt cars trackmania-forever",
     ),
     # ── Shooters ──
     Game(
@@ -135,6 +169,15 @@ GAMES = (
         N_("Solve cooperative platform maps with hook and gun."),
         source=CHAOTIC,
         command="DDNet",
+    ),
+    Game(
+        "kobodeluxe",
+        "Kobo Deluxe",
+        "kobodeluxe",
+        "shooters",
+        N_("Destroy enemy bases in space in a fast arcade shooter."),
+        source=CHAOTIC,
+        keywords="xkobo",
     ),
     Game(
         "teeworlds",
@@ -166,6 +209,16 @@ GAMES = (
     ),
     Game("endlesssky", "Endless Sky", "endless-sky", "rpg", N_("Fly a spaceship, trade and fight across a 2D galaxy.")),
     Game(
+        "flare",
+        "Flare",
+        "flare-game",
+        "rpg",
+        N_("Fight monsters and collect loot in a fantasy action RPG."),
+        source=CHAOTIC,
+        command="flare",
+        keywords="diablo",
+    ),
+    Game(
         "freedroidrpg",
         "FreedroidRPG",
         "freedroidrpg",
@@ -183,7 +236,25 @@ GAMES = (
         "rpg",
         N_("Fight through a pixel-art roguelike dungeon."),
     ),
+    Game(
+        "veloren",
+        "Veloren",
+        "airshipper",
+        "rpg",
+        N_("Explore a large open world of blocks with other players."),
+        source=CHAOTIC,
+        keywords="airshipper voxel cube world minecraft",
+    ),
     # ── Puzzle & casual ──
+    Game(
+        "blockout2",
+        "BlockOut II",
+        "blockout2",
+        "puzzle",
+        N_("Fit falling blocks together in a 3D pit."),
+        source=CHAOTIC,
+        keywords="tetris 3d",
+    ),
     Game("cockatrice", "Cockatrice", "cockatrice", "puzzle", N_("Play trading card games online with friends.")),
     Game(
         "pingus",
@@ -192,6 +263,26 @@ GAMES = (
         "puzzle",
         N_("Guide penguins to safety in a Lemmings-like puzzle game."),
         keywords="lemmings",
+    ),
+    Game(
+        "pokerth",
+        "PokerTH",
+        "pokerth",
+        "puzzle",
+        N_("Play Texas Hold'em poker against the computer or online."),
+        source=CHAOTIC,
+        command="pokerth_qml-client",
+        keywords="poker cards texas holdem",
+    ),
+    Game(
+        "snkrx",
+        "SNKRX",
+        "snkrx-drmfree-git",
+        "puzzle",
+        N_("Steer a snake of heroes that attack by themselves."),
+        source=CHAOTIC,
+        command="SNKRX",
+        keywords="snake arcade",
     ),
     Game(
         "srb2",
@@ -241,6 +332,34 @@ GAMES = (
         N_("Run a transport company with trains, buses, ships and planes."),
         keywords="transport tycoon",
     ),
+    Game(
+        "minecraft",
+        "Minecraft",
+        "minecraft-launcher",
+        "building",
+        N_("Build and survive in a world of blocks, with the official launcher and your own account."),
+        source=CHAOTIC,
+        premium=True,
+        keywords="mojang microsoft java edition",
+    ),
+    Game(
+        "spacestation14",
+        "Space Station 14",
+        "ss14.launcher",
+        "building",
+        N_("Keep a space station running with other players, each with a job."),
+        source=CHAOTIC,
+        keywords="ss13 ss14 multiplayer",
+    ),
+    Game(
+        "terasology",
+        "Terasology",
+        "terasology",
+        "building",
+        N_("Dig, build and explore a world of blocks."),
+        source=CHAOTIC,
+        keywords="minecraft voxel",
+    ),
     # ── Retro & emulators ──
     Game(
         "desmume",
@@ -283,6 +402,18 @@ GAMES = (
         files_hint=N_("Use DOS games you own, for example from GOG; many old games are free as shareware."),
     ),
     Game(
+        "duckstation",
+        "DuckStation",
+        "duckstation-gpl",
+        "retro",
+        N_("Play PlayStation 1 games from your own discs."),
+        needs_files=True,
+        source=CHAOTIC,
+        command="duckstation",
+        files_hint=N_("Make copies of your own PlayStation discs, with the BIOS from your own console."),
+        keywords="playstation ps1 psx sony",
+    ),
+    Game(
         "flycast",
         "Flycast",
         "flycast",
@@ -302,6 +433,32 @@ GAMES = (
         needs_files=True,
         files_hint=N_("Make copies of your own Nintendo 64 cartridges."),
         keywords="nintendo n64",
+    ),
+    Game(
+        "pcsx2",
+        "PCSX2",
+        "pcsx2-git",
+        "retro",
+        N_("Play PlayStation 2 games from your own discs."),
+        needs_files=True,
+        source=CHAOTIC,
+        command="pcsx2-qt",
+        files_hint=N_("Make copies of your own PlayStation 2 discs, with the BIOS from your own console."),
+        keywords="playstation ps2 sony",
+    ),
+    Game(
+        "rpcs3",
+        "RPCS3",
+        "rpcs3-git",
+        "retro",
+        N_("Play PlayStation 3 games from your own discs."),
+        needs_files=True,
+        source=CHAOTIC,
+        command="rpcs3",
+        files_hint=N_(
+            "Make copies of your own PlayStation 3 discs. Sony offers the PlayStation 3 system software on its website."
+        ),
+        keywords="playstation ps3 sony",
     ),
     Game(
         "ryujinx",
@@ -326,6 +483,30 @@ GAMES = (
         ),
         keywords="monkey island lucasarts adventure",
     ),
+    Game(
+        "shadps4",
+        "shadPS4",
+        "shadps4-qtlauncher-git",
+        "retro",
+        N_("Play PlayStation 4 games from your own copies."),
+        needs_files=True,
+        source=CHAOTIC,
+        command="shadps4-qt",
+        files_hint=N_("Make copies of your own PlayStation 4 games from your own console."),
+        keywords="playstation ps4 sony bloodborne",
+    ),
+    Game(
+        "xemu",
+        "xemu",
+        "xemu-git",
+        "retro",
+        N_("Play games of the first Xbox from your own discs."),
+        needs_files=True,
+        source=CHAOTIC,
+        command="xemu",
+        files_hint=N_("Make copies of your own Xbox discs, with the system files from your own console."),
+        keywords="xbox microsoft original",
+    ),
     # ── Classic game engines ──
     Game(
         "gzdoom",
@@ -349,6 +530,20 @@ GAMES = (
         files_hint=N_("Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds the game folder."),
         keywords="morrowind elder scrolls",
     ),
+    Game(
+        "raze",
+        "Raze",
+        "raze",
+        "engines",
+        N_("Play Duke Nukem 3D, Blood and Shadow Warrior with a modern engine."),
+        needs_files=True,
+        source=CHAOTIC,
+        premium=True,
+        files_hint=N_(
+            "Buy Duke Nukem 3D, Blood or Shadow Warrior on GOG or Steam, and copy its files to a folder in ~/.config/raze."
+        ),
+        keywords="duke nukem blood shadow warrior build engine",
+    ),
 )
 
 
@@ -359,7 +554,7 @@ def games_in(category):
 
 def all_packages():
     """Every package the page may ask the repos about."""
-    return [game.package for game in GAMES]
+    return [game.package for game in GAMES if game.package]
 
 
 AUR = "aur"
@@ -375,7 +570,8 @@ class GameState:
     game: Game
     installed: bool
     in_repos: bool
-    # Why Install is missing: CHAOTIC (chaotic-aur is off), AUR (open it in pamac) or "" (nothing to do)
+    # Why Install is missing: CHAOTIC (chaotic-aur is off), AUR (open it in pamac),
+    # STEAM (Steam is not installed yet) or "" (nothing to do)
     needs: str = ""
 
 
@@ -391,8 +587,39 @@ def repo_packages(names):
     return set(re.findall(r"^Name\s*:\s*(\S+)", out.stdout, re.M))
 
 
-def game_state(game, installed, in_repo, chaotic):
-    """Card state for one game."""
+def steam_games(roots=STEAM_ROOTS):
+    """The numbers of the games that Steam has installed completely, in all its library folders."""
+    found = set()
+    for root in roots:
+        try:
+            text = (root / "steamapps/libraryfolders.vdf").read_text("utf-8", errors="replace")
+        except OSError:
+            text = ""
+        folders = [Path(p) for p in re.findall(r'"path"\s+"([^"]+)"', text)]
+        for folder in {root, *folders}:
+            for manifest in folder.glob("steamapps/appmanifest_*.acf"):
+                try:
+                    flags = re.search(r'"StateFlags"\s+"(\d+)"', manifest.read_text("utf-8", errors="replace"))
+                except OSError:
+                    continue
+                # 4 = fully installed; Steam writes the file as soon as a download starts
+                if flags and int(flags.group(1)) & 4:
+                    found.add(manifest.stem.removeprefix("appmanifest_"))
+    return found
+
+
+def steam_ask(action, game):
+    """Let Steam install, start (rungameid) or uninstall a game; Steam asks its own questions."""
+    process = subprocess.Popen(["steam", f"steam://{action}/{game.steam_id}"], start_new_session=True,
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    threading.Thread(target=process.wait, daemon=True).start()
+
+
+def game_state(game, installed, in_repo, chaotic, on_steam=()):
+    """Card state for one game; on_steam has the numbers of the games that Steam has installed."""
+    if game.steam_id:
+        ready = "steam" in installed
+        return GameState(game, ready and game.steam_id in on_steam, False, "" if ready else STEAM)
     if game.package in installed:
         return GameState(game, True, game.package in in_repo)
     if game.package in in_repo:
@@ -443,6 +670,10 @@ def play(game, gamemode=False):
     """Start an installed game in its own session, so closing this app does not close the game."""
     global played_at
     played_at = time.monotonic()
+    if game.steam_id:
+        # never through GameMode: that would put Steam itself in it, and the full speed would stay on after the game
+        steam_ask("rungameid", game)
+        return
     process = subprocess.Popen(play_argv(game, gamemode), start_new_session=True)
     # a game that nobody waits for stays as a dead process, and GameMode would think it still runs
     threading.Thread(target=process.wait, daemon=True).start()

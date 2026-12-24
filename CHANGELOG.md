@@ -2,6 +2,24 @@
 
 ## 2026.12.24
 
+### Games: TrackMania and seventeen more
+
+- **What Changed:** new cards on the **Games** page: TrackMania Nations Forever, Mindustry, SRB2Kart, Kobo Deluxe, Flare, Veloren, PokerTH,
+  BlockOut II, SNKRX, Terasology, Space Station 14, and the emulators DuckStation, PCSX2, RPCS3, shadPS4 and xemu. Minecraft and Raze are
+  greyed: they come with Premium.
+- **TrackMania goes through Steam**, where it is free: the card opens Steam to install, play and remove it, and says so when Steam is not set
+  up yet. The AUR package does not build now (`bsdtar` finds only DirectX files in the installer), and its licence does not allow us to host it.
+- **Technical Details:** a game with a `steam_id` has no package and never goes to pacman or the helper. It counts as installed when its
+  `appmanifest` in one of Steam's libraries says so (flag 4, not while it downloads). The page looks again when its window becomes active. Such
+  a game never starts through GameMode: that would keep Steam itself in it after the game. `premium=True` marks the greyed cards; the page gets
+  the Ko-fi link as `get_premium`, so `gtt_games.py` and `gtt_games_page.py` stay the same in both apps. 33 texts, 13 languages.
+- **Tested:** every new package installed on riker (KiroTux Hyprland, NVIDIA) and opened its window; Raze says that it needs game files. The
+  cards on a virtual screen with and without Steam, in both apps. **Not tested:** TrackMania itself, which needs a Steam account, and
+  games in the emulators.
+- **Left out:** Cemu and Azahar: chaotic-aur built them for boost 1.92 and Arch has 1.93, so they do not install now.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt_explain.py,gtt_shell.py,gtt.css,icons/*}`,
+  `usr/lib/gaming-tweak-tool/allowlist`, `tests/test_gtt.py`, `po/*`, `usr/share/locale/*`, `CLAUDE.md`, `CHANGELOG.md`
+
 ### Premium pages: a slideshow of the full-screen Monitor, and all pictures new
 
 - **What Changed:** the greyed page **Monitor** now shows the full-screen Monitor in all eleven looks, each with other colours, dark and light,

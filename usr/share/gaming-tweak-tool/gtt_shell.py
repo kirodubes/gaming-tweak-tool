@@ -30,9 +30,10 @@ def _pages():
     return [
         ("steam", _("Steam"), _("Get Steam working: 32-bit repository, matching drivers, GameMode."),
          "steam multilib lib32 gamemode driver nvidia amd intel", lambda: gtt_gui.SteamPage()),
-        ("games", _("Games"), _("Native Linux games, ready to install and play."),
+        ("games", _("Games"), _("Games for Linux, ready to install and play."),
          "games play install strategy racing shooter rpg puzzle emulator retro " + gtt_games.all_search_words(),
-         lambda: gtt_games_page.GamesPage()),
+         lambda: gtt_games_page.GamesPage(
+             get_premium=lambda widget: gtt_header._open_url(widget, gtt_premium.PREMIUM_URL))),
         ("tools", _("Launchers & tools"), _("Install or remove the launchers and tools gamers use."),
          "lutris heroic bottles minigalaxy itch prism launcher minecraft discord protonplus protonup proton "
          "mangohud gamescope goverlay lact retroarch ppsspp moonlight chiaki playstation controllers xbox install "
