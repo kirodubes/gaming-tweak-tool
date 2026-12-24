@@ -2,6 +2,12 @@
 
 ## 2026.12.24
 
+### README: up to date with the app
+
+- **What Changed:** the README now has the Games page, the explanations behind the small i, the languages and what the Premium pages add.
+- **Technical Details:** 57 = the 59 cards in `gtt_games.py` minus the two that work only in Premium. No change in the app.
+- **Files Modified:** `README.md`, `CHANGELOG.md`
+
 ### Games: Raze comes with two free games
 
 - **What Changed:** the Raze card, greyed here because it works in Premium, says **Comes with two free games**. The code is shared, so it changes here too.
