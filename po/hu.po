@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 08:43+0100\n"
+"POT-Creation-Date: 2026-12-24 11:32+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1062,7 +1062,13 @@ msgstr ""
 msgid "Tick the games that should keep your own layout."
 msgstr "Jelöld be azokat a játékokat, amelyek megtartják a saját kiosztásodat."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:176
+msgid ""
+"Works on X11 desktops, and with Wayland on Cinnamon, Hyprland, niri and "
+"Wayfire."
+msgstr "X11-es asztalokon működik, Wayland alatt pedig Cinnamon, Hyprland, niri és Wayfire esetén."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid ""
 "Ring gauges for the processor, graphics card, memory, video memory and both "
 "temperatures, live."
@@ -1070,11 +1076,11 @@ msgstr ""
 "Körmérők a processzorhoz, videokártyához, memóriához, videomemóriához és "
 "mindkét hőmérséklethez, élőben."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "A bar per processor core and a chart of the last two minutes."
 msgstr "Egy sáv processzormagonként és egy grafikon az utolsó két percről."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid ""
 "Full screen with one click, or by itself on your second screen when a game "
 "starts."
@@ -1082,7 +1088,7 @@ msgstr ""
 "Teljes képernyő egy kattintással, vagy magától a második képernyőn, amikor "
 "elindul egy játék."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
 msgid ""
 "Eleven looks: rings, big numbers, a car dashboard, a terminal, a starship, "
 "neon and more."
@@ -1090,24 +1096,24 @@ msgstr ""
 "Tizenegy kinézet: gyűrűk, nagy számok, autós műszerfal, terminál, űrhajó, "
 "neon és még több."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid ""
 "Fifteen colour palettes, dark and light, or the colours of your own desktop "
 "theme."
 msgstr ""
 "Tizenöt színpaletta, sötét és világos, vagy a saját asztali témád színei."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid "A small window to keep beside your game or your work."
 msgstr "Egy kis ablak a játékod vagy a munkád mellé."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid ""
 "Give each ring its own colour and drag the tiles into the order you like."
 msgstr ""
 "Adj minden gyűrűnek saját színt, és húzd a csempéket a kívánt sorrendbe."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "Something great happened? Press a key, and the last 15, 30 or 60 seconds are "
 "saved as a clip."
@@ -1115,7 +1121,7 @@ msgstr ""
 "Valami nagyszerű történt? Nyomj meg egy billentyűt, és az utolsó 15, 30 vagy "
 "60 másodperc klipként mentődik."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid ""
 "Record a whole game with another key, or with a button in the full-screen "
 "Monitor."
@@ -1123,36 +1129,36 @@ msgstr ""
 "Vegyél fel egy egész játékot egy másik billentyűvel vagy a teljes képernyős "
 "Monitor egyik gombjával."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "Your graphics card does most of the work, so most games stay fast."
 msgstr ""
 "A munka nagy részét a videokártyád végzi, így a legtöbb játék gyors marad."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:191
 msgid "With the sound of the game, with your microphone too, or without sound."
 msgstr "A játék hangjával, a mikrofonoddal együtt vagy hang nélkül."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:191
+#: usr/share/gaming-tweak-tool/gtt_premium.py:192
 msgid ""
 "Every clip gets the name of your game and goes to the folder you choose."
 msgstr ""
 "Minden klip a játék nevét kapja, és az általad választott mappába kerül."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid ""
 "Maximum performance, Balanced or Quiet: one click sets the whole computer."
 msgstr ""
 "Maximális teljesítmény, Kiegyensúlyozott vagy Csendes: egy kattintás "
 "beállítja az egész számítógépet."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid ""
 "Start a mode with every game: your own setting comes back when you close it."
 msgstr ""
 "Indíts egy módot minden játékkal: a saját beállításod visszatér, amikor "
 "bezárod."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:196
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid ""
 "See what each mode changes on your computer, and what your computer does not "
 "have."
@@ -1160,13 +1166,13 @@ msgstr ""
 "Nézd meg, mit változtatnak meg az egyes módok a számítógépeden, és mi "
 "hiányzik belőle."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:197
+#: usr/share/gaming-tweak-tool/gtt_premium.py:198
 msgid "Revert All puts back everything the app changed."
 msgstr ""
 "Az Összes visszaállítása mindent visszaállít, amit az alkalmazás "
 "megváltoztatott."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:200
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid ""
 "Back up the saves of your games with one click: Steam, Proton, Heroic, "
 "Lutris and native games."
@@ -1174,37 +1180,37 @@ msgstr ""
 "Másold le a játékaid mentéseit egy kattintással: Steam, Proton, Heroic, "
 "Lutris és natív játékok."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:201
+#: usr/share/gaming-tweak-tool/gtt_premium.py:202
 msgid "Keep the last five versions of each save and go back to any of them."
 msgstr ""
 "Tartsd meg minden mentés utolsó öt változatát, és térj vissza bármelyikhez."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:202
+#: usr/share/gaming-tweak-tool/gtt_premium.py:203
 msgid ""
 "Your current save is copied before every restore, so you can go back to it."
 msgstr ""
 "A jelenlegi mentésed minden visszaállítás előtt le lesz másolva, így "
 "visszatérhetsz hozzá."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:203
+#: usr/share/gaming-tweak-tool/gtt_premium.py:204
 msgid "Let it back up by itself every time you close a game."
 msgstr "Hagyd, hogy magától másoljon, valahányszor bezársz egy játékot."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:206
+#: usr/share/gaming-tweak-tool/gtt_premium.py:207
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Kapcsold ki a split-lock lassítást, amely egyes játékokat visszafog, "
 "Visszaállítással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:207
+#: usr/share/gaming-tweak-tool/gtt_premium.py:208
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Nagyobb shader-gyorsítótár a kevesebb akadásért."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:210
+#: usr/share/gaming-tweak-tool/gtt_premium.py:211
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Indíts egy benchmark-játékot a Steam-könyvtáradból egy kattintással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:211
+#: usr/share/gaming-tweak-tool/gtt_premium.py:212
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -1212,7 +1218,7 @@ msgstr ""
 "Őrizd meg az eredményeidet dátummal és megjegyzéssel, a saját tesztgépeink "
 "eredményei mellett."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:214
+#: usr/share/gaming-tweak-tool/gtt_premium.py:215
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -1220,7 +1226,7 @@ msgstr ""
 "Az alkalmazás és a Steam verziója, a videokártyád és illesztőprogramjaid egy "
 "pillantással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:215
+#: usr/share/gaming-tweak-tool/gtt_premium.py:216
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Hol van minden beállítás, egy gombbal, amely megnyitja a mappáját."
 

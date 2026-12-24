@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 08:43+0100\n"
+"POT-Creation-Date: 2026-12-24 11:32+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1007,132 +1007,138 @@ msgstr "或者让它自动切换：打开游戏时使用 QWERTY，关闭后恢�
 msgid "Tick the games that should keep your own layout."
 msgstr "勾选应保留您自己布局的游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:176
+msgid ""
+"Works on X11 desktops, and with Wayland on Cinnamon, Hyprland, niri and "
+"Wayfire."
+msgstr "适用于 X11 桌面，以及 Wayland 下的 Cinnamon、Hyprland、niri 和 Wayfire。"
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid ""
 "Ring gauges for the processor, graphics card, memory, video memory and both "
 "temperatures, live."
 msgstr "用环形仪表实时显示处理器、显卡、内存、显存和两项温度。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "A bar per processor core and a chart of the last two minutes."
 msgstr "每个处理器核心一根条形，以及最近两分钟的图表。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid ""
 "Full screen with one click, or by itself on your second screen when a game "
 "starts."
 msgstr "一键全屏，或在游戏启动时自动显示在您的第二块屏幕上。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
 msgid ""
 "Eleven looks: rings, big numbers, a car dashboard, a terminal, a starship, "
 "neon and more."
 msgstr "十一种外观：圆环、大数字、汽车仪表盘、终端、星舰、霓虹等。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid ""
 "Fifteen colour palettes, dark and light, or the colours of your own desktop "
 "theme."
 msgstr "十五种深色和浅色配色，或你桌面主题的颜色。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid "A small window to keep beside your game or your work."
 msgstr "放在游戏或工作旁边的小窗口。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid ""
 "Give each ring its own colour and drag the tiles into the order you like."
 msgstr "为每个圆环设置颜色，并把方块拖成你喜欢的顺序。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "Something great happened? Press a key, and the last 15, 30 or 60 seconds are "
 "saved as a clip."
 msgstr "发生了精彩的事情？按一个键，最后 15、30 或 60 秒就会保存为片段。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid ""
 "Record a whole game with another key, or with a button in the full-screen "
 "Monitor."
 msgstr "用另一个按键，或全屏监视器中的按钮，录制整个游戏过程。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "Your graphics card does most of the work, so most games stay fast."
 msgstr "大部分工作由您的显卡完成，所以大多数游戏依然流畅。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:191
 msgid "With the sound of the game, with your microphone too, or without sound."
 msgstr "带游戏声音，也可加上麦克风，或者没有声音。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:191
+#: usr/share/gaming-tweak-tool/gtt_premium.py:192
 msgid ""
 "Every clip gets the name of your game and goes to the folder you choose."
 msgstr "每个片段都以您的游戏命名，并放进您选择的文件夹。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid ""
 "Maximum performance, Balanced or Quiet: one click sets the whole computer."
 msgstr "最高性能、平衡或安静：一键设置整台电脑。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid ""
 "Start a mode with every game: your own setting comes back when you close it."
 msgstr "随每个游戏启动一种模式：关闭游戏后会恢复您自己的设置。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:196
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid ""
 "See what each mode changes on your computer, and what your computer does not "
 "have."
 msgstr "查看每种模式在您的电脑上更改什么，以及您的电脑缺少什么。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:197
+#: usr/share/gaming-tweak-tool/gtt_premium.py:198
 msgid "Revert All puts back everything the app changed."
 msgstr "“全部还原”会恢复应用更改过的所有内容。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:200
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid ""
 "Back up the saves of your games with one click: Steam, Proton, Heroic, "
 "Lutris and native games."
 msgstr "一键备份游戏存档:Steam、Proton、Heroic、Lutris 和原生游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:201
+#: usr/share/gaming-tweak-tool/gtt_premium.py:202
 msgid "Keep the last five versions of each save and go back to any of them."
 msgstr "保留每个存档最近的五个版本,可恢复到任意版本。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:202
+#: usr/share/gaming-tweak-tool/gtt_premium.py:203
 msgid ""
 "Your current save is copied before every restore, so you can go back to it."
 msgstr "每次恢复前都会复制当前存档,您可以随时恢复它。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:203
+#: usr/share/gaming-tweak-tool/gtt_premium.py:204
 msgid "Let it back up by itself every time you close a game."
 msgstr "每次关闭游戏时自动备份。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:206
+#: usr/share/gaming-tweak-tool/gtt_premium.py:207
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr "关闭会拖慢部分游戏的 split-lock 减速，可还原。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:207
+#: usr/share/gaming-tweak-tool/gtt_premium.py:208
 msgid "A bigger shader cache for fewer stutters."
 msgstr "更大的着色器缓存，减少卡顿。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:210
+#: usr/share/gaming-tweak-tool/gtt_premium.py:211
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "一键从 Steam 库启动基准测试游戏。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:211
+#: usr/share/gaming-tweak-tool/gtt_premium.py:212
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
 msgstr "保存带日期和备注的成绩，并与我们自己测试电脑的成绩对照。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:214
+#: usr/share/gaming-tweak-tool/gtt_premium.py:215
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
 msgstr "应用和 Steam 的版本、显卡和驱动一目了然。"
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:215
+#: usr/share/gaming-tweak-tool/gtt_premium.py:216
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "每项设置的存放位置，并附有打开其文件夹的按钮。"
 

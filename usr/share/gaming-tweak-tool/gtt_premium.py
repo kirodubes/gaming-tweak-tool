@@ -173,6 +173,7 @@ def feature_points():
             _("One click switches your keyboard to QWERTY, and one click brings your own layout back. No password."),
             _("Or let it switch by itself: QWERTY when a game opens, your own layout when you close it."),
             _("Tick the games that should keep your own layout."),
+            _("Works on X11 desktops, and with Wayland on Cinnamon, Hyprland, niri and Wayfire."),
         ],
         "monitor": [
             _("Ring gauges for the processor, graphics card, memory, video memory and both temperatures, live."),

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 08:43+0100\n"
+"POT-Creation-Date: 2026-12-24 11:32+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1068,7 +1068,13 @@ msgstr ""
 msgid "Tick the games that should keep your own layout."
 msgstr "Hake die Spiele an, die deine eigene Belegung behalten sollen."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:178
+#: usr/share/gaming-tweak-tool/gtt_premium.py:176
+msgid ""
+"Works on X11 desktops, and with Wayland on Cinnamon, Hyprland, niri and "
+"Wayfire."
+msgstr "Funktioniert auf X11-Desktops und mit Wayland unter Cinnamon, Hyprland, niri und Wayfire."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:179
 msgid ""
 "Ring gauges for the processor, graphics card, memory, video memory and both "
 "temperatures, live."
@@ -1076,12 +1082,12 @@ msgstr ""
 "Ringanzeigen für Prozessor, Grafikkarte, Speicher, Grafikspeicher und beide "
 "Temperaturen, live."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:179
+#: usr/share/gaming-tweak-tool/gtt_premium.py:180
 msgid "A bar per processor core and a chart of the last two minutes."
 msgstr ""
 "Ein Balken pro Prozessorkern und ein Diagramm der letzten zwei Minuten."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:180
+#: usr/share/gaming-tweak-tool/gtt_premium.py:181
 msgid ""
 "Full screen with one click, or by itself on your second screen when a game "
 "starts."
@@ -1089,7 +1095,7 @@ msgstr ""
 "Vollbild mit einem Klick, oder von selbst auf deinem zweiten Bildschirm, "
 "wenn ein Spiel startet."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:181
+#: usr/share/gaming-tweak-tool/gtt_premium.py:182
 msgid ""
 "Eleven looks: rings, big numbers, a car dashboard, a terminal, a starship, "
 "neon and more."
@@ -1097,7 +1103,7 @@ msgstr ""
 "Elf Designs: Ringe, große Zahlen, ein Autocockpit, ein Terminal, ein "
 "Raumschiff, Neon und mehr."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:182
+#: usr/share/gaming-tweak-tool/gtt_premium.py:183
 msgid ""
 "Fifteen colour palettes, dark and light, or the colours of your own desktop "
 "theme."
@@ -1105,18 +1111,18 @@ msgstr ""
 "Fünfzehn Farbpaletten, dunkel und hell, oder die Farben deines eigenen "
 "Desktop-Themes."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:183
+#: usr/share/gaming-tweak-tool/gtt_premium.py:184
 msgid "A small window to keep beside your game or your work."
 msgstr "Ein kleines Fenster neben deinem Spiel oder deiner Arbeit."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:184
+#: usr/share/gaming-tweak-tool/gtt_premium.py:185
 msgid ""
 "Give each ring its own colour and drag the tiles into the order you like."
 msgstr ""
 "Gib jedem Ring seine eigene Farbe und zieh die Kacheln in die Reihenfolge, "
 "die dir gefällt."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:187
+#: usr/share/gaming-tweak-tool/gtt_premium.py:188
 msgid ""
 "Something great happened? Press a key, and the last 15, 30 or 60 seconds are "
 "saved as a clip."
@@ -1124,7 +1130,7 @@ msgstr ""
 "Etwas Tolles ist passiert? Drücke eine Taste, und die letzten 15, 30 oder 60 "
 "Sekunden werden als Clip gespeichert."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:188
+#: usr/share/gaming-tweak-tool/gtt_premium.py:189
 msgid ""
 "Record a whole game with another key, or with a button in the full-screen "
 "Monitor."
@@ -1132,38 +1138,38 @@ msgstr ""
 "Nimm ein ganzes Spiel mit einer anderen Taste auf oder mit einem Knopf im "
 "Monitor im Vollbild."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:189
+#: usr/share/gaming-tweak-tool/gtt_premium.py:190
 msgid "Your graphics card does most of the work, so most games stay fast."
 msgstr ""
 "Deine Grafikkarte erledigt den größten Teil der Arbeit, die meisten Spiele "
 "bleiben also schnell."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:190
+#: usr/share/gaming-tweak-tool/gtt_premium.py:191
 msgid "With the sound of the game, with your microphone too, or without sound."
 msgstr "Mit dem Ton des Spiels, auch mit deinem Mikrofon oder ohne Ton."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:191
+#: usr/share/gaming-tweak-tool/gtt_premium.py:192
 msgid ""
 "Every clip gets the name of your game and goes to the folder you choose."
 msgstr ""
 "Jeder Clip bekommt den Namen deines Spiels und kommt in den Ordner, den du "
 "wählst."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:194
+#: usr/share/gaming-tweak-tool/gtt_premium.py:195
 msgid ""
 "Maximum performance, Balanced or Quiet: one click sets the whole computer."
 msgstr ""
 "Maximale Leistung, Ausgewogen oder Leise: Ein Klick stellt den ganzen "
 "Computer ein."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:195
+#: usr/share/gaming-tweak-tool/gtt_premium.py:196
 msgid ""
 "Start a mode with every game: your own setting comes back when you close it."
 msgstr ""
 "Starte einen Modus mit jedem Spiel: Deine eigene Einstellung kommt zurück, "
 "wenn du es schließt."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:196
+#: usr/share/gaming-tweak-tool/gtt_premium.py:197
 msgid ""
 "See what each mode changes on your computer, and what your computer does not "
 "have."
@@ -1171,11 +1177,11 @@ msgstr ""
 "Sieh, was jeder Modus auf deinem Computer ändert und was dein Computer nicht "
 "hat."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:197
+#: usr/share/gaming-tweak-tool/gtt_premium.py:198
 msgid "Revert All puts back everything the app changed."
 msgstr "Alles zurücksetzen macht alles rückgängig, was die App geändert hat."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:200
+#: usr/share/gaming-tweak-tool/gtt_premium.py:201
 msgid ""
 "Back up the saves of your games with one click: Steam, Proton, Heroic, "
 "Lutris and native games."
@@ -1183,39 +1189,39 @@ msgstr ""
 "Sichere die Spielstände deiner Spiele mit einem Klick: Steam, Proton, "
 "Heroic, Lutris und native Spiele."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:201
+#: usr/share/gaming-tweak-tool/gtt_premium.py:202
 msgid "Keep the last five versions of each save and go back to any of them."
 msgstr ""
 "Behalte die letzten fünf Versionen jedes Spielstands und kehre zu jeder "
 "davon zurück."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:202
+#: usr/share/gaming-tweak-tool/gtt_premium.py:203
 msgid ""
 "Your current save is copied before every restore, so you can go back to it."
 msgstr ""
 "Dein aktueller Spielstand wird vor jeder Wiederherstellung kopiert, damit du "
 "zu ihm zurückkehren kannst."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:203
+#: usr/share/gaming-tweak-tool/gtt_premium.py:204
 msgid "Let it back up by itself every time you close a game."
 msgstr "Lass jedes Mal automatisch sichern, wenn du ein Spiel schließt."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:206
+#: usr/share/gaming-tweak-tool/gtt_premium.py:207
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Schalte die Split-Lock-Bremse aus, die manche Spiele ausbremst, mit "
 "Zurücksetzen."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:207
+#: usr/share/gaming-tweak-tool/gtt_premium.py:208
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Ein größerer Shader-Cache für weniger Ruckler."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:210
+#: usr/share/gaming-tweak-tool/gtt_premium.py:211
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr ""
 "Starte ein Benchmark-Spiel aus deiner Steam-Bibliothek mit einem Klick."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:211
+#: usr/share/gaming-tweak-tool/gtt_premium.py:212
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -1223,7 +1229,7 @@ msgstr ""
 "Behalte deine Ergebnisse mit Datum und Notiz, neben Ergebnissen unserer "
 "eigenen Test-PCs."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:214
+#: usr/share/gaming-tweak-tool/gtt_premium.py:215
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -1231,7 +1237,7 @@ msgstr ""
 "Die Versionen der App und von Steam, deine Grafikkarte und Treiber auf einen "
 "Blick."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:215
+#: usr/share/gaming-tweak-tool/gtt_premium.py:216
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr ""
 "Wo jede Einstellung liegt, mit einer Schaltfläche, die ihren Ordner öffnet."

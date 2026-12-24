@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.24
+
+### Premium pages: a slideshow of the full-screen Monitor, and all pictures new
+
+- **What Changed:** the greyed page **Monitor** now shows the full-screen Monitor in all eleven looks, each with other colours, dark and light,
+  followed by the page itself and the small window. The page **Keyboard** says on which desktops it works. All other pictures of
+  Premium pages are retaken: their texts now speak of games from the menu too.
+- **Technical Details:** the slideshow grows from nine to fourteen pictures; one new text, 13 languages. The Status picture no longer shows a real
+  home folder.
+- **Tested:** the Monitor and Keyboard pages on a virtual screen, with the slideshow moving; unit tests.
+- **Files Modified:** `usr/share/gaming-tweak-tool/gtt_premium.py`, `usr/share/gaming-tweak-tool/previews/premium/*`, `po/*`,
+  `usr/share/locale/*`, `CLAUDE.md`, `CHANGELOG.md`
+
 ## 2026.12.23
 
 ### Monitor: the Premium page shows the small window
