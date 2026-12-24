@@ -1,14 +1,18 @@
 """Tests for the status rules and the Steam plans; no system access."""
 
+import hashlib
+import io
+from pathlib import Path
 import sys
 import tempfile
 import unittest
 from unittest import mock
-from pathlib import Path
+import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "usr/share/gaming-tweak-tool"))
 
 import gtt_games as gg  # noqa: E402
+import gtt_shareware as sw  # noqa: E402
 import gtt_status as st  # noqa: E402
 import gtt_theme as th  # noqa: E402
 import gtt_gamemode as gm  # noqa: E402
@@ -229,6 +233,28 @@ class Games(unittest.TestCase):
         allowed = set(allowlist.read_text().split())
         self.assertFalse({g.package for g in gg.GAMES if g.package and not g.premium} - allowed)
         self.assertFalse({g.package for g in gg.GAMES if g.premium} & allowed)
+
+    def test_free_duke_only_from_the_known_archive(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp, "raze")
+            self.assertFalse(sw.present(root))
+            with self.assertRaises(ValueError):
+                sw.unpack(b"something else", root / "duke")
+            self.assertFalse(root.exists())
+            inner, outer = io.BytesIO(), io.BytesIO()
+            with zipfile.ZipFile(inner, "w") as z:
+                for name in sw.FILES:
+                    z.writestr(name, name)
+            with zipfile.ZipFile(outer, "w") as z:
+                z.writestr(sw.INNER, inner.getvalue())
+            with mock.patch.object(sw, "SHA256", hashlib.sha256(outer.getvalue()).hexdigest()):
+                sw.unpack(outer.getvalue(), root / "duke")
+            self.assertEqual({p.name for p in (root / "duke").iterdir()}, set(sw.FILES))
+            self.assertTrue(sw.present(root))
+
+    def test_free_files_need_no_password(self):
+        self.assertNotIn("pkexec", gg.free_files_plan().steps[0].argv)
+        self.assertEqual([g.key for g in gg.GAMES if g.free_files], ["raze"])
 
     def test_needs_files_always_says_where(self):
         for game in gg.GAMES:

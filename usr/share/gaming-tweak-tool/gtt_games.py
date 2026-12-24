@@ -4,11 +4,13 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import threading
 import time
 from dataclasses import dataclass
 from pathlib import Path
 
+import gtt_shareware
 from gtt_i18n import N_, _
 from gtt_steam import Plan, Step, _helper
 
@@ -32,6 +34,8 @@ class Game:
     command: str = ""
     # Where to get those files, shown from the badge's "Where to get them?" button
     files_hint: str = ""
+    # The button that downloads free files for it (gtt_shareware.py)
+    free_files: str = ""
     # Extra English search words (the sidebar search finds cards by name, description, package and these)
     keywords: str = ""
     # A free game on Steam: its number there. It has no package ("") and Steam itself installs, starts and removes it
@@ -540,8 +544,10 @@ GAMES = (
         source=CHAOTIC,
         premium=True,
         files_hint=N_(
-            "Buy Duke Nukem 3D, Blood or Shadow Warrior on GOG or Steam, and copy its files to a folder in ~/.config/raze."
+            "Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and Blood are for sale there. Copy the game's "
+            "files to a folder in ~/.config/raze."
         ),
+        free_files=N_("Get the free Duke Nukem 3D episode"),
         keywords="duke nukem blood shadow warrior build engine",
     ),
 )
@@ -654,6 +660,12 @@ def install_plan(game):
 def remove_plan(game):
     """One helper call that removes the game."""
     return Plan([Step(_("Remove: {pkgs}").format(pkgs=game.package), _helper("remove", game.package))])
+
+
+def free_files_plan():
+    """Download the free Duke Nukem 3D episode as the user, without a password."""
+    return Plan([Step(_("Download the free first episode of Duke Nukem 3D (6 MB) from the Internet Archive"),
+                      [sys.executable, gtt_shareware.__file__])])
 
 
 def chaotic_plan():

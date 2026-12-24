@@ -14,6 +14,7 @@ import gtt_explain
 import gtt_gamemode
 import gtt_games
 import gtt_gui
+import gtt_shareware
 import gtt_status
 from gtt_cards import RunPanel, ask_chaotic, badge, card_grid, card_icon, muted, section_heading
 from gtt_config import load_prefs, update_prefs
@@ -259,6 +260,9 @@ class GamesPage(Gtk.Box):
         elif state.installed:
             buttons.append(self._button(_("Play"), lambda: self._play(game), True))
             buttons.append(self._button(_("Remove"), lambda: self._start(gtt_games.remove_plan(game), game.key)))
+            if game.free_files and not gtt_shareware.present():
+                # above Play: the game starts only when it has files
+                text.append(self._button(_(game.free_files), lambda: self._start(gtt_games.free_files_plan(), game.key)))
         elif state.in_repos:
             buttons.append(self._button(_("Install"), lambda: self._start(gtt_games.install_plan(game), game.key), True))
         elif state.needs == gtt_games.CHAOTIC:

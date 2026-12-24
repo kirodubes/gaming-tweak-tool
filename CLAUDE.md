@@ -30,6 +30,8 @@ Gaming Tweak Tool (GTT) is a free GTK4 Python app that gets Steam working on Arc
   chaotic-aur** (asks first; helper `chaotic-on`, ATT's mechanics, the keyring/mirrorlist packages in
   `usr/share/gaming-tweak-tool/chaotic/` copied from ATT), others open in pamac; **More games in pamac** opens pamac's
   search. Every game package goes on the helper allowlist (a test checks it, and that each game has an icon).
+- **Free Duke Nukem 3D for Raze** (`gtt_shareware.py`, byte-identical in both apps): downloaded by the user's click, never shipped in a package or
+  hosted by us (selling it needs permission from 3D Realms). The SHA-256 is fixed; when the Internet Archive changes the file, look at the new one first.
 - **A game on Steam** (`steam_id`, Erik, 2026-12-24, TrackMania): no package (`""`), never on the allowlist; `steam://` links let Steam install,
   start and remove it, and never through GameMode. **A Premium game** (`premium=True`: Minecraft, Raze): greyed here with the Ko-fi button, only
   its title and description are public, and its package is on Premium's allowlist only (a test checks it).

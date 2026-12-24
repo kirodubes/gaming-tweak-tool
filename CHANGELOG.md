@@ -2,6 +2,20 @@
 
 ## 2026.12.24
 
+### Games: shared code for a free Duke Nukem 3D in Raze
+
+- **What Changed:** the Raze card, which works in Premium, gets a button that downloads the free first episode of Duke Nukem 3D. Here the card
+  stays greyed; only the shared code and the text of the card change.
+- **Where to get them?** now says that Shadow Warrior (1997) is free on GOG and Steam.
+- **Technical Details:** `gtt_shareware.py` runs as a normal step of the page, as the user. It unpacks only the archive with the known SHA-256;
+  with another file or no network nothing is written, and the details tell why. The files are never in a package: the licence lets free websites
+  offer them, while selling them needs permission from 3D Realms. Raze does not look in Steam's folder by itself, so the text says to copy
+  the files. 6 texts, 13 languages.
+- **Tested** on a virtual screen: the button in Premium with the real download, and Raze up to the title screen with the file in that folder; the same
+  file in Raze on a PC with KDE Plasma. **Not tested:** Shadow Warrior in Raze.
+- **Files Modified:** `usr/share/gaming-tweak-tool/{gtt_games.py,gtt_games_page.py,gtt_shareware.py}`, `tests/test_gtt.py`, `po/*`, `usr/share/locale/*`,
+  `CLAUDE.md`, `CHANGELOG.md`
+
 ### Header: the Steam version stays right
 
 - **What Changed:** the top of the window follows Steam when it is installed, updated or removed, in this app or outside it. It kept saying
