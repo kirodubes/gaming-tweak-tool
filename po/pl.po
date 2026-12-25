@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:18+0100\n"
+"POT-Creation-Date: 2026-12-25 11:23+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -220,7 +220,7 @@ msgstr ""
 "sobie w drogę"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:653
+#: usr/share/gaming-tweak-tool/gtt_games.py:651
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -239,7 +239,7 @@ msgid "Turn off the GameMode service"
 msgstr "Wyłącz usługę GameMode"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:661
+#: usr/share/gaming-tweak-tool/gtt_games.py:659
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -638,9 +638,13 @@ msgid ""
 "The full Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and "
 "Blood are for sale there. Copy the game's files to a folder in ~/.config/"
 "raze, and start Raze from your app menu."
-msgstr "Raze zawiera darmowe pierwsze epizody Duke Nukem 3D i Shadow Warrior. Pełna wersja Shadow Warrior (1997) jest darmowa na GOG i Steam; Duke Nukem 3D i Blood można tam kupić. Skopiuj pliki gry do folderu w ~/.config/raze. Następnie uruchom Raze z menu aplikacji."
+msgstr ""
+"Raze zawiera darmowe pierwsze epizody Duke Nukem 3D i Shadow Warrior. Pełna "
+"wersja Shadow Warrior (1997) jest darmowa na GOG i Steam; Duke Nukem 3D i "
+"Blood można tam kupić. Skopiuj pliki gry do folderu w ~/.config/raze. "
+"Następnie uruchom Raze z menu aplikacji."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:675
+#: usr/share/gaming-tweak-tool/gtt_games.py:673
 msgid ""
 "Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) "
 "from the Internet Archive"
@@ -648,7 +652,7 @@ msgstr ""
 "Pobierz darmowe pierwsze epizody Duke Nukem 3D i Shadow Warrior (19 MB) z "
 "Internet Archive"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:682
+#: usr/share/gaming-tweak-tool/gtt_games.py:680
 msgid "Turn on the chaotic-aur repository"
 msgstr "Włącz repozytorium chaotic-aur"
 
@@ -720,78 +724,78 @@ msgstr "Premium"
 msgid "Get Premium on Ko-fi"
 msgstr "Zdobądź Premium na Ko-fi"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:265
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:267
 #, python-brace-format
 msgid "Play {title}"
 msgstr "Zagraj w {title}"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:268
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:304
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:271
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:307
 msgid "Play"
 msgstr "Graj"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:269
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:305
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:308
 msgid "Remove"
 msgstr "Usuń"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
 msgid "Get the free games"
 msgstr "Pobierz darmowe gry"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
 msgid "Install"
 msgstr "Zainstaluj"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:277
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:280
 msgid "In the chaotic-aur repository"
 msgstr "W repozytorium chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:281
 msgid "Turn on chaotic-aur"
 msgstr "Włącz chaotic-aur"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:282
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:285
 msgid "In the AUR"
 msgstr "W AUR"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:284
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:287
 msgid "Open in pamac"
 msgstr "Otwórz w pamac"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:286
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:289
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Zainstaluj pamac lub inny pomocnik AUR, aby to zbudować."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:298
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:301
 msgid "On Steam, free"
 msgstr "Na Steam za darmo"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:300
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:303
 msgid "Set up Steam first, on the Steam page of this app."
 msgstr "Najpierw skonfiguruj Steam na stronie Steam w tej aplikacji."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:307
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:310
 msgid "Install with Steam"
 msgstr "Zainstaluj przez Steam"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:329
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:332
 msgid "Steam is opening…"
 msgstr "Steam się uruchamia…"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:342
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:345
 msgid "Comes with two free games"
 msgstr "Zawiera dwie darmowe gry"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:344
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:347
 msgid "Needs files from the original game"
 msgstr "Wymaga plików z oryginalnej gry"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:348
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
 msgid "How to add more?"
 msgstr "Jak dodać więcej?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:348
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
 msgid "Where to get them?"
 msgstr "Gdzie je zdobyć?"
 
@@ -941,7 +945,7 @@ msgid "Not installed"
 msgstr "Nie zainstalowano"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:130
-#: usr/share/gaming-tweak-tool/gtt_shell.py:31
+#: usr/share/gaming-tweak-tool/gtt_shell.py:32
 msgid "Steam"
 msgstr "Steam"
 
@@ -1371,20 +1375,36 @@ msgid "Let it back up by itself every time you close a game."
 msgstr "Niech kopia robi się sama za każdym razem, gdy zamykasz grę."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:207
+msgid ""
+"Links for every game you installed: a walkthrough, videos, player guides and "
+"fixes."
+msgstr ""
+"Linki do wszystkich zainstalowanych gier: solucje, filmy, poradniki graczy i "
+"poprawki."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:208
+msgid "Look up any other game by its name."
+msgstr "Wyszukaj inną grę po nazwie."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:209
+msgid "See how well a Steam game runs on Linux before you download it."
+msgstr "Sprawdź, jak gra ze Steam działa na Linuksie, zanim ją pobierzesz."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:212
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Wyłącz spowolnienie split-lock, które szkodzi niektórym grom, z możliwością "
 "przywrócenia."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:208
+#: usr/share/gaming-tweak-tool/gtt_premium.py:213
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Większa pamięć podręczna shaderów, mniej przycięć."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:211
+#: usr/share/gaming-tweak-tool/gtt_premium.py:216
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Uruchom grę testową ze swojej biblioteki Steam jednym kliknięciem."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:212
+#: usr/share/gaming-tweak-tool/gtt_premium.py:217
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -1392,7 +1412,7 @@ msgstr ""
 "Zachowaj wyniki z datą i notatką, obok wyników z naszych testowych "
 "komputerów."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:215
+#: usr/share/gaming-tweak-tool/gtt_premium.py:220
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -1400,7 +1420,7 @@ msgstr ""
 "Wersje aplikacji i Steam, twoja karta graficzna i sterowniki w jednym "
 "miejscu."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:216
+#: usr/share/gaming-tweak-tool/gtt_premium.py:221
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Gdzie jest każde ustawienie, z przyciskiem otwierającym jego folder."
 
@@ -1418,123 +1438,134 @@ msgstr "Pobieranie nie powiodło się: {reason}"
 msgid "{title} is ready. Its files and their licence are in {folder}."
 msgstr "Gra {title} jest gotowa. Jej pliki i licencja są w {folder}."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:31
+#: usr/share/gaming-tweak-tool/gtt_shell.py:32
 msgid "Get Steam working: 32-bit repository, matching drivers, GameMode."
 msgstr "Uruchom Steam: repozytorium 32-bitowe, pasujące sterowniki, GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:33
+#: usr/share/gaming-tweak-tool/gtt_shell.py:34
 msgid "Games"
 msgstr "Gry"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:33
+#: usr/share/gaming-tweak-tool/gtt_shell.py:34
 msgid "Games for Linux, ready to install and play."
 msgstr "Gry na Linuksa, gotowe do instalacji i grania."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:37
+#: usr/share/gaming-tweak-tool/gtt_shell.py:38
 msgid "Install or remove the launchers and tools gamers use."
 msgstr "Zainstaluj lub usuń launchery i narzędzia używane przez graczy."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:37
+#: usr/share/gaming-tweak-tool/gtt_shell.py:38
 msgid "Launchers & tools"
 msgstr "Launchery i narzędzia"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:42
+#: usr/share/gaming-tweak-tool/gtt_shell.py:43
 msgid "Build the Launch options line for one of your Steam games."
 msgstr "Zbuduj wiersz Opcji uruchamiania dla jednej z twoich gier Steam."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:42
+#: usr/share/gaming-tweak-tool/gtt_shell.py:43
 msgid "Launch options"
 msgstr "Opcje uruchamiania"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:44
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "MangoHud"
 msgstr "MangoHud"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:44
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "Pick how much MangoHud shows over your games."
 msgstr "Wybierz, ile MangoHud pokazuje nad twoimi grami."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:46
+#: usr/share/gaming-tweak-tool/gtt_shell.py:47
 msgid "Controllers"
 msgstr "Kontrolery"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:46
+#: usr/share/gaming-tweak-tool/gtt_shell.py:47
 msgid ""
 "See which controllers this system finds and test their buttons and sticks."
 msgstr ""
 "Zobacz, jakie kontrolery znajduje ten system, i przetestuj ich przyciski i "
 "gałki."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:49
+#: usr/share/gaming-tweak-tool/gtt_shell.py:50
 msgid "Keyboard"
 msgstr "Klawiatura"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:49
+#: usr/share/gaming-tweak-tool/gtt_shell.py:50
 msgid "Switch to QWERTY for your games, and back to your own keys after them."
 msgstr "Przełącz na QWERTY do gier, a potem wróć do własnych klawiszy."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:52
+#: usr/share/gaming-tweak-tool/gtt_shell.py:53
 msgid "Monitor"
 msgstr "Monitor"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:52
+#: usr/share/gaming-tweak-tool/gtt_shell.py:53
 msgid "Processor, graphics card, memory and temperatures, live while you play."
 msgstr "Procesor, karta graficzna, pamięć i temperatury na żywo podczas gry."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:55
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "Record"
 msgstr "Nagrywanie"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:55
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "Save the great moments of your games as a clip, or record a whole game."
 msgstr "Zapisuj świetne momenty z gier jako klipy albo nagraj całą grę."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:58
+#: usr/share/gaming-tweak-tool/gtt_shell.py:59
 msgid "Game mode"
 msgstr "Tryb gry"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:58
+#: usr/share/gaming-tweak-tool/gtt_shell.py:59
 msgid ""
 "Set the whole computer for playing, by hand or with every game, and undo it "
 "all."
 msgstr ""
 "Ustaw cały komputer do grania, ręcznie lub z każdą grą, i cofnij wszystko."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:61
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "Copy the saves of your games to a safe place, and put them back."
 msgstr "Skopiuj zapisy swoich gier w bezpieczne miejsce i przywracaj je."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:61
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "Save games"
 msgstr "Zapisy gier"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:64
+#: usr/share/gaming-tweak-tool/gtt_shell.py:65
+msgid ""
+"Stuck in a game, or it does not run well? Open the right page on the web."
+msgstr ""
+"Utknąłeś w grze albo działa ona nieprawidłowo? Otwórz odpowiednią stronę w "
+"internecie."
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:65
+msgid "Walkthroughs"
+msgstr "Solucje"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:68
 msgid "Optional tweaks for smoother games. Switch them on and off as you like."
 msgstr ""
 "Opcjonalne usprawnienia dla płynniejszych gier. Włączaj je i wyłączaj, jak "
 "chcesz."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:64
+#: usr/share/gaming-tweak-tool/gtt_shell.py:68
 msgid "Tweaks"
 msgstr "Ulepszenia"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:67
+#: usr/share/gaming-tweak-tool/gtt_shell.py:71
 msgid "Benchmarks"
 msgstr "Testy wydajności"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:67
+#: usr/share/gaming-tweak-tool/gtt_shell.py:71
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr "Uruchom grę testową z biblioteki Steam i zachowaj swoje wyniki."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:69
+#: usr/share/gaming-tweak-tool/gtt_shell.py:73
 msgid "Status"
 msgstr "Stan"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:69
+#: usr/share/gaming-tweak-tool/gtt_shell.py:73
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Co jest zainstalowane i gdzie ta aplikacja trzyma swoje ustawienia."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:109
+#: usr/share/gaming-tweak-tool/gtt_shell.py:114
 msgid "Search"
 msgstr "Szukaj"
 

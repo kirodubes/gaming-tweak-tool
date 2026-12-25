@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:18+0100\n"
+"POT-Creation-Date: 2026-12-25 11:23+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -220,7 +220,7 @@ msgstr ""
 "állítja, és zavarják egymást"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:653
+#: usr/share/gaming-tweak-tool/gtt_games.py:651
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -239,7 +239,7 @@ msgid "Turn off the GameMode service"
 msgstr "A GameMode szolgáltatás kikapcsolása"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:661
+#: usr/share/gaming-tweak-tool/gtt_games.py:659
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -644,9 +644,13 @@ msgid ""
 "The full Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and "
 "Blood are for sale there. Copy the game's files to a folder in ~/.config/"
 "raze, and start Raze from your app menu."
-msgstr "A Raze mellé jár a Duke Nukem 3D és a Shadow Warrior ingyenes első epizódja. A teljes Shadow Warrior (1997) ingyenes a GOG és a Steam kínálatában; a Duke Nukem 3D és a Blood ott megvásárolható. Másold a játék fájljait egy mappába itt: ~/.config/raze. Ezután indítsd el a Raze-t az alkalmazásmenüből."
+msgstr ""
+"A Raze mellé jár a Duke Nukem 3D és a Shadow Warrior ingyenes első epizódja. "
+"A teljes Shadow Warrior (1997) ingyenes a GOG és a Steam kínálatában; a Duke "
+"Nukem 3D és a Blood ott megvásárolható. Másold a játék fájljait egy mappába "
+"itt: ~/.config/raze. Ezután indítsd el a Raze-t az alkalmazásmenüből."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:675
+#: usr/share/gaming-tweak-tool/gtt_games.py:673
 msgid ""
 "Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) "
 "from the Internet Archive"
@@ -654,7 +658,7 @@ msgstr ""
 "Töltsd le a Duke Nukem 3D és a Shadow Warrior ingyenes első epizódjait (19 "
 "MB) az Internet Archive-ról"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:682
+#: usr/share/gaming-tweak-tool/gtt_games.py:680
 msgid "Turn on the chaotic-aur repository"
 msgstr "A chaotic-aur tároló bekapcsolása"
 
@@ -726,78 +730,78 @@ msgstr "Premium"
 msgid "Get Premium on Ko-fi"
 msgstr "Premium megszerzése a Ko-fin"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:265
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:267
 #, python-brace-format
 msgid "Play {title}"
 msgstr "{title} indítása"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:268
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:304
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:271
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:307
 msgid "Play"
 msgstr "Játék"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:269
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:305
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:308
 msgid "Remove"
 msgstr "Eltávolítás"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
 msgid "Get the free games"
 msgstr "Szerezd be az ingyenes játékokat"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
 msgid "Install"
 msgstr "Telepítés"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:277
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:280
 msgid "In the chaotic-aur repository"
 msgstr "A chaotic-aur tárolóban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:281
 msgid "Turn on chaotic-aur"
 msgstr "chaotic-aur bekapcsolása"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:282
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:285
 msgid "In the AUR"
 msgstr "Az AUR-ban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:284
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:287
 msgid "Open in pamac"
 msgstr "Megnyitás a pamacban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:286
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:289
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Telepítsd a pamacot vagy egy másik AUR-segédet a fordításhoz."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:298
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:301
 msgid "On Steam, free"
 msgstr "Steamen ingyen"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:300
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:303
 msgid "Set up Steam first, on the Steam page of this app."
 msgstr "Először állítsd be a Steamet ennek az alkalmazásnak a Steam oldalán."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:307
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:310
 msgid "Install with Steam"
 msgstr "Telepítés Steammel"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:329
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:332
 msgid "Steam is opening…"
 msgstr "A Steam megnyitása folyamatban…"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:342
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:345
 msgid "Comes with two free games"
 msgstr "Két ingyenes játék jár hozzá"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:344
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:347
 msgid "Needs files from the original game"
 msgstr "Az eredeti játék fájljaira van szüksége"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:348
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
 msgid "How to add more?"
 msgstr "Hogyan adhatsz hozzá többet?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:348
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
 msgid "Where to get them?"
 msgstr "Honnan szerezhetem be?"
 
@@ -947,7 +951,7 @@ msgid "Not installed"
 msgstr "Nincs telepítve"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:130
-#: usr/share/gaming-tweak-tool/gtt_shell.py:31
+#: usr/share/gaming-tweak-tool/gtt_shell.py:32
 msgid "Steam"
 msgstr "Steam"
 
@@ -1385,20 +1389,36 @@ msgid "Let it back up by itself every time you close a game."
 msgstr "Hagyd, hogy magától másoljon, valahányszor bezársz egy játékot."
 
 #: usr/share/gaming-tweak-tool/gtt_premium.py:207
+msgid ""
+"Links for every game you installed: a walkthrough, videos, player guides and "
+"fixes."
+msgstr ""
+"Linkek az összes telepített játékodhoz: végigjátszások, videók, játékos "
+"útmutatók és javítások."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:208
+msgid "Look up any other game by its name."
+msgstr "Keress rá bármelyik másik játékra a neve alapján."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:209
+msgid "See how well a Steam game runs on Linux before you download it."
+msgstr "Nézd meg, hogyan fut egy Steam-játék Linuxon, mielőtt letöltöd."
+
+#: usr/share/gaming-tweak-tool/gtt_premium.py:212
 msgid "Turn off the split-lock slowdown that hurts some games, with Revert."
 msgstr ""
 "Kapcsold ki a split-lock lassítást, amely egyes játékokat visszafog, "
 "Visszaállítással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:208
+#: usr/share/gaming-tweak-tool/gtt_premium.py:213
 msgid "A bigger shader cache for fewer stutters."
 msgstr "Nagyobb shader-gyorsítótár a kevesebb akadásért."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:211
+#: usr/share/gaming-tweak-tool/gtt_premium.py:216
 msgid "Start a benchmark game from your Steam library with one click."
 msgstr "Indíts egy benchmark-játékot a Steam-könyvtáradból egy kattintással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:212
+#: usr/share/gaming-tweak-tool/gtt_premium.py:217
 msgid ""
 "Keep your scores with a date and a note, next to scores from our own test "
 "PCs."
@@ -1406,7 +1426,7 @@ msgstr ""
 "Őrizd meg az eredményeidet dátummal és megjegyzéssel, a saját tesztgépeink "
 "eredményei mellett."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:215
+#: usr/share/gaming-tweak-tool/gtt_premium.py:220
 msgid ""
 "The versions of the app and Steam, your graphics card and drivers at a "
 "glance."
@@ -1414,7 +1434,7 @@ msgstr ""
 "Az alkalmazás és a Steam verziója, a videokártyád és illesztőprogramjaid egy "
 "pillantással."
 
-#: usr/share/gaming-tweak-tool/gtt_premium.py:216
+#: usr/share/gaming-tweak-tool/gtt_premium.py:221
 msgid "Where every setting lives, with a button that opens its folder."
 msgstr "Hol van minden beállítás, egy gombbal, amely megnyitja a mappáját."
 
@@ -1434,88 +1454,88 @@ msgstr ""
 "{title} készen áll. A fájljai és a hozzájuk tartozó licenc itt található: "
 "{folder}."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:31
+#: usr/share/gaming-tweak-tool/gtt_shell.py:32
 msgid "Get Steam working: 32-bit repository, matching drivers, GameMode."
 msgstr ""
 "A Steam működésre bírása: 32 bites tároló, illő illesztőprogramok, GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:33
+#: usr/share/gaming-tweak-tool/gtt_shell.py:34
 msgid "Games"
 msgstr "Játékok"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:33
+#: usr/share/gaming-tweak-tool/gtt_shell.py:34
 msgid "Games for Linux, ready to install and play."
 msgstr "Linuxos játékok, telepítésre és játékra készen."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:37
+#: usr/share/gaming-tweak-tool/gtt_shell.py:38
 msgid "Install or remove the launchers and tools gamers use."
 msgstr ""
 "Telepítsd vagy távolítsd el a játékosok által használt indítókat és "
 "eszközöket."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:37
+#: usr/share/gaming-tweak-tool/gtt_shell.py:38
 msgid "Launchers & tools"
 msgstr "Indítók és eszközök"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:42
+#: usr/share/gaming-tweak-tool/gtt_shell.py:43
 msgid "Build the Launch options line for one of your Steam games."
 msgstr "Állítsd össze az Indítási beállítások sort egy Steam-játékodhoz."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:42
+#: usr/share/gaming-tweak-tool/gtt_shell.py:43
 msgid "Launch options"
 msgstr "Indítási beállítások"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:44
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "MangoHud"
 msgstr "MangoHud"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:44
+#: usr/share/gaming-tweak-tool/gtt_shell.py:45
 msgid "Pick how much MangoHud shows over your games."
 msgstr "Válaszd ki, mennyit mutasson a MangoHud a játékaid fölött."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:46
+#: usr/share/gaming-tweak-tool/gtt_shell.py:47
 msgid "Controllers"
 msgstr "Kontrollerek"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:46
+#: usr/share/gaming-tweak-tool/gtt_shell.py:47
 msgid ""
 "See which controllers this system finds and test their buttons and sticks."
 msgstr ""
 "Nézd meg, milyen kontrollereket talál a rendszer, és teszteld a gombjaikat "
 "és karjaikat."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:49
+#: usr/share/gaming-tweak-tool/gtt_shell.py:50
 msgid "Keyboard"
 msgstr "Billentyűzet"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:49
+#: usr/share/gaming-tweak-tool/gtt_shell.py:50
 msgid "Switch to QWERTY for your games, and back to your own keys after them."
 msgstr ""
 "Válts QWERTY-re a játékaidhoz, utána pedig vissza a saját billentyűidre."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:52
+#: usr/share/gaming-tweak-tool/gtt_shell.py:53
 msgid "Monitor"
 msgstr "Monitor"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:52
+#: usr/share/gaming-tweak-tool/gtt_shell.py:53
 msgid "Processor, graphics card, memory and temperatures, live while you play."
 msgstr "Processzor, videokártya, memória és hőmérsékletek élőben játék közben."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:55
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "Record"
 msgstr "Felvétel"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:55
+#: usr/share/gaming-tweak-tool/gtt_shell.py:56
 msgid "Save the great moments of your games as a clip, or record a whole game."
 msgstr ""
 "Mentsd el klipként a játékaid nagyszerű pillanatait, vagy vegyél fel egy "
 "egész játékot."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:58
+#: usr/share/gaming-tweak-tool/gtt_shell.py:59
 msgid "Game mode"
 msgstr "Játékmód"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:58
+#: usr/share/gaming-tweak-tool/gtt_shell.py:59
 msgid ""
 "Set the whole computer for playing, by hand or with every game, and undo it "
 "all."
@@ -1523,44 +1543,55 @@ msgstr ""
 "Állítsd be az egész számítógépet játékhoz, kézzel vagy minden játékkal, és "
 "vonj vissza mindent."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:61
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "Copy the saves of your games to a safe place, and put them back."
 msgstr ""
 "Másold a játékaid mentéseit biztonságos helyre, és állítsd vissza őket."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:61
+#: usr/share/gaming-tweak-tool/gtt_shell.py:62
 msgid "Save games"
 msgstr "Játékmentések"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:64
+#: usr/share/gaming-tweak-tool/gtt_shell.py:65
+msgid ""
+"Stuck in a game, or it does not run well? Open the right page on the web."
+msgstr ""
+"Elakadtál egy játékban, vagy nem fut rendesen? Nyisd meg a megfelelő "
+"weboldalt."
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:65
+msgid "Walkthroughs"
+msgstr "Végigjátszások"
+
+#: usr/share/gaming-tweak-tool/gtt_shell.py:68
 msgid "Optional tweaks for smoother games. Switch them on and off as you like."
 msgstr ""
 "Választható finomhangolások a simább játékhoz. Kapcsold be és ki őket kedved "
 "szerint."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:64
+#: usr/share/gaming-tweak-tool/gtt_shell.py:68
 msgid "Tweaks"
 msgstr "Finomhangolások"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:67
+#: usr/share/gaming-tweak-tool/gtt_shell.py:71
 msgid "Benchmarks"
 msgstr "Teljesítménytesztek"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:67
+#: usr/share/gaming-tweak-tool/gtt_shell.py:71
 msgid "Run a benchmark game from your Steam library and keep your scores."
 msgstr ""
 "Indíts egy tesztjátékot a Steam-könyvtáradból, és tartsd meg az "
 "eredményeidet."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:69
+#: usr/share/gaming-tweak-tool/gtt_shell.py:73
 msgid "Status"
 msgstr "Állapot"
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:69
+#: usr/share/gaming-tweak-tool/gtt_shell.py:73
 msgid "What is installed, and where this app keeps its settings."
 msgstr "Mi van telepítve, és hol tárolja az alkalmazás a beállításait."
 
-#: usr/share/gaming-tweak-tool/gtt_shell.py:109
+#: usr/share/gaming-tweak-tool/gtt_shell.py:114
 msgid "Search"
 msgstr "Keresés"
 

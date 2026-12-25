@@ -203,6 +203,11 @@ def feature_points():
             _("Your current save is copied before every restore, so you can go back to it."),
             _("Let it back up by itself every time you close a game."),
         ],
+        "help": [
+            _("Links for every game you installed: a walkthrough, videos, player guides and fixes."),
+            _("Look up any other game by its name."),
+            _("See how well a Steam game runs on Linux before you download it."),
+        ],
         "tweaks": [
             _("Turn off the split-lock slowdown that hurts some games, with Revert."),
             _("A bigger shader cache for fewer stutters."),

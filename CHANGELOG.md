@@ -2,6 +2,13 @@
 
 ## 2026.12.25
 
+### Walkthroughs in the menu
+
+- **What Changed:** the menu has the new Premium page **Walkthroughs**, greyed out like the other Premium pages: links per game to a walkthrough,
+  videos, player guides and fixes. Its picture is new, and so are those of Keyboard and Monitor.
+- **Technical Details:** `gtt_shell.py` and `gtt_premium.py`; the pictures come from Premium's `tests/premium-shots.sh`.
+- **Files Modified:** `gtt_shell.py`, `gtt_premium.py`, `previews/premium/*`, `po/`, `usr/share/locale/`, `CHANGELOG.md`
+
 ### Loads faster
 
 - **What Changed:** the Games page fills almost at once when it opens, instead of after half a second on a busy computer.
