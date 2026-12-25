@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.25
+
+### All screens on the wiki
+
+- **What Changed:** the wiki has a page with every screen of the app, free and Premium. It shows the pictures of this repository, so new pictures
+  appear there after a push. The pictures of **Launchers & tools** (Open button) and **Status** are new.
+- **Technical Details:** `tests/free-shots.sh` takes the Steam page and the Games page once per category on a virtual screen, with staged data, into
+  `pictures/`; the package holds only `usr/`, so it does not grow. `tests/screens_page.py` prints the wiki page from the app's own menu: a new page
+  or an extra picture cannot be forgotten. Keep the file names, the wiki links to them.
+- **Files Modified:** `pictures/*`, `tests/{free-shots.sh,free_shots.py,screens_page.py}`,
+  `usr/share/gaming-tweak-tool/previews/premium/{status,tools-1,tools-2}.png`, `CHANGELOG.md`
+
 ## 2026.12.24
 
 ### README: up to date with the app
