@@ -13,6 +13,7 @@ import gtt_games_page
 import gtt_gui
 import gtt_header
 import gtt_premium
+import gtt_repos
 from gtt_i18n import _
 
 SIDEBAR_WIDTH = 190
@@ -95,6 +96,7 @@ def page_frame(title, subtitle, content):
 
 def build(window):
     """Put the top row, the search field, the sidebar and the page stack into the main window."""
+    gtt_repos.warm()
     root = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
     root.append(gtt_header.build_header(window))
     body = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, vexpand=True)

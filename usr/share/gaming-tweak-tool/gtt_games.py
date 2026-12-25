@@ -1,6 +1,5 @@
 """Games page catalog: games from Arch's repos, chaotic-aur and Steam, by category."""
 
-import os
 import re
 import shutil
 import subprocess
@@ -10,6 +9,7 @@ import time
 from dataclasses import dataclass, replace
 from pathlib import Path
 
+import gtt_repos
 import gtt_shareware
 from gtt_i18n import N_, _
 from gtt_steam import Plan, Step, _helper
@@ -589,10 +589,8 @@ def chaotic_enabled(conf_text):
 
 
 def repo_packages(names):
-    """The names among `names` that an enabled repo has (one `pacman -Si` call, English field names)."""
-    env = {**os.environ, "LC_ALL": "C"}
-    out = subprocess.run(["pacman", "-Si", *names], capture_output=True, text=True, check=False, env=env)
-    return set(re.findall(r"^Name\s*:\s*(\S+)", out.stdout, re.M))
+    """The names among `names` that an enabled repo has."""
+    return gtt_repos.names().intersection(names)
 
 
 def steam_games(roots=STEAM_ROOTS):

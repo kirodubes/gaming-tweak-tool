@@ -2,6 +2,13 @@
 
 ## 2026.12.25
 
+### Loads faster
+
+- **What Changed:** the Games page fills almost at once when it opens, instead of after half a second on a busy computer.
+- **Technical Details:** the pages with cards ask pacman once, in the background while the window opens (`gtt_repos.py`, byte-identical in both apps:
+  `pacman -Slq`, kept until the package lists or pacman.conf change).
+- **Files Modified:** `gtt_repos.py` (new), `gtt_games.py`, `gtt_shell.py`, `CHANGELOG.md`
+
 ### All screens on the wiki
 
 - **What Changed:** the wiki has a page with every screen of the app, free and Premium. It shows the pictures of this repository, so new pictures
