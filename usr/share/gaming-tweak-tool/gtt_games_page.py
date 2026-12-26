@@ -20,6 +20,7 @@ from gtt_cards import RunPanel, ask_chaotic, badge, card_grid, card_icon, muted,
 from gtt_config import load_prefs, update_prefs
 from gtt_i18n import _
 from gtt_info import info_button
+from gtt_spinner import to_window
 
 # the saved answer: True, False, or missing as long as the user was never asked
 GAMEMODE_PREF = "games_gamemode"
@@ -149,7 +150,7 @@ class GamesPage(Gtk.Box):
         self._waiting = game
 
         def plan():
-            GLib.idle_add(self._start, gtt_gamemode.install_plan(gtt_status.check()), game.key if game else None)
+            to_window(self._start, gtt_gamemode.install_plan(gtt_status.check()), game.key if game else None)
 
         threading.Thread(target=plan, daemon=True).start()
 
@@ -182,7 +183,7 @@ class GamesPage(Gtk.Box):
     def _look_at_steam(self):
         # only when something changed: new cards put the page back at its top
         if gtt_games.steam_state() != self._steam_seen:
-            GLib.idle_add(self.refresh)
+            to_window(self.refresh)
 
     def refresh(self):
         """Ask pacman off the GTK thread, then redraw the cards."""
@@ -197,7 +198,7 @@ class GamesPage(Gtk.Box):
             chaotic = False
         self._steam_seen = gtt_games.steam_state()
         states = [gtt_games.game_state(g, installed, in_repo, chaotic, self._steam_seen[1]) for g in gtt_games.GAMES]
-        GLib.idle_add(self._collected, states, "gamemode" in installed)
+        to_window(self._collected, states, "gamemode" in installed)
 
     def _collected(self, states, gamemode):
         self._gamemode = gamemode

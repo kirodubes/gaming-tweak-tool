@@ -8,9 +8,16 @@ import math
 import gi
 
 gi.require_version("Gtk", "4.0")
-from gi.repository import Gtk
+from gi.repository import GLib, Gtk
 
 TURN = 1_000_000
+
+
+def to_window(function, *args):
+    """Call function in the GTK thread, soon; for results that come from a worker thread."""
+    # Not idle_add's own priority: drawing goes before it, so with a spinner turning on a busy computer the Steam
+    # page showed 3 of 100 lines in 12 seconds (picard, 2026-12-26)
+    GLib.idle_add(function, *args, priority=GLib.PRIORITY_DEFAULT)
 
 
 class Spinner(Gtk.DrawingArea):

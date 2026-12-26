@@ -17,7 +17,7 @@ import gtt_status
 import gtt_steam
 from gtt_i18n import N_, _
 from gtt_info import info_button
-from gtt_spinner import Spinner
+from gtt_spinner import Spinner, to_window
 
 
 _PACMAN_ACTION = re.compile(r"^\((\d+)/(\d+)\) (installing|upgrading|reinstalling|removing|downgrading) (\S+)")
@@ -221,7 +221,7 @@ class SteamPage(Gtk.Box):
     def refresh(self):
         """Run the checks off the GTK thread, then redraw."""
         self._summary.set_text(_("Checking…"))
-        threading.Thread(target=lambda: GLib.idle_add(self._show, gtt_status.check()), daemon=True).start()
+        threading.Thread(target=lambda: to_window(self._show, gtt_status.check()), daemon=True).start()
 
     def _show(self, status):
         while child := self._list.get_first_child():
@@ -336,17 +336,17 @@ class SteamPage(Gtk.Box):
     def _run_steps(self, steps):
         failed = False
         for n, step in enumerate(steps, 1):
-            GLib.idle_add(self._set_activity, self._step_text(n, len(steps), step.text))
-            GLib.idle_add(self._append_output, f"\n==> {step.text}\n")
+            to_window(self._set_activity, self._step_text(n, len(steps), step.text))
+            to_window(self._append_output, f"\n==> {step.text}\n")
             proc = subprocess.Popen(step.argv, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             for line in proc.stdout:
-                GLib.idle_add(self._append_output, line)
+                to_window(self._append_output, line)
                 text = activity_for(line)
                 if text:
-                    GLib.idle_add(self._set_activity, self._step_text(n, len(steps), text))
+                    to_window(self._set_activity, self._step_text(n, len(steps), text))
             if proc.wait() != 0:
-                GLib.idle_add(self._append_output, "\n" + _("Stopped: this step failed or was cancelled.") + "\n")
+                to_window(self._append_output, "\n" + _("Stopped: this step failed or was cancelled.") + "\n")
                 failed = True
                 break
-        GLib.idle_add(self._set_activity, _("Stopped: see the details below.") if failed else _("Done."), False)
-        GLib.idle_add(self.refresh)
+        to_window(self._set_activity, _("Stopped: see the details below.") if failed else _("Done."), False)
+        to_window(self.refresh)

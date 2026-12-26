@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.26
+
+### Pages keep up on a busy computer
+
+- **What Changed:** while something is installing, the page shows each step at once. On a computer with all its processor threads busy it could look
+  stuck: the Steam page showed 3 of 100 lines in 12 seconds, now all 100, at most 0.1 s late (measured on picard).
+- **Technical Details:** `GLib.idle_add` runs after drawing, and a turning spinner draws all the time. Results from worker threads now go through
+  `gtt_spinner.to_window`, with normal priority. Found while testing virtual-machine-tweak-tool, which copied this code.
+- **Files Modified:** `gtt_spinner.py`, `gtt_cards.py`, `gtt_gui.py`, `gtt_games_page.py`, `gtt_header.py`, `CHANGELOG.md`
+
 ## 2026.12.25
 
 ### Walkthroughs in the menu

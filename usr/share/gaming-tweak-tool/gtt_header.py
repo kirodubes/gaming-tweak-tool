@@ -14,6 +14,7 @@ from gi.repository import Gio, GLib, Gtk
 import gtt_i18n
 import log
 from gtt_i18n import _
+from gtt_spinner import to_window
 
 _FUNDING = [
     ("GitHub Sponsors", "https://github.com/sponsors/erikdubois", _("best value — almost all goes to the project")),
@@ -151,7 +152,7 @@ def _follow_steam(label):
     def look():
         nonlocal waiting
         waiting = 0
-        threading.Thread(target=lambda: GLib.idle_add(label.set_label, _steam_version()), daemon=True).start()
+        threading.Thread(target=lambda: to_window(label.set_label, _steam_version()), daemon=True).start()
         return False
 
     def changed(_monitor, file, _other, _event):

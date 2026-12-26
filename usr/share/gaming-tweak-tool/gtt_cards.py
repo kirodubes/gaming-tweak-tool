@@ -15,7 +15,7 @@ from gi.repository import GLib, Gtk, Pango
 import gtt_gui
 from gtt_i18n import _
 from gtt_info import info_button
-from gtt_spinner import Spinner
+from gtt_spinner import Spinner, to_window
 
 
 def muted(text):
@@ -123,19 +123,19 @@ class RunPanel(Gtk.Box):
     def _run_steps(self, steps):
         failed = False
         for n, step in enumerate(steps, 1):
-            GLib.idle_add(self._set_activity, self._head(n, steps))
-            GLib.idle_add(self._append, f"\n==> {step.text}\n")
+            to_window(self._set_activity, self._head(n, steps))
+            to_window(self._append, f"\n==> {step.text}\n")
             proc = subprocess.Popen(step.argv, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             for line in proc.stdout:
-                GLib.idle_add(self._append, line)
+                to_window(self._append, line)
                 text = gtt_gui.activity_for(line)
                 if text:
-                    GLib.idle_add(self._set_activity, self._head(n, steps, text))
+                    to_window(self._set_activity, self._head(n, steps, text))
             if proc.wait() != 0:
-                GLib.idle_add(self._append, "\n" + _("Stopped: this step failed or was cancelled.") + "\n")
+                to_window(self._append, "\n" + _("Stopped: this step failed or was cancelled.") + "\n")
                 failed = True
                 break
-        GLib.idle_add(self._finish, failed)
+        to_window(self._finish, failed)
 
 
 ICONS = Path(__file__).resolve().parent / "icons"
