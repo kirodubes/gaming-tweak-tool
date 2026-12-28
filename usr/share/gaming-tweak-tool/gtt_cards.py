@@ -95,6 +95,8 @@ class RunPanel(Gtk.Box):
         self._set_activity(_("Stopped: see the details below.") if failed else _("Done."), False)
         if not failed:
             self._key = self._card_line = None
+            # the fresh page says it all; after a failure the log stays, it tells why (Erik, 2026-12-25)
+            self.set_visible(False)
         self._on_done()
         return False
 

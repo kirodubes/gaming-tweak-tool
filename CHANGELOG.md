@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.28
+
+### The Games page shows the new state after an install
+
+- **What Changed:** the installation log closes by itself when all went well. After a failure it stays, it tells why.
+- **Technical Details:** `RunPanel._finish` hides itself on success; same file as in the Premium app, where `tests/page_refresh.py` checks it.
+- **Files Modified:** `gtt_cards.py`, `CHANGELOG.md`
+
 ## 2026.12.26
 
 ### Pages keep up on a busy computer
