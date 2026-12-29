@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 11:23+0100\n"
+"POT-Creation-Date: 2026-12-29 09:26+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -24,7 +24,7 @@ msgstr "詳細"
 
 #: usr/share/gaming-tweak-tool/gtt_cards.py:50
 #: usr/share/gaming-tweak-tool/gtt_cards.py:63
-#: usr/share/gaming-tweak-tool/gtt_cards.py:115
+#: usr/share/gaming-tweak-tool/gtt_cards.py:117
 #: usr/share/gaming-tweak-tool/gtt_gui.py:207
 #: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Hide"
@@ -45,27 +45,27 @@ msgstr "完了。"
 msgid "Stopped: see the details below."
 msgstr "停止：下の詳細を確認してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:113
+#: usr/share/gaming-tweak-tool/gtt_cards.py:115
 #: usr/share/gaming-tweak-tool/gtt_gui.py:324
 msgid "This runs, in order:"
 msgstr "次の順に実行します："
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:121
+#: usr/share/gaming-tweak-tool/gtt_cards.py:123
 #: usr/share/gaming-tweak-tool/gtt_gui.py:334
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "ステップ {n}/{total}：{text}"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:135
+#: usr/share/gaming-tweak-tool/gtt_cards.py:137
 #: usr/share/gaming-tweak-tool/gtt_gui.py:348
 msgid "Stopped: this step failed or was cancelled."
 msgstr "停止：このステップは失敗したか、キャンセルされました。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:172
+#: usr/share/gaming-tweak-tool/gtt_cards.py:174
 msgid "Turn on the chaotic-aur repository?"
 msgstr "chaotic-aur リポジトリを有効にしますか?"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:173
+#: usr/share/gaming-tweak-tool/gtt_cards.py:175
 msgid ""
 "chaotic-aur is a community repository with ready-built packages from the "
 "AUR, used by many Arch users. Kiro and Arch Linux do not check its packages. "
@@ -77,11 +77,11 @@ msgstr ""
 "確認していません。/etc/pacman.conf に追加されます。archlinux-tweak-tool で再"
 "び無効にできます。"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:176
+#: usr/share/gaming-tweak-tool/gtt_cards.py:178
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:176
+#: usr/share/gaming-tweak-tool/gtt_cards.py:178
 msgid "Turn on"
 msgstr "有効にする"
 
@@ -225,7 +225,7 @@ msgstr ""
 "を変更し、互いに干渉します"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:651
+#: usr/share/gaming-tweak-tool/gtt_games.py:675
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -244,7 +244,7 @@ msgid "Turn off the GameMode service"
 msgstr "GameMode サービスをオフにする"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:659
+#: usr/share/gaming-tweak-tool/gtt_games.py:683
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -482,27 +482,45 @@ msgid "Dig, build and explore a world of blocks."
 msgstr "ブロックの世界を掘り、作り、探検します。"
 
 #: usr/share/gaming-tweak-tool/gtt_games.py:374
+msgid "Play Nintendo 3DS games from your own copies."
+msgstr "自分でコピーした Nintendo 3DS のゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:378
+msgid "Make copies of your own Nintendo 3DS games from your own console."
+msgstr "お持ちの本体から Nintendo 3DS ゲームのコピーを作成してください。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:386
+msgid "Play Wii U games from your own copies."
+msgstr "自分でコピーした Wii U のゲームを遊びます。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:390
+msgid ""
+"Make copies of your own Wii U games, with the keys from your own console."
+msgstr ""
+"お持ちの Wii U ゲームのコピーを、ご自身の本体のキーと一緒に作成してください。"
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:398
 msgid "Play Nintendo DS games from your own ROMs."
 msgstr "自分の ROM からニンテンドー DS のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:376
+#: usr/share/gaming-tweak-tool/gtt_games.py:400
 msgid "Make copies of your own Nintendo DS cartridges."
 msgstr "お持ちのニンテンドー DS カートリッジのコピーを作成してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:384
+#: usr/share/gaming-tweak-tool/gtt_games.py:408
 msgid "Play GameCube and Wii games from your own discs."
 msgstr "自分のディスクからゲームキューブと Wii のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:386
+#: usr/share/gaming-tweak-tool/gtt_games.py:410
 msgid "Make copies of your own GameCube and Wii discs."
 msgstr "お持ちのゲームキューブと Wii のディスクのコピーを作成してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:394
+#: usr/share/gaming-tweak-tool/gtt_games.py:418
 msgid "Run classic DOS games and programs."
 msgstr "クラシックな DOS のゲームやプログラムを動かします。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:396
-#: usr/share/gaming-tweak-tool/gtt_games.py:407
+#: usr/share/gaming-tweak-tool/gtt_games.py:420
+#: usr/share/gaming-tweak-tool/gtt_games.py:431
 msgid ""
 "Use DOS games you own, for example from GOG; many old games are free as "
 "shareware."
@@ -510,15 +528,15 @@ msgstr ""
 "お持ちの DOS ゲームを使ってください (GOG など)。古いゲームの多くはシェアウェ"
 "アとして無料です。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:403
+#: usr/share/gaming-tweak-tool/gtt_games.py:427
 msgid "Run classic DOS games with a modern DOSBox."
 msgstr "モダンな DOSBox でクラシックな DOS ゲームを動かします。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:414
+#: usr/share/gaming-tweak-tool/gtt_games.py:438
 msgid "Play PlayStation 1 games from your own discs."
 msgstr "自分のディスクから PlayStation 1 のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:418
+#: usr/share/gaming-tweak-tool/gtt_games.py:442
 msgid ""
 "Make copies of your own PlayStation discs, with the BIOS from your own "
 "console."
@@ -526,27 +544,27 @@ msgstr ""
 "お持ちの PlayStation のディスクのコピーを作成してください。ご自身の本体の "
 "BIOS も必要です。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:426
+#: usr/share/gaming-tweak-tool/gtt_games.py:450
 msgid "Play Sega Dreamcast games from your own discs."
 msgstr "自分のディスクからドリームキャストのゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:429
+#: usr/share/gaming-tweak-tool/gtt_games.py:453
 msgid "Make copies of your own Dreamcast discs."
 msgstr "お持ちのドリームキャストのディスクのコピーを作成してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:437
+#: usr/share/gaming-tweak-tool/gtt_games.py:461
 msgid "Play Nintendo 64 games from your own ROMs."
 msgstr "自分の ROM からニンテンドウ 64 のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:439
+#: usr/share/gaming-tweak-tool/gtt_games.py:463
 msgid "Make copies of your own Nintendo 64 cartridges."
 msgstr "お持ちのニンテンドウ 64 カートリッジのコピーを作成してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:447
+#: usr/share/gaming-tweak-tool/gtt_games.py:471
 msgid "Play PlayStation 2 games from your own discs."
 msgstr "自分のディスクから PlayStation 2 のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:451
+#: usr/share/gaming-tweak-tool/gtt_games.py:475
 msgid ""
 "Make copies of your own PlayStation 2 discs, with the BIOS from your own "
 "console."
@@ -554,11 +572,11 @@ msgstr ""
 "お持ちの PlayStation 2 のディスクのコピーを作成してください。ご自身の本体の "
 "BIOS も必要です。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:459
+#: usr/share/gaming-tweak-tool/gtt_games.py:483
 msgid "Play PlayStation 3 games from your own discs."
 msgstr "自分のディスクから PlayStation 3 のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:464
+#: usr/share/gaming-tweak-tool/gtt_games.py:488
 msgid ""
 "Make copies of your own PlayStation 3 discs. Sony offers the PlayStation 3 "
 "system software on its website."
@@ -566,11 +584,11 @@ msgstr ""
 "お持ちの PlayStation 3 のディスクのコピーを作成してください。Sony のウェブサ"
 "イトから PlayStation 3 のシステムソフトウェアを入手できます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:473
+#: usr/share/gaming-tweak-tool/gtt_games.py:497
 msgid "Play Nintendo Switch games from your own files."
 msgstr "自分のファイルから Nintendo Switch のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:476
+#: usr/share/gaming-tweak-tool/gtt_games.py:500
 msgid ""
 "Make copies of your own Switch games, with the keys and firmware from your "
 "own console."
@@ -578,12 +596,12 @@ msgstr ""
 "お持ちの Switch ゲームのコピーを、ご自身の本体のキーとファームウェアと一緒に"
 "作成してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:484
+#: usr/share/gaming-tweak-tool/gtt_games.py:508
 msgid "Play classic point-and-click adventures with your game files."
 msgstr ""
 "自分のゲームファイルでクラシックなポイント&クリックアドベンチャーを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:487
+#: usr/share/gaming-tweak-tool/gtt_games.py:511
 msgid ""
 "Use adventure games you own, or the free ones, like Beneath a Steel Sky, "
 "from scummvm.org/games."
@@ -591,19 +609,19 @@ msgstr ""
 "お持ちのアドベンチャーゲーム、または scummvm.org/games の Beneath a Steel "
 "Sky などの無料ゲームを使ってください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:496
+#: usr/share/gaming-tweak-tool/gtt_games.py:520
 msgid "Play PlayStation 4 games from your own copies."
 msgstr "自分でコピーした PlayStation 4 のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:500
+#: usr/share/gaming-tweak-tool/gtt_games.py:524
 msgid "Make copies of your own PlayStation 4 games from your own console."
 msgstr "お持ちの本体から PlayStation 4 ゲームのコピーを作成してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:508
+#: usr/share/gaming-tweak-tool/gtt_games.py:532
 msgid "Play games of the first Xbox from your own discs."
 msgstr "自分のディスクから初代 Xbox のゲームを遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:512
+#: usr/share/gaming-tweak-tool/gtt_games.py:536
 msgid ""
 "Make copies of your own Xbox discs, with the system files from your own "
 "console."
@@ -611,11 +629,11 @@ msgstr ""
 "お持ちの Xbox のディスクのコピーを作成してください。ご自身の本体のシステム"
 "ファイルも必要です。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:521
+#: usr/share/gaming-tweak-tool/gtt_games.py:545
 msgid "Play Doom and its mods with a modern engine."
 msgstr "モダンなエンジンで Doom とその MOD を遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:524
+#: usr/share/gaming-tweak-tool/gtt_games.py:548
 msgid ""
 "Use Doom from Steam or GOG, or the free Freedoom game files from "
 "freedoom.github.io."
@@ -623,11 +641,11 @@ msgstr ""
 "Steam か GOG の Doom、または freedoom.github.io の無料の Freedoom ファイルを"
 "使ってください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:532
+#: usr/share/gaming-tweak-tool/gtt_games.py:556
 msgid "Play The Elder Scrolls III: Morrowind on an open engine."
 msgstr "オープンなエンジンで The Elder Scrolls III: Morrowind を遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:535
+#: usr/share/gaming-tweak-tool/gtt_games.py:559
 msgid ""
 "Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds "
 "the game folder."
@@ -635,11 +653,11 @@ msgstr ""
 "GOG か Steam で Morrowind を購入してインストールしてください。OpenMW のラン"
 "チャーがゲームフォルダーを見つけます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:543
+#: usr/share/gaming-tweak-tool/gtt_games.py:567
 msgid "Play Duke Nukem 3D, Blood and Shadow Warrior with a modern engine."
 msgstr "モダンなエンジンで Duke Nukem 3D、Blood、Shadow Warrior を遊びます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:548
+#: usr/share/gaming-tweak-tool/gtt_games.py:572
 msgid ""
 "Raze comes with the free first episodes of Duke Nukem 3D and Shadow Warrior. "
 "The full Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and "
@@ -652,7 +670,7 @@ msgstr ""
 "ダーにコピーしてください。その後、アプリメニューから Raze を起動してくださ"
 "い。"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:673
+#: usr/share/gaming-tweak-tool/gtt_games.py:697
 msgid ""
 "Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) "
 "from the Internet Archive"
@@ -660,19 +678,19 @@ msgstr ""
 "Duke Nukem 3D と Shadow Warrior の無料の第1エピソードを Internet Archive から"
 "ダウンロード（19 MB）"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:680
+#: usr/share/gaming-tweak-tool/gtt_games.py:704
 msgid "Turn on the chaotic-aur repository"
 msgstr "chaotic-aur リポジトリを有効にする"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:65
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:66
 msgid "All games"
 msgstr "すべてのゲーム"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:65
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:66
 msgid "Installed games"
 msgstr "インストール済みのゲーム"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:82
 msgid ""
 "These are games we picked from Arch's repositories, chaotic-aur and Steam. "
 "Many more are a search away."
@@ -680,15 +698,15 @@ msgstr ""
 "これらは Arch のリポジトリ、chaotic-aur、Steam から選んだゲームです。ほかにも"
 "検索ひとつでたくさん見つかります。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:86
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:87
 msgid "More games in pamac"
 msgstr "pamac でさらにゲームを探す"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:93
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:94
 msgid "Start the games on this page with GameMode"
 msgstr "このページのゲームを GameMode で起動する"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:123
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:124
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -697,7 +715,7 @@ msgstr ""
 "GameMode は、プレイ中にコンピューターを全速力にし、終了するとすべて元に戻す小"
 "さな無料プログラムです。あとからこのページのスイッチで変更できます。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:127
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:128
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -705,104 +723,104 @@ msgstr ""
 "GameMode はまだインストールされていません。「はい」を選ぶと、先にシステムを更"
 "新して GameMode をインストールします。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:129
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
 msgid "Start games with GameMode?"
 msgstr "ゲームを GameMode で起動しますか？"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:131
 msgid "No"
 msgstr "いいえ"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:131
 msgid "Yes"
 msgstr "はい"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:229
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:230
 msgid "You have not installed any of the games on this page yet."
 msgstr "このページのゲームはまだ 1 つもインストールされていません。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:253
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:254
 #: usr/share/gaming-tweak-tool/gtt_premium.py:41
 msgid "Premium"
 msgstr "Premium"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:254
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:255
 #: usr/share/gaming-tweak-tool/gtt_premium.py:144
 msgid "Get Premium on Ko-fi"
 msgstr "Ko-fiでPremiumを入手"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:267
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:268
 #, python-brace-format
 msgid "Play {title}"
 msgstr "{title} をプレイ"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:271
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:307
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:308
 msgid "Play"
 msgstr "プレイ"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:308
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:273
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:309
 msgid "Remove"
 msgstr "削除"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:276
 msgid "Get the free games"
 msgstr "無料ゲームを入手"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:279
 msgid "Install"
 msgstr "インストール"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:280
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:281
 msgid "In the chaotic-aur repository"
 msgstr "chaotic-aur リポジトリにあります"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:281
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:282
 msgid "Turn on chaotic-aur"
 msgstr "chaotic-aur を有効にする"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:285
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:286
 msgid "In the AUR"
 msgstr "AUR にあります"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:287
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:288
 msgid "Open in pamac"
 msgstr "pamac で開く"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:289
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:290
 msgid "Install pamac or another AUR helper to build it."
 msgstr "ビルドするには pamac か別の AUR ヘルパーをインストールしてください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:301
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:302
 msgid "On Steam, free"
 msgstr "Steam では無料"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:303
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:304
 msgid "Set up Steam first, on the Steam page of this app."
 msgstr "まず、このアプリの Steam ページで Steam を設定してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:310
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:311
 msgid "Install with Steam"
 msgstr "Steam でインストール"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:332
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:333
 msgid "Steam is opening…"
 msgstr "Steam を起動しています…"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:345
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:346
 msgid "Comes with two free games"
 msgstr "無料ゲーム2本付き"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:347
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:348
 msgid "Needs files from the original game"
 msgstr "元のゲームのファイルが必要です"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:352
 msgid "How to add more?"
 msgstr "ゲームの追加方法"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:352
 msgid "Where to get them?"
 msgstr "どこで入手できますか?"
 
@@ -895,7 +913,7 @@ msgstr "32 ビットドライバー"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:106
 #: usr/share/gaming-tweak-tool/gtt_gui.py:129
-#: usr/share/gaming-tweak-tool/gtt_header.py:70
+#: usr/share/gaming-tweak-tool/gtt_header.py:71
 msgid "Language"
 msgstr "言語"
 
@@ -1048,49 +1066,49 @@ msgstr ""
 "ジトリにありません。まず chaotic-aur リポジトリ（または cachyos）を追加してか"
 "ら、再確認してください。"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:19
+#: usr/share/gaming-tweak-tool/gtt_header.py:20
 msgid "best value — almost all goes to the project"
 msgstr "おすすめ：ほぼ全額がプロジェクトに届きます"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:20
+#: usr/share/gaming-tweak-tool/gtt_header.py:21
 msgid "buy a coffee — one-off tip"
 msgstr "コーヒーをおごる：1 回きりのチップ"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:21
+#: usr/share/gaming-tweak-tool/gtt_header.py:22
 msgid "membership tiers + perks"
 msgstr "特典付きのメンバーシッププラン"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:22
+#: usr/share/gaming-tweak-tool/gtt_header.py:23
 msgid "YouTube membership"
 msgstr "YouTube メンバーシップ"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:22
+#: usr/share/gaming-tweak-tool/gtt_header.py:23
 msgid "join on YouTube"
 msgstr "YouTube でメンバーになる"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:23
+#: usr/share/gaming-tweak-tool/gtt_header.py:24
 msgid "direct one-off"
 msgstr "直接の 1 回きりの寄付"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:67
+#: usr/share/gaming-tweak-tool/gtt_header.py:68
 #, python-brace-format
 msgid "System ({language})"
 msgstr "システム（{language}）"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:75
+#: usr/share/gaming-tweak-tool/gtt_header.py:76
 msgid "Restart now"
 msgstr "今すぐ再起動"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:82
+#: usr/share/gaming-tweak-tool/gtt_header.py:83
 msgid "Saved. The app shows the new language when it starts again."
 msgstr "保存しました。次回の起動時に新しい言語で表示されます。"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:97
+#: usr/share/gaming-tweak-tool/gtt_header.py:98
 #, python-brace-format
 msgid "Support {product}"
 msgstr "{product} を支援"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:113
+#: usr/share/gaming-tweak-tool/gtt_header.py:114
 #, python-brace-format
 msgid ""
 "Our tools are built by one person, for the community — and kept free. If "
@@ -1101,23 +1119,23 @@ msgstr ""
 "{product} が時間の節約に役立っているなら、少しのご支援が開発の継続につながり"
 "ます。ご利用ありがとうございます。"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:132
+#: usr/share/gaming-tweak-tool/gtt_header.py:133
 msgid "Close"
 msgstr "閉じる"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:143
+#: usr/share/gaming-tweak-tool/gtt_header.py:144
 msgid "Steam not installed"
 msgstr "Steam は未インストールです"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:184
+#: usr/share/gaming-tweak-tool/gtt_header.py:185
 msgid "♥ Support"
 msgstr "♥ 支援する"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:185
+#: usr/share/gaming-tweak-tool/gtt_header.py:186
 msgid "Support Kiro's development"
 msgstr "Kiro の開発を支援"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:188
+#: usr/share/gaming-tweak-tool/gtt_header.py:189
 msgid "Quit"
 msgstr "終了"
 

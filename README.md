@@ -17,7 +17,7 @@ It is built for Kiro, where the 32-bit repository (multilib) is off by default a
 - **Launch Steam:** starts Steam once it is installed.
 - **Remove Steam:** takes away Steam and only what GTT added. Multilib goes off again only when GTT turned it on and no other 32-bit package needs it.
 - **GameMode:** installs GameMode for you and turns its service on. If ananicy-cpp runs (it does on Kiro), GTT turns it off while GameMode is installed, because the two fight over process priorities, and turns it back on when you remove GameMode.
-- **Games:** 57 games, emulators and game engines as cards by category, from 0 A.D. and SuperTuxKart to OpenTTD, each with Install, Play and Remove. Some come from the chaotic-aur repository: GTT asks before it turns that on. More games are one click away in pamac.
+- **Games:** 59 games, emulators and game engines as cards by category, from 0 A.D. and SuperTuxKart to OpenTTD, each with Install, Play and Remove. Some come from the chaotic-aur repository: GTT asks before it turns that on. More games are one click away in pamac.
 - **Plain explanations:** a small i next to every technical name tells you what it is, when you need it and what happens if you skip it.
 - **13 languages** besides English.
 

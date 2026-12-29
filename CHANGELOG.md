@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.29
+
+### Two new emulators: Azahar and Cemu
+
+- **What Changed:** the Games page has two more cards under Retro & emulators: **Azahar** for Nintendo 3DS games and **Cemu** for Wii U games. That makes
+  59 free cards. They waited until chaotic-aur built both packages for the current boost library.
+- **Technical Details:** `azahar-git` and `cemu-git` from chaotic-aur, on the helper allowlist; own icons in the Surfn style (Surfn has none for these two).
+  Installed and started in a virtual machine; no game was tried. The translations follow the PlayStation 4 and Switch cards.
+- **Files Modified:** `gtt_games.py`, `icons/azahar.svg`, `icons/cemu.svg`, `allowlist`, `po/`, `usr/share/locale/`, `README.md`, `CHANGELOG.md`
+
 ## 2026.12.28
 
 ### The Games page shows the new state after an install

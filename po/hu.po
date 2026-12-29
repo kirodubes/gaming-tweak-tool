@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gaming-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 11:23+0100\n"
+"POT-Creation-Date: 2026-12-29 09:26+0100\n"
 "PO-Revision-Date: 2026-12-20 17:03+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -24,7 +24,7 @@ msgstr "Részletek"
 
 #: usr/share/gaming-tweak-tool/gtt_cards.py:50
 #: usr/share/gaming-tweak-tool/gtt_cards.py:63
-#: usr/share/gaming-tweak-tool/gtt_cards.py:115
+#: usr/share/gaming-tweak-tool/gtt_cards.py:117
 #: usr/share/gaming-tweak-tool/gtt_gui.py:207
 #: usr/share/gaming-tweak-tool/gtt_gui.py:310
 msgid "Hide"
@@ -45,27 +45,27 @@ msgstr "Kész."
 msgid "Stopped: see the details below."
 msgstr "Leállítva: lásd a részleteket lent."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:113
+#: usr/share/gaming-tweak-tool/gtt_cards.py:115
 #: usr/share/gaming-tweak-tool/gtt_gui.py:324
 msgid "This runs, in order:"
 msgstr "Ez fut le, sorrendben:"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:121
+#: usr/share/gaming-tweak-tool/gtt_cards.py:123
 #: usr/share/gaming-tweak-tool/gtt_gui.py:334
 #, python-brace-format
 msgid "Step {n} of {total}: {text}"
 msgstr "{n}/{total}. lépés: {text}"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:135
+#: usr/share/gaming-tweak-tool/gtt_cards.py:137
 #: usr/share/gaming-tweak-tool/gtt_gui.py:348
 msgid "Stopped: this step failed or was cancelled."
 msgstr "Leállítva: ez a lépés sikertelen volt, vagy megszakították."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:172
+#: usr/share/gaming-tweak-tool/gtt_cards.py:174
 msgid "Turn on the chaotic-aur repository?"
 msgstr "Bekapcsolod a chaotic-aur tárolót?"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:173
+#: usr/share/gaming-tweak-tool/gtt_cards.py:175
 msgid ""
 "chaotic-aur is a community repository with ready-built packages from the "
 "AUR, used by many Arch users. Kiro and Arch Linux do not check its packages. "
@@ -77,11 +77,11 @@ msgstr ""
 "Bekerül az /etc/pacman.conf fájlba; az archlinux-tweak-toolban újra "
 "kikapcsolhatod."
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:176
+#: usr/share/gaming-tweak-tool/gtt_cards.py:178
 msgid "Cancel"
 msgstr "Mégse"
 
-#: usr/share/gaming-tweak-tool/gtt_cards.py:176
+#: usr/share/gaming-tweak-tool/gtt_cards.py:178
 msgid "Turn on"
 msgstr "Bekapcsolás"
 
@@ -220,7 +220,7 @@ msgstr ""
 "állítja, és zavarják egymást"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:23
-#: usr/share/gaming-tweak-tool/gtt_games.py:651
+#: usr/share/gaming-tweak-tool/gtt_games.py:675
 #: usr/share/gaming-tweak-tool/gtt_steam.py:59
 #, python-brace-format
 msgid "Update the whole system, then install: {pkgs}"
@@ -239,7 +239,7 @@ msgid "Turn off the GameMode service"
 msgstr "A GameMode szolgáltatás kikapcsolása"
 
 #: usr/share/gaming-tweak-tool/gtt_gamemode.py:43
-#: usr/share/gaming-tweak-tool/gtt_games.py:659
+#: usr/share/gaming-tweak-tool/gtt_games.py:683
 #: usr/share/gaming-tweak-tool/gtt_steam.py:72
 #, python-brace-format
 msgid "Remove: {pkgs}"
@@ -478,27 +478,46 @@ msgid "Dig, build and explore a world of blocks."
 msgstr "Áss, építs és fedezz fel egy kockavilágot."
 
 #: usr/share/gaming-tweak-tool/gtt_games.py:374
+msgid "Play Nintendo 3DS games from your own copies."
+msgstr "Játssz Nintendo 3DS-játékokkal a saját másolataidról."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:378
+msgid "Make copies of your own Nintendo 3DS games from your own console."
+msgstr ""
+"Készíts másolatot a saját Nintendo 3DS-játékaidról a saját konzolodról."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:386
+msgid "Play Wii U games from your own copies."
+msgstr "Játssz Wii U-játékokkal a saját másolataidról."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:390
+msgid ""
+"Make copies of your own Wii U games, with the keys from your own console."
+msgstr ""
+"Készíts másolatot a saját Wii U-játékaidról, a saját konzolod kulcsaival."
+
+#: usr/share/gaming-tweak-tool/gtt_games.py:398
 msgid "Play Nintendo DS games from your own ROMs."
 msgstr "Játssz Nintendo DS játékokkal a saját ROM-jaidból."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:376
+#: usr/share/gaming-tweak-tool/gtt_games.py:400
 msgid "Make copies of your own Nintendo DS cartridges."
 msgstr "Készíts másolatot a saját Nintendo DS kazettáidról."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:384
+#: usr/share/gaming-tweak-tool/gtt_games.py:408
 msgid "Play GameCube and Wii games from your own discs."
 msgstr "Játssz GameCube és Wii játékokkal a saját lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:386
+#: usr/share/gaming-tweak-tool/gtt_games.py:410
 msgid "Make copies of your own GameCube and Wii discs."
 msgstr "Készíts másolatot a saját GameCube és Wii lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:394
+#: usr/share/gaming-tweak-tool/gtt_games.py:418
 msgid "Run classic DOS games and programs."
 msgstr "Futtass klasszikus DOS-os játékokat és programokat."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:396
-#: usr/share/gaming-tweak-tool/gtt_games.py:407
+#: usr/share/gaming-tweak-tool/gtt_games.py:420
+#: usr/share/gaming-tweak-tool/gtt_games.py:431
 msgid ""
 "Use DOS games you own, for example from GOG; many old games are free as "
 "shareware."
@@ -506,15 +525,15 @@ msgstr ""
 "Használj saját DOS-os játékokat, például a GOG-ról; sok régi játék ingyenes "
 "sharewareként."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:403
+#: usr/share/gaming-tweak-tool/gtt_games.py:427
 msgid "Run classic DOS games with a modern DOSBox."
 msgstr "Futtass klasszikus DOS-os játékokat egy modern DOSBoxszal."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:414
+#: usr/share/gaming-tweak-tool/gtt_games.py:438
 msgid "Play PlayStation 1 games from your own discs."
 msgstr "Játssz PlayStation 1-játékokkal a saját lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:418
+#: usr/share/gaming-tweak-tool/gtt_games.py:442
 msgid ""
 "Make copies of your own PlayStation discs, with the BIOS from your own "
 "console."
@@ -522,27 +541,27 @@ msgstr ""
 "Készíts másolatot a saját PlayStation-lemezeidről, és használd a saját "
 "konzolod BIOS-át."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:426
+#: usr/share/gaming-tweak-tool/gtt_games.py:450
 msgid "Play Sega Dreamcast games from your own discs."
 msgstr "Játssz Sega Dreamcast játékokkal a saját lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:429
+#: usr/share/gaming-tweak-tool/gtt_games.py:453
 msgid "Make copies of your own Dreamcast discs."
 msgstr "Készíts másolatot a saját Dreamcast lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:437
+#: usr/share/gaming-tweak-tool/gtt_games.py:461
 msgid "Play Nintendo 64 games from your own ROMs."
 msgstr "Játssz Nintendo 64 játékokkal a saját ROM-jaidból."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:439
+#: usr/share/gaming-tweak-tool/gtt_games.py:463
 msgid "Make copies of your own Nintendo 64 cartridges."
 msgstr "Készíts másolatot a saját Nintendo 64 kazettáidról."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:447
+#: usr/share/gaming-tweak-tool/gtt_games.py:471
 msgid "Play PlayStation 2 games from your own discs."
 msgstr "Játssz PlayStation 2-játékokkal a saját lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:451
+#: usr/share/gaming-tweak-tool/gtt_games.py:475
 msgid ""
 "Make copies of your own PlayStation 2 discs, with the BIOS from your own "
 "console."
@@ -550,11 +569,11 @@ msgstr ""
 "Készíts másolatot a saját PlayStation 2-lemezeidről, és használd a saját "
 "konzolod BIOS-át."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:459
+#: usr/share/gaming-tweak-tool/gtt_games.py:483
 msgid "Play PlayStation 3 games from your own discs."
 msgstr "Játssz PlayStation 3-játékokkal a saját lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:464
+#: usr/share/gaming-tweak-tool/gtt_games.py:488
 msgid ""
 "Make copies of your own PlayStation 3 discs. Sony offers the PlayStation 3 "
 "system software on its website."
@@ -562,11 +581,11 @@ msgstr ""
 "Készíts másolatot a saját PlayStation 3 lemezeidről. A Sony a weboldalán "
 "teszi elérhetővé a PlayStation 3 rendszer szoftverét."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:473
+#: usr/share/gaming-tweak-tool/gtt_games.py:497
 msgid "Play Nintendo Switch games from your own files."
 msgstr "Játssz Nintendo Switch játékokkal a saját fájljaidból."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:476
+#: usr/share/gaming-tweak-tool/gtt_games.py:500
 msgid ""
 "Make copies of your own Switch games, with the keys and firmware from your "
 "own console."
@@ -574,12 +593,12 @@ msgstr ""
 "Készíts másolatot a saját Switch-játékaidról, a saját konzolod kulcsaival és "
 "firmware-ével."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:484
+#: usr/share/gaming-tweak-tool/gtt_games.py:508
 msgid "Play classic point-and-click adventures with your game files."
 msgstr ""
 "Játssz klasszikus point-and-click kalandjátékokat a saját játékfájljaiddal."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:487
+#: usr/share/gaming-tweak-tool/gtt_games.py:511
 msgid ""
 "Use adventure games you own, or the free ones, like Beneath a Steel Sky, "
 "from scummvm.org/games."
@@ -587,20 +606,20 @@ msgstr ""
 "Használj saját kalandjátékokat, vagy az ingyeneseket, például a Beneath a "
 "Steel Skyt a scummvm.org/games oldalról."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:496
+#: usr/share/gaming-tweak-tool/gtt_games.py:520
 msgid "Play PlayStation 4 games from your own copies."
 msgstr "Játssz PlayStation 4-játékokkal a saját másolataidról."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:500
+#: usr/share/gaming-tweak-tool/gtt_games.py:524
 msgid "Make copies of your own PlayStation 4 games from your own console."
 msgstr ""
 "Készíts másolatot a saját PlayStation 4 játékaidról a saját konzolodról."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:508
+#: usr/share/gaming-tweak-tool/gtt_games.py:532
 msgid "Play games of the first Xbox from your own discs."
 msgstr "Játssz az első Xbox játékaival a saját lemezeidről."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:512
+#: usr/share/gaming-tweak-tool/gtt_games.py:536
 msgid ""
 "Make copies of your own Xbox discs, with the system files from your own "
 "console."
@@ -608,11 +627,11 @@ msgstr ""
 "Készíts másolatot a saját Xbox-lemezeidről, és használd a saját konzolod "
 "rendszerfájljait."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:521
+#: usr/share/gaming-tweak-tool/gtt_games.py:545
 msgid "Play Doom and its mods with a modern engine."
 msgstr "Játssz a Doommal és a modjaival egy modern motoron."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:524
+#: usr/share/gaming-tweak-tool/gtt_games.py:548
 msgid ""
 "Use Doom from Steam or GOG, or the free Freedoom game files from "
 "freedoom.github.io."
@@ -620,11 +639,11 @@ msgstr ""
 "Használd a Doomot a Steamről vagy a GOG-ról, vagy az ingyenes Freedoom "
 "fájlokat a freedoom.github.io oldalról."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:532
+#: usr/share/gaming-tweak-tool/gtt_games.py:556
 msgid "Play The Elder Scrolls III: Morrowind on an open engine."
 msgstr "Játssz a The Elder Scrolls III: Morrowinddal egy nyílt motoron."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:535
+#: usr/share/gaming-tweak-tool/gtt_games.py:559
 msgid ""
 "Buy Morrowind on GOG or Steam and install it; OpenMW's launcher then finds "
 "the game folder."
@@ -632,13 +651,13 @@ msgstr ""
 "Vásárold meg a Morrowindot a GOG-on vagy a Steamen, és telepítsd; az OpenMW "
 "indítója megtalálja a játék mappáját."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:543
+#: usr/share/gaming-tweak-tool/gtt_games.py:567
 msgid "Play Duke Nukem 3D, Blood and Shadow Warrior with a modern engine."
 msgstr ""
 "Játssz a Duke Nukem 3D-vel, a Blooddal és a Shadow Warriorral egy modern "
 "motoron."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:548
+#: usr/share/gaming-tweak-tool/gtt_games.py:572
 msgid ""
 "Raze comes with the free first episodes of Duke Nukem 3D and Shadow Warrior. "
 "The full Shadow Warrior (1997) is free on GOG and Steam; Duke Nukem 3D and "
@@ -650,7 +669,7 @@ msgstr ""
 "Nukem 3D és a Blood ott megvásárolható. Másold a játék fájljait egy mappába "
 "itt: ~/.config/raze. Ezután indítsd el a Raze-t az alkalmazásmenüből."
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:673
+#: usr/share/gaming-tweak-tool/gtt_games.py:697
 msgid ""
 "Download the free first episodes of Duke Nukem 3D and Shadow Warrior (19 MB) "
 "from the Internet Archive"
@@ -658,19 +677,19 @@ msgstr ""
 "Töltsd le a Duke Nukem 3D és a Shadow Warrior ingyenes első epizódjait (19 "
 "MB) az Internet Archive-ról"
 
-#: usr/share/gaming-tweak-tool/gtt_games.py:680
+#: usr/share/gaming-tweak-tool/gtt_games.py:704
 msgid "Turn on the chaotic-aur repository"
 msgstr "A chaotic-aur tároló bekapcsolása"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:65
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:66
 msgid "All games"
 msgstr "Minden játék"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:65
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:66
 msgid "Installed games"
 msgstr "Telepített játékok"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:81
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:82
 msgid ""
 "These are games we picked from Arch's repositories, chaotic-aur and Steam. "
 "Many more are a search away."
@@ -678,15 +697,15 @@ msgstr ""
 "Ezeket a játékokat az Arch tárolóiból, a chaotic-aurból és a Steamből "
 "válogattuk. Sok más is csak egy keresésnyire van."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:86
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:87
 msgid "More games in pamac"
 msgstr "További játékok a pamacban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:93
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:94
 msgid "Start the games on this page with GameMode"
 msgstr "Az oldal játékainak indítása GameMode-dal"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:123
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:124
 msgid ""
 "GameMode is a small free program that puts your computer at full speed while "
 "you play, and puts everything back when you quit. You can change this later "
@@ -696,7 +715,7 @@ msgstr ""
 "állítja a számítógépet, kilépéskor pedig mindent visszaállít. Ezt később az "
 "oldalon lévő kapcsolóval módosíthatod."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:127
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:128
 msgid ""
 "GameMode is not installed yet. If you choose Yes, your system is updated and "
 "GameMode is installed first."
@@ -704,104 +723,104 @@ msgstr ""
 "A GameMode még nincs telepítve. Ha az Igent választod, először frissül a "
 "rendszer, és települ a GameMode."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:129
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
 msgid "Start games with GameMode?"
 msgstr "GameMode-dal induljanak a játékok?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:131
 msgid "No"
 msgstr "Nem"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:130
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:131
 msgid "Yes"
 msgstr "Igen"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:229
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:230
 msgid "You have not installed any of the games on this page yet."
 msgstr "Még egyetlen játékot sem telepítettél erről az oldalról."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:253
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:254
 #: usr/share/gaming-tweak-tool/gtt_premium.py:41
 msgid "Premium"
 msgstr "Premium"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:254
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:255
 #: usr/share/gaming-tweak-tool/gtt_premium.py:144
 msgid "Get Premium on Ko-fi"
 msgstr "Premium megszerzése a Ko-fin"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:267
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:268
 #, python-brace-format
 msgid "Play {title}"
 msgstr "{title} indítása"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:271
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:307
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:308
 msgid "Play"
 msgstr "Játék"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:272
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:308
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:273
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:309
 msgid "Remove"
 msgstr "Eltávolítás"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:275
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:276
 msgid "Get the free games"
 msgstr "Szerezd be az ingyenes játékokat"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:278
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:279
 msgid "Install"
 msgstr "Telepítés"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:280
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:281
 msgid "In the chaotic-aur repository"
 msgstr "A chaotic-aur tárolóban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:281
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:282
 msgid "Turn on chaotic-aur"
 msgstr "chaotic-aur bekapcsolása"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:285
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:286
 msgid "In the AUR"
 msgstr "Az AUR-ban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:287
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:288
 msgid "Open in pamac"
 msgstr "Megnyitás a pamacban"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:289
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:290
 msgid "Install pamac or another AUR helper to build it."
 msgstr "Telepítsd a pamacot vagy egy másik AUR-segédet a fordításhoz."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:301
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:302
 msgid "On Steam, free"
 msgstr "Steamen ingyen"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:303
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:304
 msgid "Set up Steam first, on the Steam page of this app."
 msgstr "Először állítsd be a Steamet ennek az alkalmazásnak a Steam oldalán."
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:310
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:311
 msgid "Install with Steam"
 msgstr "Telepítés Steammel"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:332
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:333
 msgid "Steam is opening…"
 msgstr "A Steam megnyitása folyamatban…"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:345
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:346
 msgid "Comes with two free games"
 msgstr "Két ingyenes játék jár hozzá"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:347
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:348
 msgid "Needs files from the original game"
 msgstr "Az eredeti játék fájljaira van szüksége"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:352
 msgid "How to add more?"
 msgstr "Hogyan adhatsz hozzá többet?"
 
-#: usr/share/gaming-tweak-tool/gtt_games_page.py:351
+#: usr/share/gaming-tweak-tool/gtt_games_page.py:352
 msgid "Where to get them?"
 msgstr "Honnan szerezhetem be?"
 
@@ -893,7 +912,7 @@ msgstr "32 bites illesztőprogramok"
 
 #: usr/share/gaming-tweak-tool/gtt_gui.py:106
 #: usr/share/gaming-tweak-tool/gtt_gui.py:129
-#: usr/share/gaming-tweak-tool/gtt_header.py:70
+#: usr/share/gaming-tweak-tool/gtt_header.py:71
 msgid "Language"
 msgstr "Nyelv"
 
@@ -1048,49 +1067,49 @@ msgstr ""
 "Arch saját tárolóiban. Előbb add hozzá a chaotic-aur tárolót (vagy a cachyos-"
 "t), majd ellenőrizd újra."
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:19
+#: usr/share/gaming-tweak-tool/gtt_header.py:20
 msgid "best value — almost all goes to the project"
 msgstr "a legjobb választás: szinte minden a projekthez kerül"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:20
+#: usr/share/gaming-tweak-tool/gtt_header.py:21
 msgid "buy a coffee — one-off tip"
 msgstr "hívj meg egy kávéra: egyszeri borravaló"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:21
+#: usr/share/gaming-tweak-tool/gtt_header.py:22
 msgid "membership tiers + perks"
 msgstr "tagsági szintek extrákkal"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:22
+#: usr/share/gaming-tweak-tool/gtt_header.py:23
 msgid "YouTube membership"
 msgstr "YouTube-tagság"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:22
+#: usr/share/gaming-tweak-tool/gtt_header.py:23
 msgid "join on YouTube"
 msgstr "csatlakozz a YouTube-on"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:23
+#: usr/share/gaming-tweak-tool/gtt_header.py:24
 msgid "direct one-off"
 msgstr "közvetlen, egyszeri adomány"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:67
+#: usr/share/gaming-tweak-tool/gtt_header.py:68
 #, python-brace-format
 msgid "System ({language})"
 msgstr "Rendszer ({language})"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:75
+#: usr/share/gaming-tweak-tool/gtt_header.py:76
 msgid "Restart now"
 msgstr "Újraindítás most"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:82
+#: usr/share/gaming-tweak-tool/gtt_header.py:83
 msgid "Saved. The app shows the new language when it starts again."
 msgstr "Mentve. Az alkalmazás a következő indításkor az új nyelvet mutatja."
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:97
+#: usr/share/gaming-tweak-tool/gtt_header.py:98
 #, python-brace-format
 msgid "Support {product}"
 msgstr "Támogasd a(z) {product} projektet"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:113
+#: usr/share/gaming-tweak-tool/gtt_header.py:114
 #, python-brace-format
 msgid ""
 "Our tools are built by one person, for the community — and kept free. If "
@@ -1101,23 +1120,23 @@ msgstr ""
 "Ha a(z) {product} időt takarít meg neked, egy kis támogatás segít folytatni "
 "a munkát. Köszönjük, hogy velünk vagy."
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:132
+#: usr/share/gaming-tweak-tool/gtt_header.py:133
 msgid "Close"
 msgstr "Bezárás"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:143
+#: usr/share/gaming-tweak-tool/gtt_header.py:144
 msgid "Steam not installed"
 msgstr "A Steam nincs telepítve"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:184
+#: usr/share/gaming-tweak-tool/gtt_header.py:185
 msgid "♥ Support"
 msgstr "♥ Támogatás"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:185
+#: usr/share/gaming-tweak-tool/gtt_header.py:186
 msgid "Support Kiro's development"
 msgstr "A Kiro fejlesztésének támogatása"
 
-#: usr/share/gaming-tweak-tool/gtt_header.py:188
+#: usr/share/gaming-tweak-tool/gtt_header.py:189
 msgid "Quit"
 msgstr "Kilépés"
 
