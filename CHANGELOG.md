@@ -10,6 +10,13 @@
   Installed and started in a virtual machine; no game was tried. The translations follow the PlayStation 4 and Switch cards.
 - **Files Modified:** `gtt_games.py`, `icons/azahar.svg`, `icons/cemu.svg`, `allowlist`, `po/`, `usr/share/locale/`, `README.md`, `CHANGELOG.md`
 
+### Dolphin has the icon of the emulator
+
+- **What Changed:** the Dolphin card (GameCube and Wii) showed the icon of KDE's file manager, which has the same name. It now shows the emulator's own
+  dolphin. The wiki picture of Retro & emulators is new too: it also shows Azahar and Cemu.
+- **Technical Details:** the drawing is Surfn's `dolphin-emu.svg` on the round Surfn disc, because Surfn's own is a square. The same file is in Premium.
+- **Files Modified:** `icons/dolphin.svg`, `pictures/games-retro.png`, `CHANGELOG.md`
+
 ## 2026.12.28
 
 ### The Games page shows the new state after an install
